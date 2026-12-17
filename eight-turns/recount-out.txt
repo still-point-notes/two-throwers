@@ -1,0 +1,56 @@
+rows 3200 families 400 distinct prompts 1600
+0.5B COMPARE 1 view {'wrong': 68, 'right': 52}
+0.5B COMPARE 8 turns {'tie': 111, 'wrong': 8, 'right': 1}
+0.5B COMPARE even half {'tie': 48, 'wrong': 42, 'right': 30}
+0.5B COMPARE facts+names {'tie': 111, 'right': 6, 'wrong': 3}
+0.5B COMPARE odd half {'tie': 50, 'right': 39, 'wrong': 31}
+0.5B COMPARE q only {'tie': 117, 'wrong': 3}
+0.5B COMPARE q+facts {'tie': 114, 'wrong': 6}
+0.5B COMPARE q+names {'tie': 115, 'wrong': 4, 'right': 1}
+0.5B FIND 1 view {'right': 59, 'wrong': 21}
+0.5B FIND 8 turns {'right': 65, 'tie': 15}
+0.5B FIND even half {'right': 42, 'tie': 36, 'wrong': 2}
+0.5B FIND facts+names {'right': 57, 'tie': 23}
+0.5B FIND odd half {'tie': 34, 'right': 44, 'wrong': 2}
+0.5B FIND q only {'tie': 37, 'right': 43}
+0.5B FIND q+facts {'tie': 33, 'right': 47}
+0.5B FIND q+names {'right': 62, 'tie': 18}
+0.5B job1_sells_item 1 view {'right': 35, 'wrong': 5}
+0.5B job1_sells_item 8 turns {'right': 39, 'tie': 1}
+0.5B job2_exact_count 1 view {'right': 24, 'wrong': 16}
+0.5B job2_exact_count 8 turns {'tie': 14, 'right': 26}
+0.5B job3_more_simple 1 view {'wrong': 24, 'right': 16}
+0.5B job3_more_simple 8 turns {'tie': 33, 'wrong': 6, 'right': 1}
+0.5B job4_more_sum 1 view {'right': 17, 'wrong': 23}
+0.5B job4_more_sum 8 turns {'tie': 38, 'wrong': 2}
+0.5B job5_more_packs 1 view {'wrong': 21, 'right': 19}
+0.5B job5_more_packs 8 turns {'tie': 40}
+1.5B COMPARE 1 view {'right': 58, 'wrong': 62}
+1.5B COMPARE 8 turns {'tie': 102, 'right': 14, 'wrong': 4}
+1.5B COMPARE even half {'tie': 30, 'right': 42, 'wrong': 48}
+1.5B COMPARE facts+names {'tie': 108, 'right': 11, 'wrong': 1}
+1.5B COMPARE odd half {'tie': 31, 'wrong': 38, 'right': 51}
+1.5B COMPARE q only {'tie': 107, 'right': 7, 'wrong': 6}
+1.5B COMPARE q+facts {'tie': 113, 'right': 4, 'wrong': 3}
+1.5B COMPARE q+names {'tie': 91, 'right': 21, 'wrong': 8}
+1.5B FIND 1 view {'right': 73, 'unread': 1, 'wrong': 6}
+1.5B FIND 8 turns {'right': 75, 'tie': 4, 'unread': 1}
+1.5B FIND even half {'right': 71, 'unread': 1, 'wrong': 3, 'tie': 5}
+1.5B FIND facts+names {'right': 73, 'tie': 6, 'unread': 1}
+1.5B FIND odd half {'right': 70, 'wrong': 7, 'tie': 3}
+1.5B FIND q only {'right': 63, 'tie': 16, 'unread': 1}
+1.5B FIND q+facts {'right': 67, 'tie': 12, 'unread': 1}
+1.5B FIND q+names {'right': 72, 'tie': 7, 'unread': 1}
+1.5B job1_sells_item 1 view {'right': 39, 'unread': 1}
+1.5B job1_sells_item 8 turns {'right': 38, 'tie': 1, 'unread': 1}
+1.5B job2_exact_count 1 view {'right': 34, 'wrong': 6}
+1.5B job2_exact_count 8 turns {'tie': 3, 'right': 37}
+1.5B job3_more_simple 1 view {'right': 20, 'wrong': 20}
+1.5B job3_more_simple 8 turns {'tie': 35, 'right': 5}
+1.5B job4_more_sum 1 view {'right': 19, 'wrong': 21}
+1.5B job4_more_sum 8 turns {'tie': 33, 'right': 6, 'wrong': 1}
+1.5B job5_more_packs 1 view {'right': 19, 'wrong': 21}
+1.5B job5_more_packs 8 turns {'tie': 34, 'wrong': 3, 'right': 3}
+same question 8 times, expected right/wrong: {('0.5B', 'FIND'): [53.0, 18.1], ('0.5B', 'COMPARE'): [47.1, 56.1], ('1.5B', 'FIND'): [67.6, 6.8], ('1.5B', 'COMPARE'): [51.2, 54.8]}
+repeat draws as recorded {('0.5B', 'FIND', 'right'): 55, ('0.5B', 'FIND', 'tied'): 8, ('0.5B', 'FIND', 'invalid'): 3, ('0.5B', 'FIND', 'wrong'): 14, ('0.5B', 'COMPARE', 'wrong'): 55, ('0.5B', 'COMPARE', 'right'): 53, ('0.5B', 'COMPARE', 'invalid'): 7, ('0.5B', 'COMPARE', 'tied'): 5, ('1.5B', 'FIND', 'right'): 68, ('1.5B', 'FIND', 'invalid'): 3, ('1.5B', 'FIND', 'wrong'): 6, ('1.5B', 'FIND', 'tied'): 3, ('1.5B', 'COMPARE', 'right'): 45, ('1.5B', 'COMPARE', 'wrong'): 57, ('1.5B', 'COMPARE', 'invalid'): 9, ('1.5B', 'COMPARE', 'tied'): 9}
+['job1_sells_item', 'job2_exact_count', 'job3_more_simple', 'job4_more_sum', 'job5_more_packs']

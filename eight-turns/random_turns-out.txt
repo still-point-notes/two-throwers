@@ -1,0 +1,4 @@
+0.5B single most likely word {'no clear answer': 15, 'right': 65}
+0.5B same randomness as the repeats {'no clear answer': 12, 'right': 66, 'wrong': 2}
+1.5B single most likely word {'no clear answer': 5, 'right': 75}
+1.5B same randomness as the repeats {'no clear answer': 9, 'right': 71}

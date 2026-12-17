@@ -1,0 +1,4 @@
+0.5B FIND answers each 66.93 turning right 66.04 repeating right 51.54
+0.5B COMPARE answers each 66.86 turning right 33.35 repeating right 33.43
+1.5B FIND answers each 73.65 turning right 73.57 repeating right 67.45
+1.5B COMPARE answers each 59.13 turning right 31.96 repeating right 30.35

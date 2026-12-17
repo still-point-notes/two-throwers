@@ -1,0 +1,11 @@
+TWO THROWERS. Written before any run. Exploration, 40 questions, qwen3:4b.
+The shape: 0, the question Q, the AI's dart A on the floor, the answer in words D at the question's height.
+TOP player: sees the question in plain English, answers at once with a number (no working).
+BOTTOM player: turns the question into bare arithmetic (A; the computer works it out), then says the answer back in the question's terms (D).
+Round 1: both throw apart. If they differ, each is told only the gap ("the other landed N higher/lower") and both throw again. At most 2 more rounds.
+CONTROLS
+ C1 same mind twice: the top player thrown a second time with chance on. Is its agreement worth less than agreement between the two different players?
+ C2 no radio: on the questions that differ, both are told only "look again", with no gap. One round.
+COUNTS: right answers for each player alone; right when they match and when they don't (round 1); same for C1; after the radio: matched and right, matched and wrong; after C2 the same.
+GOOD SIGN for the shape: matched answers are right clearly more often than either player alone. GOOD SIGN for the radio: more matched-and-right after a gap round than after a plain 'look again' round, without more matched-and-wrong.
+Limits known now: made-up sums, one small model, the bottom player has a calculator.

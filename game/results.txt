@@ -1,0 +1,7 @@
+questions 40
+top alone 12/40  bottom alone 32/40  bare sum A right as it stands 24/40
+two players match: right 12/12 | differ: bottom right 20/28 top right 0/28 neither 8
+same mind twice match: right 11/13
+radio round 1 : matched 0 of 28 right 0 | top right 0 bottom right 20
+radio last round : matched 1 of 28 right 0 | top right 0 bottom right 20
+look again, no gap : matched 1 of 28 right 0 | top right 0 bottom right 21

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Two Throwers</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a0d18;color:#e9e4d6;font:18px/1.5 Georgia,serif}
+main{max-width:720px;margin:auto;padding:22px 16px 48px}h1,h2{font-weight:400;color:#f0c36a;margin:0}h1{font-size:34px}h2{font-size:22px}
+p{margin:8px 0}section{background:#0f1424;border-radius:14px;padding:16px;margin:16px 0}svg{width:100%;display:block;margin:10px 0}
+textarea,input{width:100%;font:inherit;color:inherit;background:#0a0d18;border:1px solid #4a5478;border-radius:10px;padding:10px;min-height:46px}
+label{display:block;margin:10px 0}button{font:inherit;min-height:46px;padding:8px 18px;border-radius:23px;border:1px solid #f0c36a;background:#f0c36a;color:#14100a;cursor:pointer;margin:6px 8px 0 0}
+button.q{background:none;color:#f0c36a}:focus-visible{outline:3px solid #7fd6ff;outline-offset:2px}
+.a{color:#ff8f6b}.b{color:#7fd6ff}.g{color:#f0c36a}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.45 Georgia,serif;color:#c9c4b4;margin:8px 0}a{color:#7fd6ff}[hidden]{display:none}
+</style></head><body><main>
+<h1>Two Throwers</h1>
+<p>Ask a chatbot twice, from two different places, and see whether the answers meet. When they do, that's a good sign.</p>
+<p>Got a message, policy or contract to check instead? <a href="check-the-wording.html">Check the wording</a>.</p>
+<svg viewBox="0 0 640 230" role="img" aria-label="A leaning square. The start and the dart are on the floor. The question and the answer are above them.">
+<path d="M90 185 L230 55 L540 55 L400 185 Z" fill="#141b30" stroke="#4a5478" stroke-width="3"/>
+<path d="M90 185 L230 55" stroke="#f0c36a" stroke-width="4"/><path d="M230 55 L540 55" stroke="#7fd6ff" stroke-width="4" stroke-dasharray="10 7"/><path d="M400 185 L540 55" stroke="#ff8f6b" stroke-width="4" stroke-dasharray="10 7"/>
+<g font-family="Georgia,serif" font-size="21" text-anchor="middle"><g fill="#e9e4d6"><circle cx="90" cy="185" r="8"/><text x="90" y="218">start</text></g><g fill="#7fd6ff"><circle cx="230" cy="55" r="8"/><text x="230" y="36">your question</text></g><g fill="#ff8f6b"><circle cx="400" cy="185" r="8"/><text x="400" y="218">the bare answer</text></g><g fill="#f0c36a"><circle cx="540" cy="55" r="9"/><text x="540" y="36">the answer</text></g></g></svg>
+<section><h2>1. Your question</h2><label>Ask something that has a definite answer<textarea id="q" rows="3"></textarea></label><button id="mk">Make the two throws</button></section>
+<div id="s2" hidden>
+<section><h2 class="b">2. Player one stands at the question</h2><p>Paste this into a new chat.</p><pre id="p1"></pre><button data-c="p1">Copy</button></section>
+<section><h2 class="a">3. Player two starts from the floor</h2><p>Paste this into a <b>different</b> chatbot. If you only have one, use another new chat.</p><pre id="p2"></pre><button data-c="p2">Copy</button></section>
+<section><h2>4. Did they meet?</h2><label>Player one's answer<input id="a1" autocomplete="off"></label><label>Player one's hinge<input id="h1" autocomplete="off"></label><label>Player two's answer<input id="a2" autocomplete="off"></label><label>Player two's hinge<input id="h2" autocomplete="off"></label><button id="yes">They match</button><button id="no" class="q">They don't</button><div id="res" aria-live="polite"></div></section>
+<section id="s5" hidden><h2>5. Radio</h2><p>Send each player a place to look, in the same chat as before. Don't tell them the other answer.</p><p class="b">To player one</p><pre id="r1"></pre><button data-c="r1">Copy</button><p class="a" style="margin-top:18px">To player two</p><pre id="r2"></pre><button data-c="r2">Copy</button><p>Then put their new answers in step 4.</p></section>
+</div>
+<p>Nothing you type leaves this page. <a href="three-shots.html">Play with the idea</a>. Public domain, <a href="LICENSE">CC0</a>.</p>
+</main><script>
+const $=i=>document.getElementById(i);
+$('mk').onclick=()=>{const q=$('q').value.trim();if(!q){$('q').focus();return}
+$('p1').textContent=q+'\n\nAnswer this straight from the question as it is worded. Reply with only these two lines:\nAnswer: (one short line)\nHinge: (the one thing your answer depends on most)';
+$('p2').textContent='Here is a question:\n'+q+'\n\nWork in three steps.\n1. Strip it to its bare bones. Drop the story and the wording. Write only what is known and what is wanted, as a small sum, list or diagram.\n2. Solve the bare version. Use a calculator, code or a source if you have one.\n3. Carry the result back to the question. Say what it means for what was really asked, including units, rounding and who or what it is about.\nThen finish with only these two lines:\nAnswer: (one short line)\nHinge: (the one thing your answer depends on most)';
+$('s2').hidden=false;$('s5').hidden=true;$('res').textContent='';$('a1').value=$('a2').value=$('h1').value=$('h2').value='';$('s2').scrollIntoView({block:'start'})};
+$('yes').onclick=()=>{$('s5').hidden=true;$('res').innerHTML='<p class="g">They met. That is a good sign.</p><p>It is not a promise, because two players can share a mistake. If it matters, check it against something outside the chat.</p>'};
+$('no').onclick=()=>{const m=h=>'Another player, working a different way, landed on a different answer. Either of you could be wrong.'+(h?'\n\nTheir answer depended on this: '+h+'\nThat is a place to look, not proof.':'')+'\n\nGo back to the question and look for what you may have missed. Reply with the same two lines as before.';
+$('r1').textContent=m($('h2').value.trim());$('r2').textContent=m($('h1').value.trim());$('res').innerHTML='<p>Good, now you know where to look.</p>';$('s5').hidden=false;$('s5').scrollIntoView({block:'start'})};
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=async()=>{const e=$(b.dataset.c);try{await navigator.clipboard.writeText(e.textContent);b.textContent='Copied'}catch{const r=document.createRange();r.selectNodeContents(e);getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='Selected, now copy'}setTimeout(()=>b.textContent='Copy',1800)});
+</script></body></html>

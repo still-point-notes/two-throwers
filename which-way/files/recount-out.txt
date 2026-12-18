@@ -1,0 +1,11 @@
+replies 2354 disagree with the page's scoring 0 ways {'B': ['Which number is bigger, {} or {}? Reply with just the number.', True], 'S': ['Which number is smaller, {} or {}? Reply with just the number.', False], 'H': ['Which is higher, {} or {}? Give only the number.', True], 'L': ['Which is lower, {} or {}? Give only the number.', False], 'X': ['What is max({}, {})? Reply with just the number.', True], 'M': ['What is min({}, {})? Reply with just the number.', False], 'D': ['Sort {} and {} from largest to smallest. Reply with only the first number.', True], 'A': ['Sort {} and {} from smallest to largest. Reply with only the first number.', False]}
+pairs {'confirm': 32, 'lot': 24, 'screen': 16, 'test': 48} shared between stages [('confirm', 'lot', 0), ('confirm', 'screen', 0), ('confirm', 'test', 0), ('lot', 'screen', 0), ('lot', 'test', 0), ('screen', 'test', 0)]
+screen [(60, 'B', 28, 32), (52, 'H', 22, 30), (49, 'A', 20, 29), (45, 'D', 14, 31), (41, 'S', 15, 26), (40, 'X', 25, 15), (33, 'L', 15, 18), (26, 'M', 15, 11)]
+confirm [(94, 'D', 35, 59), (71, 'X', 47, 24)]
+test [(174, 'B', 80, 94), (145, 'H', 54, 91), (138, 'D', 50, 88), (125, 'A', 51, 74), (119, 'S', 49, 70), (110, 'X', 70, 40), (101, 'L', 52, 49), (71, 'M', 49, 22)]
+confirm 05 cases [n,max right,sort right] {'differ': [46, 29, 17], 'same': [18, 18, 18]}
+confirm 15 cases [n,max right,sort right] {'same': [21, 21, 21], 'only sort': [36, 0, 35], 'differ': [6, 3, 3], 'neither': [1, 0, 0]}
+test 05 cases [n,max right,sort right] {'differ': [69, 45, 24], 'same': [26, 25, 25], 'only sort': [1, 0, 1]}
+test 15 cases [n,max right,sort right] {'only sort': [51, 0, 50], 'same': [34, 34, 34], 'only max': [2, 2, 0], 'differ': [8, 4, 4], 'neither': [1, 0, 0]}
+lottery 05 1 agree 0 outside: max 0 sort 0 differ 1
+lottery 15 24 agree 7 outside: max 17 sort 0 differ 0

@@ -14,6 +14,8 @@ There's nothing to install and no sign-in. Nothing you type leaves the page unti
 
 In [a second small test](eight-turns/FINDING.md), we asked a question in eight turned versions, where each turn should flip the answer. On simple finding questions, that caught wrong answers that asking eight times let through. It didn't help with comparing amounts.
 
+[Which way to ask?](which-way/) tried letting one correction choose between two ways of asking. It lost to asking the same good question every time.
+
 ## Why two places?
 
 The first player stands at your question and answers it as worded. The second strips the question to its bare bones, solves that, and carries the result back into your words.

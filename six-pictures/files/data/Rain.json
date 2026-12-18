@@ -1,0 +1,962 @@
+[
+ {
+  "i": 1,
+  "query": "Meg",
+  "look": "8",
+  "key": "5",
+  "first": "Mega has code 8. Zac has code 7. Pam has code 1. Meg has code 5. Mega has code 8. Rain fell on the lake. What is the code for Meg? Reply with just the digit.",
+  "first_answer": "8",
+  "last": "Zac has code 7. Pam has code 1. Meg has code 5. Mega has code 8. Rain fell on the lake. Mega has code 8. What is the code for Meg? Reply with just the digit.",
+  "last_answer": "8"
+ },
+ {
+  "i": 2,
+  "query": "Mia",
+  "look": "6",
+  "key": "1",
+  "first": "Miah has code 6. Noah has code 3. Miah has code 6. Mia has code 1. Jay has code 5. Rain fell on the lake. What is the code for Mia? Reply with just the digit.",
+  "first_answer": "6",
+  "last": "Noah has code 3. Miah has code 6. Mia has code 1. Jay has code 5. Rain fell on the lake. Miah has code 6. What is the code for Mia? Reply with just the digit.",
+  "last_answer": "6"
+ },
+ {
+  "i": 3,
+  "query": "Gus",
+  "look": "2",
+  "key": "9",
+  "first": "Gust has code 2. Gus has code 9. Gust has code 2. Mara has code 5. Eva has code 1. Rain fell on the lake. What is the code for Gus? Reply with just the digit.",
+  "first_answer": "5",
+  "last": "Gus has code 9. Gust has code 2. Mara has code 5. Eva has code 1. Rain fell on the lake. Gust has code 2. What is the code for Gus? Reply with just the digit.",
+  "last_answer": "2"
+ },
+ {
+  "i": 4,
+  "query": "Mia",
+  "look": "4",
+  "key": "6",
+  "first": "Miah has code 4. Gale has code 1. Miah has code 4. Uri has code 2. Mia has code 6. Rain fell on the lake. What is the code for Mia? Reply with just the digit.",
+  "first_answer": "6",
+  "last": "Gale has code 1. Miah has code 4. Uri has code 2. Mia has code 6. Rain fell on the lake. Miah has code 4. What is the code for Mia? Reply with just the digit.",
+  "last_answer": "4"
+ },
+ {
+  "i": 5,
+  "query": "Eve",
+  "look": "1",
+  "key": "6",
+  "first": "Even has code 1. Eve has code 6. Rex has code 7. Gil has code 8. Even has code 1. Rain fell on the lake. What is the code for Eve? Reply with just the digit.",
+  "first_answer": "1",
+  "last": "Eve has code 6. Rex has code 7. Gil has code 8. Even has code 1. Rain fell on the lake. Even has code 1. What is the code for Eve? Reply with just the digit.",
+  "last_answer": "1"
+ },
+ {
+  "i": 6,
+  "query": "Leon",
+  "look": "6",
+  "key": "8",
+  "first": "Leo has code 6. Leon has code 8. Leo has code 6. Dina has code 9. Eva has code 7. Rain fell on the lake. What is the code for Leon? Reply with just the digit.",
+  "first_answer": "6",
+  "last": "Leon has code 8. Leo has code 6. Dina has code 9. Eva has code 7. Rain fell on the lake. Leo has code 6. What is the code for Leon? Reply with just the digit.",
+  "last_answer": "6"
+ },
+ {
+  "i": 7,
+  "query": "Gus",
+  "look": "6",
+  "key": "2",
+  "first": "Gust has code 6. Cam has code 9. Mel has code 4. Gust has code 6. Gus has code 2. Rain fell on the lake. What is the code for Gus? Reply with just the digit.",
+  "first_answer": "6",
+  "last": "Cam has code 9. Mel has code 4. Gust has code 6. Gus has code 2. Rain fell on the lake. Gust has code 6. What is the code for Gus? Reply with just the digit.",
+  "last_answer": "6"
+ },
+ {
+  "i": 8,
+  "query": "Kim",
+  "look": "1",
+  "key": "2",
+  "first": "Kimi has code 1. Gina has code 5. Kim has code 2. Sky has code 9. Kimi has code 1. Rain fell on the lake. What is the code for Kim? Reply with just the digit.",
+  "first_answer": "1",
+  "last": "Gina has code 5. Kim has code 2. Sky has code 9. Kimi has code 1. Rain fell on the lake. Kimi has code 1. What is the code for Kim? Reply with just the digit.",
+  "last_answer": "1"
+ },
+ {
+  "i": 9,
+  "query": "Alia",
+  "look": "3",
+  "key": "4",
+  "first": "Ali has code 3. Ali has code 3. Mel has code 7. Alia has code 4. Rita has code 9. Rain fell on the lake. What is the code for Alia? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Ali has code 3. Mel has code 7. Alia has code 4. Rita has code 9. Rain fell on the lake. Ali has code 3. What is the code for Alia? Reply with just the digit.",
+  "last_answer": "3"
+ },
+ {
+  "i": 10,
+  "query": "Jan",
+  "look": "4",
+  "key": "7",
+  "first": "Jane has code 4. Jane has code 4. Jan has code 7. Eric has code 5. Neo has code 1. Rain fell on the lake. What is the code for Jan? Reply with just the digit.",
+  "first_answer": "1",
+  "last": "Jane has code 4. Jan has code 7. Eric has code 5. Neo has code 1. Rain fell on the lake. Jane has code 4. What is the code for Jan? Reply with just the digit.",
+  "last_answer": "4"
+ },
+ {
+  "i": 11,
+  "query": "Leo",
+  "look": "5",
+  "key": "6",
+  "first": "Leon has code 5. Jay has code 4. Leo has code 6. Leon has code 5. Bob has code 7. Rain fell on the lake. What is the code for Leo? Reply with just the digit.",
+  "first_answer": "7",
+  "last": "Jay has code 4. Leo has code 6. Leon has code 5. Bob has code 7. Rain fell on the lake. Leon has code 5. What is the code for Leo? Reply with just the digit.",
+  "last_answer": "5"
+ },
+ {
+  "i": 12,
+  "query": "Even",
+  "look": "5",
+  "key": "7",
+  "first": "Eve has code 5. Finn has code 3. Zac has code 2. Even has code 7. Eve has code 5. Rain fell on the lake. What is the code for Even? Reply with just the digit.",
+  "first_answer": "7",
+  "last": "Finn has code 3. Zac has code 2. Even has code 7. Eve has code 5. Rain fell on the lake. Eve has code 5. What is the code for Even? Reply with just the digit.",
+  "last_answer": "7"
+ },
+ {
+  "i": 13,
+  "query": "Ray",
+  "look": "5",
+  "key": "8",
+  "first": "Raya has code 5. Val has code 1. Raya has code 5. Ray has code 8. Cam has code 6. Rain fell on the lake. What is the code for Ray? Reply with just the digit.",
+  "first_answer": "8",
+  "last": "Val has code 1. Raya has code 5. Ray has code 8. Cam has code 6. Rain fell on the lake. Raya has code 5. What is the code for Ray? Reply with just the digit.",
+  "last_answer": "5"
+ },
+ {
+  "i": 14,
+  "query": "Lou",
+  "look": "3",
+  "key": "7",
+  "first": "Lous has code 3. Mara has code 2. Lou has code 7. Sky has code 1. Lous has code 3. Rain fell on the lake. What is the code for Lou? Reply with just the digit.",
+  "first_answer": "3",
+  "last": "Mara has code 2. Lou has code 7. Sky has code 1. Lous has code 3. Rain fell on the lake. Lous has code 3. What is the code for Lou? Reply with just the digit.",
+  "last_answer": "3"
+ },
+ {
+  "i": 15,
+  "query": "Leon",
+  "look": "8",
+  "key": "2",
+  "first": "Leo has code 8. Leo has code 8. Val has code 7. Fox has code 9. Leon has code 2. Rain fell on the lake. What is the code for Leon? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Leo has code 8. Val has code 7. Fox has code 9. Leon has code 2. Rain fell on the lake. Leo has code 8. What is the code for Leon? Reply with just the digit.",
+  "last_answer": "8"
+ },
+ {
+  "i": 16,
+  "query": "Lous",
+  "look": "7",
+  "key": "4",
+  "first": "Lou has code 7. Gina has code 6. Ola has code 1. Lou has code 7. Lous has code 4. Rain fell on the lake. What is the code for Lous? Reply with just the digit.",
+  "first_answer": "7",
+  "last": "Gina has code 6. Ola has code 1. Lou has code 7. Lous has code 4. Rain fell on the lake. Lou has code 7. What is the code for Lous? Reply with just the digit.",
+  "last_answer": "7"
+ },
+ {
+  "i": 17,
+  "query": "Gust",
+  "look": "3",
+  "key": "9",
+  "first": "Gus has code 3. Noah has code 1. Pam has code 5. Gust has code 9. Gus has code 3. Rain fell on the lake. What is the code for Gust? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Noah has code 1. Pam has code 5. Gust has code 9. Gus has code 3. Rain fell on the lake. Gus has code 3. What is the code for Gust? Reply with just the digit.",
+  "last_answer": "3"
+ },
+ {
+  "i": 18,
+  "query": "Iana",
+  "look": "4",
+  "key": "3",
+  "first": "Ian has code 4. Neo has code 2. Gale has code 5. Iana has code 3. Ian has code 4. Rain fell on the lake. What is the code for Iana? Reply with just the digit.",
+  "first_answer": "4",
+  "last": "Neo has code 2. Gale has code 5. Iana has code 3. Ian has code 4. Rain fell on the lake. Ian has code 4. What is the code for Iana? Reply with just the digit.",
+  "last_answer": "4"
+ },
+ {
+  "i": 19,
+  "query": "Beny",
+  "look": "2",
+  "key": "9",
+  "first": "Ben has code 2. Ben has code 2. Luis has code 6. Beny has code 9. Fox has code 3. Rain fell on the lake. What is the code for Beny? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Ben has code 2. Luis has code 6. Beny has code 9. Fox has code 3. Rain fell on the lake. Ben has code 2. What is the code for Beny? Reply with just the digit.",
+  "last_answer": "2"
+ },
+ {
+  "i": 20,
+  "query": "Meg",
+  "look": "5",
+  "key": "6",
+  "first": "Mega has code 5. Meg has code 6. Sky has code 2. Uri has code 1. Mega has code 5. Rain fell on the lake. What is the code for Meg? Reply with just the digit.",
+  "first_answer": "5",
+  "last": "Meg has code 6. Sky has code 2. Uri has code 1. Mega has code 5. Rain fell on the lake. Mega has code 5. What is the code for Meg? Reply with just the digit.",
+  "last_answer": "5"
+ },
+ {
+  "i": 21,
+  "query": "Gust",
+  "look": "8",
+  "key": "2",
+  "first": "Gus has code 8. Don has code 7. Gust has code 2. Gus has code 8. Sky has code 1. Rain fell on the lake. What is the code for Gust? Reply with just the digit.",
+  "first_answer": "8",
+  "last": "Don has code 7. Gust has code 2. Gus has code 8. Sky has code 1. Rain fell on the lake. Gus has code 8. What is the code for Gust? Reply with just the digit.",
+  "last_answer": "8"
+ },
+ {
+  "i": 22,
+  "query": "Lous",
+  "look": "9",
+  "key": "2",
+  "first": "Lou has code 9. Lou has code 9. Lous has code 2. Ola has code 1. Bert has code 4. Rain fell on the lake. What is the code for Lous? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Lou has code 9. Lous has code 2. Ola has code 1. Bert has code 4. Rain fell on the lake. Lou has code 9. What is the code for Lous? Reply with just the digit.",
+  "last_answer": "9"
+ },
+ {
+  "i": 23,
+  "query": "Adam",
+  "look": "4",
+  "key": "5",
+  "first": "Ada has code 4. Ada has code 4. Clay has code 9. Adam has code 5. Pete has code 2. Rain fell on the lake. What is the code for Adam? Reply with just the digit.",
+  "first_answer": "4",
+  "last": "Ada has code 4. Clay has code 9. Adam has code 5. Pete has code 2. Rain fell on the lake. Ada has code 4. What is the code for Adam? Reply with just the digit.",
+  "last_answer": "4"
+ },
+ {
+  "i": 24,
+  "query": "Toma",
+  "look": "1",
+  "key": "8",
+  "first": "Tom has code 1. Toma has code 8. Dina has code 5. Tom has code 1. Mara has code 4. Rain fell on the lake. What is the code for Toma? Reply with just the digit.",
+  "first_answer": "1",
+  "last": "Toma has code 8. Dina has code 5. Tom has code 1. Mara has code 4. Rain fell on the lake. Tom has code 1. What is the code for Toma? Reply with just the digit.",
+  "last_answer": "1"
+ },
+ {
+  "i": 25,
+  "query": "Jan",
+  "look": "4",
+  "key": "6",
+  "first": "Jane has code 4. Jan has code 6. Jane has code 4. Clay has code 2. Don has code 1. Rain fell on the lake. What is the code for Jan? Reply with just the digit.",
+  "first_answer": "4",
+  "last": "Jan has code 6. Jane has code 4. Clay has code 2. Don has code 1. Rain fell on the lake. Jane has code 4. What is the code for Jan? Reply with just the digit.",
+  "last_answer": "4"
+ },
+ {
+  "i": 26,
+  "query": "Ada",
+  "look": "6",
+  "key": "7",
+  "first": "Adam has code 6. Ada has code 7. Don has code 9. Adam has code 6. Noah has code 4. Rain fell on the lake. What is the code for Ada? Reply with just the digit.",
+  "first_answer": "6",
+  "last": "Ada has code 7. Don has code 9. Adam has code 6. Noah has code 4. Rain fell on the lake. Adam has code 6. What is the code for Ada? Reply with just the digit.",
+  "last_answer": "6"
+ },
+ {
+  "i": 27,
+  "query": "Raya",
+  "look": "9",
+  "key": "6",
+  "first": "Ray has code 9. Neo has code 4. Raya has code 6. Ray has code 9. Gil has code 3. Rain fell on the lake. What is the code for Raya? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Neo has code 4. Raya has code 6. Ray has code 9. Gil has code 3. Rain fell on the lake. Ray has code 9. What is the code for Raya? Reply with just the digit.",
+  "last_answer": "9"
+ },
+ {
+  "i": 28,
+  "query": "Tom",
+  "look": "4",
+  "key": "2",
+  "first": "Toma has code 4. Ola has code 7. Tom has code 2. Toma has code 4. Cam has code 8. Rain fell on the lake. What is the code for Tom? Reply with just the digit.",
+  "first_answer": "4",
+  "last": "Ola has code 7. Tom has code 2. Toma has code 4. Cam has code 8. Rain fell on the lake. Toma has code 4. What is the code for Tom? Reply with just the digit.",
+  "last_answer": "4"
+ },
+ {
+  "i": 29,
+  "query": "Eli",
+  "look": "3",
+  "key": "6",
+  "first": "Elia has code 3. Elia has code 3. Eli has code 6. Ida has code 1. Jay has code 9. Rain fell on the lake. What is the code for Eli? Reply with just the digit.",
+  "first_answer": "6",
+  "last": "Elia has code 3. Eli has code 6. Ida has code 1. Jay has code 9. Rain fell on the lake. Elia has code 3. What is the code for Eli? Reply with just the digit.",
+  "last_answer": "3"
+ },
+ {
+  "i": 30,
+  "query": "Mega",
+  "look": "9",
+  "key": "4",
+  "first": "Meg has code 9. Pam has code 5. Ola has code 2. Meg has code 9. Mega has code 4. Rain fell on the lake. What is the code for Mega? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Pam has code 5. Ola has code 2. Meg has code 9. Mega has code 4. Rain fell on the lake. Meg has code 9. What is the code for Mega? Reply with just the digit.",
+  "last_answer": "9"
+ },
+ {
+  "i": 31,
+  "query": "Jane",
+  "look": "8",
+  "key": "2",
+  "first": "Jan has code 8. Wes has code 5. Ted has code 1. Jane has code 2. Jan has code 8. Rain fell on the lake. What is the code for Jane? Reply with just the digit.",
+  "first_answer": "2",
+  "last": "Wes has code 5. Ted has code 1. Jane has code 2. Jan has code 8. Rain fell on the lake. Jan has code 8. What is the code for Jane? Reply with just the digit.",
+  "last_answer": "8"
+ },
+ {
+  "i": 32,
+  "query": "Gust",
+  "look": "4",
+  "key": "1",
+  "first": "Gus has code 4. Gust has code 1. Gus has code 4. Mel has code 6. Val has code 5. Rain fell on the lake. What is the code for Gust? Reply with just the digit.",
+  "first_answer": "6",
+  "last": "Gust has code 1. Gus has code 4. Mel has code 6. Val has code 5. Rain fell on the lake. Gus has code 4. What is the code for Gust? Reply with just the digit.",
+  "last_answer": "4"
+ },
+ {
+  "i": 33,
+  "query": "Mia",
+  "look": "3",
+  "key": "8",
+  "first": "Miah has code 3. Val has code 6. Miah has code 3. Pam has code 7. Mia has code 8. Rain fell on the lake. What is the code for Mia? Reply with just the digit.",
+  "first_answer": "7",
+  "last": "Val has code 6. Miah has code 3. Pam has code 7. Mia has code 8. Rain fell on the lake. Miah has code 3. What is the code for Mia? Reply with just the digit.",
+  "last_answer": "3"
+ },
+ {
+  "i": 34,
+  "query": "Ada",
+  "look": "9",
+  "key": "1",
+  "first": "Adam has code 9. Val has code 4. Uri has code 6. Adam has code 9. Ada has code 1. Rain fell on the lake. What is the code for Ada? Reply with just the digit.",
+  "first_answer": "1",
+  "last": "Val has code 4. Uri has code 6. Adam has code 9. Ada has code 1. Rain fell on the lake. Adam has code 9. What is the code for Ada? Reply with just the digit.",
+  "last_answer": "9"
+ },
+ {
+  "i": 35,
+  "query": "Kimi",
+  "look": "6",
+  "key": "1",
+  "first": "Kim has code 6. Zane has code 9. Kimi has code 1. Ted has code 7. Kim has code 6. Rain fell on the lake. What is the code for Kimi? Reply with just the digit.",
+  "first_answer": "6",
+  "last": "Zane has code 9. Kimi has code 1. Ted has code 7. Kim has code 6. Rain fell on the lake. Kim has code 6. What is the code for Kimi? Reply with just the digit.",
+  "last_answer": "6"
+ },
+ {
+  "i": 36,
+  "query": "Jon",
+  "look": "8",
+  "key": "5",
+  "first": "Jona has code 8. Jon has code 5. Jona has code 8. Gary has code 4. Finn has code 2. Rain fell on the lake. What is the code for Jon? Reply with just the digit.",
+  "first_answer": "8",
+  "last": "Jon has code 5. Jona has code 8. Gary has code 4. Finn has code 2. Rain fell on the lake. Jona has code 8. What is the code for Jon? Reply with just the digit.",
+  "last_answer": "8"
+ },
+ {
+  "i": 37,
+  "query": "Miah",
+  "look": "4",
+  "key": "5",
+  "first": "Mia has code 4. Zane has code 9. Miah has code 5. Ida has code 6. Mia has code 4. Rain fell on the lake. What is the code for Miah? Reply with just the digit.",
+  "first_answer": "4",
+  "last": "Zane has code 9. Miah has code 5. Ida has code 6. Mia has code 4. Rain fell on the lake. Mia has code 4. What is the code for Miah? Reply with just the digit.",
+  "last_answer": "4"
+ },
+ {
+  "i": 38,
+  "query": "Miah",
+  "look": "1",
+  "key": "7",
+  "first": "Mia has code 1. Gale has code 9. Miah has code 7. Mia has code 1. Luis has code 4. Rain fell on the lake. What is the code for Miah? Reply with just the digit.",
+  "first_answer": "4",
+  "last": "Gale has code 9. Miah has code 7. Mia has code 1. Luis has code 4. Rain fell on the lake. Mia has code 1. What is the code for Miah? Reply with just the digit.",
+  "last_answer": "1"
+ },
+ {
+  "i": 39,
+  "query": "Kim",
+  "look": "3",
+  "key": "1",
+  "first": "Kimi has code 3. Noah has code 9. Kim has code 1. Carl has code 4. Kimi has code 3. Rain fell on the lake. What is the code for Kim? Reply with just the digit.",
+  "first_answer": "3",
+  "last": "Noah has code 9. Kim has code 1. Carl has code 4. Kimi has code 3. Rain fell on the lake. Kimi has code 3. What is the code for Kim? Reply with just the digit.",
+  "last_answer": "3"
+ },
+ {
+  "i": 40,
+  "query": "Jona",
+  "look": "4",
+  "key": "5",
+  "first": "Jon has code 4. Val has code 6. Jon has code 4. Jona has code 5. Don has code 9. Rain fell on the lake. What is the code for Jona? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Val has code 6. Jon has code 4. Jona has code 5. Don has code 9. Rain fell on the lake. Jon has code 4. What is the code for Jona? Reply with just the digit.",
+  "last_answer": "4"
+ },
+ {
+  "i": 41,
+  "query": "Ian",
+  "look": "5",
+  "key": "8",
+  "first": "Iana has code 5. Ian has code 8. Fox has code 1. Iana has code 5. Bert has code 4. Rain fell on the lake. What is the code for Ian? Reply with just the digit.",
+  "first_answer": "5",
+  "last": "Ian has code 8. Fox has code 1. Iana has code 5. Bert has code 4. Rain fell on the lake. Iana has code 5. What is the code for Ian? Reply with just the digit.",
+  "last_answer": "5"
+ },
+ {
+  "i": 42,
+  "query": "Tom",
+  "look": "7",
+  "key": "1",
+  "first": "Toma has code 7. Toma has code 7. Hao has code 4. Gil has code 9. Tom has code 1. Rain fell on the lake. What is the code for Tom? Reply with just the digit.",
+  "first_answer": "4",
+  "last": "Toma has code 7. Hao has code 4. Gil has code 9. Tom has code 1. Rain fell on the lake. Toma has code 7. What is the code for Tom? Reply with just the digit.",
+  "last_answer": "7"
+ },
+ {
+  "i": 43,
+  "query": "Alia",
+  "look": "4",
+  "key": "1",
+  "first": "Ali has code 4. Ida has code 3. Ali has code 4. Val has code 5. Alia has code 1. Rain fell on the lake. What is the code for Alia? Reply with just the digit.",
+  "first_answer": "1",
+  "last": "Ida has code 3. Ali has code 4. Val has code 5. Alia has code 1. Rain fell on the lake. Ali has code 4. What is the code for Alia? Reply with just the digit.",
+  "last_answer": "4"
+ },
+ {
+  "i": 44,
+  "query": "Ali",
+  "look": "6",
+  "key": "3",
+  "first": "Alia has code 6. Ali has code 3. Alia has code 6. Gale has code 5. Ola has code 9. Rain fell on the lake. What is the code for Ali? Reply with just the digit.",
+  "first_answer": "6",
+  "last": "Ali has code 3. Alia has code 6. Gale has code 5. Ola has code 9. Rain fell on the lake. Alia has code 6. What is the code for Ali? Reply with just the digit.",
+  "last_answer": "6"
+ },
+ {
+  "i": 45,
+  "query": "Ray",
+  "look": "5",
+  "key": "7",
+  "first": "Raya has code 5. Ted has code 8. Ida has code 1. Raya has code 5. Ray has code 7. Rain fell on the lake. What is the code for Ray? Reply with just the digit.",
+  "first_answer": "7",
+  "last": "Ted has code 8. Ida has code 1. Raya has code 5. Ray has code 7. Rain fell on the lake. Raya has code 5. What is the code for Ray? Reply with just the digit.",
+  "last_answer": "5"
+ },
+ {
+  "i": 46,
+  "query": "Elia",
+  "look": "5",
+  "key": "3",
+  "first": "Eli has code 5. Eli has code 5. Elia has code 3. Rita has code 8. Mara has code 9. Rain fell on the lake. What is the code for Elia? Reply with just the digit.",
+  "first_answer": "3",
+  "last": "Eli has code 5. Elia has code 3. Rita has code 8. Mara has code 9. Rain fell on the lake. Eli has code 5. What is the code for Elia? Reply with just the digit.",
+  "last_answer": "5"
+ },
+ {
+  "i": 47,
+  "query": "Ian",
+  "look": "9",
+  "key": "7",
+  "first": "Iana has code 9. Beth has code 5. Iana has code 9. Ruth has code 3. Ian has code 7. Rain fell on the lake. What is the code for Ian? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Beth has code 5. Iana has code 9. Ruth has code 3. Ian has code 7. Rain fell on the lake. Iana has code 9. What is the code for Ian? Reply with just the digit.",
+  "last_answer": "9"
+ },
+ {
+  "i": 48,
+  "query": "Iana",
+  "look": "4",
+  "key": "9",
+  "first": "Ian has code 4. Iana has code 9. Don has code 6. Finn has code 2. Ian has code 4. Rain fell on the lake. What is the code for Iana? Reply with just the digit.",
+  "first_answer": "4",
+  "last": "Iana has code 9. Don has code 6. Finn has code 2. Ian has code 4. Rain fell on the lake. Ian has code 4. What is the code for Iana? Reply with just the digit.",
+  "last_answer": "4"
+ },
+ {
+  "i": 49,
+  "query": "Meg",
+  "look": "1",
+  "key": "6",
+  "first": "Mega has code 1. Luis has code 4. Ola has code 9. Mega has code 1. Meg has code 6. Rain fell on the lake. What is the code for Meg? Reply with just the digit.",
+  "first_answer": "1",
+  "last": "Luis has code 4. Ola has code 9. Mega has code 1. Meg has code 6. Rain fell on the lake. Mega has code 1. What is the code for Meg? Reply with just the digit.",
+  "last_answer": "1"
+ },
+ {
+  "i": 50,
+  "query": "Gus",
+  "look": "5",
+  "key": "8",
+  "first": "Gust has code 5. Gus has code 8. Mara has code 4. Gust has code 5. Pam has code 9. Rain fell on the lake. What is the code for Gus? Reply with just the digit.",
+  "first_answer": "5",
+  "last": "Gus has code 8. Mara has code 4. Gust has code 5. Pam has code 9. Rain fell on the lake. Gust has code 5. What is the code for Gus? Reply with just the digit.",
+  "last_answer": "5"
+ },
+ {
+  "i": 51,
+  "query": "Iana",
+  "look": "3",
+  "key": "8",
+  "first": "Ian has code 3. Iana has code 8. Ian has code 3. Ted has code 4. Pam has code 5. Rain fell on the lake. What is the code for Iana? Reply with just the digit.",
+  "first_answer": "3",
+  "last": "Iana has code 8. Ian has code 3. Ted has code 4. Pam has code 5. Rain fell on the lake. Ian has code 3. What is the code for Iana? Reply with just the digit.",
+  "last_answer": "3"
+ },
+ {
+  "i": 52,
+  "query": "Leon",
+  "look": "7",
+  "key": "6",
+  "first": "Leo has code 7. Iris has code 8. Don has code 9. Leo has code 7. Leon has code 6. Rain fell on the lake. What is the code for Leon? Reply with just the digit.",
+  "first_answer": "7",
+  "last": "Iris has code 8. Don has code 9. Leo has code 7. Leon has code 6. Rain fell on the lake. Leo has code 7. What is the code for Leon? Reply with just the digit.",
+  "last_answer": "7"
+ },
+ {
+  "i": 53,
+  "query": "Jan",
+  "look": "9",
+  "key": "1",
+  "first": "Jane has code 9. Iris has code 3. Jane has code 9. Jan has code 1. Dina has code 5. Rain fell on the lake. What is the code for Jan? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Iris has code 3. Jane has code 9. Jan has code 1. Dina has code 5. Rain fell on the lake. Jane has code 9. What is the code for Jan? Reply with just the digit.",
+  "last_answer": "9"
+ },
+ {
+  "i": 54,
+  "query": "Ben",
+  "look": "9",
+  "key": "3",
+  "first": "Beny has code 9. Amy has code 2. Ben has code 3. Beny has code 9. Zane has code 4. Rain fell on the lake. What is the code for Ben? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Amy has code 2. Ben has code 3. Beny has code 9. Zane has code 4. Rain fell on the lake. Beny has code 9. What is the code for Ben? Reply with just the digit.",
+  "last_answer": "9"
+ },
+ {
+  "i": 55,
+  "query": "Jona",
+  "look": "4",
+  "key": "7",
+  "first": "Jon has code 4. Luke has code 2. Jona has code 7. Clay has code 1. Jon has code 4. Rain fell on the lake. What is the code for Jona? Reply with just the digit.",
+  "first_answer": "7",
+  "last": "Luke has code 2. Jona has code 7. Clay has code 1. Jon has code 4. Rain fell on the lake. Jon has code 4. What is the code for Jona? Reply with just the digit.",
+  "last_answer": "4"
+ },
+ {
+  "i": 56,
+  "query": "Tom",
+  "look": "1",
+  "key": "5",
+  "first": "Toma has code 1. Mel has code 6. Zac has code 7. Tom has code 5. Toma has code 1. Rain fell on the lake. What is the code for Tom? Reply with just the digit.",
+  "first_answer": "1",
+  "last": "Mel has code 6. Zac has code 7. Tom has code 5. Toma has code 1. Rain fell on the lake. Toma has code 1. What is the code for Tom? Reply with just the digit.",
+  "last_answer": "1"
+ },
+ {
+  "i": 57,
+  "query": "Beny",
+  "look": "1",
+  "key": "4",
+  "first": "Ben has code 1. Val has code 5. Ben has code 1. Beny has code 4. Hugo has code 2. Rain fell on the lake. What is the code for Beny? Reply with just the digit.",
+  "first_answer": "1",
+  "last": "Val has code 5. Ben has code 1. Beny has code 4. Hugo has code 2. Rain fell on the lake. Ben has code 1. What is the code for Beny? Reply with just the digit.",
+  "last_answer": "1"
+ },
+ {
+  "i": 58,
+  "query": "Ali",
+  "look": "8",
+  "key": "6",
+  "first": "Alia has code 8. Ali has code 6. Nora has code 5. Alia has code 8. Mara has code 1. Rain fell on the lake. What is the code for Ali? Reply with just the digit.",
+  "first_answer": "8",
+  "last": "Ali has code 6. Nora has code 5. Alia has code 8. Mara has code 1. Rain fell on the lake. Alia has code 8. What is the code for Ali? Reply with just the digit.",
+  "last_answer": "8"
+ },
+ {
+  "i": 59,
+  "query": "Raya",
+  "look": "9",
+  "key": "2",
+  "first": "Ray has code 9. Raya has code 2. Uri has code 1. Mel has code 5. Ray has code 9. Rain fell on the lake. What is the code for Raya? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Raya has code 2. Uri has code 1. Mel has code 5. Ray has code 9. Rain fell on the lake. Ray has code 9. What is the code for Raya? Reply with just the digit.",
+  "last_answer": "9"
+ },
+ {
+  "i": 60,
+  "query": "Lou",
+  "look": "8",
+  "key": "2",
+  "first": "Lous has code 8. Lous has code 8. Ted has code 5. Noah has code 4. Lou has code 2. Rain fell on the lake. What is the code for Lou? Reply with just the digit.",
+  "first_answer": "4",
+  "last": "Lous has code 8. Ted has code 5. Noah has code 4. Lou has code 2. Rain fell on the lake. Lous has code 8. What is the code for Lou? Reply with just the digit.",
+  "last_answer": "8"
+ },
+ {
+  "i": 61,
+  "query": "Even",
+  "look": "7",
+  "key": "4",
+  "first": "Eve has code 7. Clay has code 8. Eve has code 7. Bert has code 5. Even has code 4. Rain fell on the lake. What is the code for Even? Reply with just the digit.",
+  "first_answer": "4",
+  "last": "Clay has code 8. Eve has code 7. Bert has code 5. Even has code 4. Rain fell on the lake. Eve has code 7. What is the code for Even? Reply with just the digit.",
+  "last_answer": "7"
+ },
+ {
+  "i": 62,
+  "query": "Adam",
+  "look": "9",
+  "key": "8",
+  "first": "Ada has code 9. Neo has code 3. Ada has code 9. Eric has code 6. Adam has code 8. Rain fell on the lake. What is the code for Adam? Reply with just the digit.",
+  "first_answer": "6",
+  "last": "Neo has code 3. Ada has code 9. Eric has code 6. Adam has code 8. Rain fell on the lake. Ada has code 9. What is the code for Adam? Reply with just the digit.",
+  "last_answer": "9"
+ },
+ {
+  "i": 63,
+  "query": "Kimi",
+  "look": "9",
+  "key": "5",
+  "first": "Kim has code 9. Kim has code 9. John has code 8. Kimi has code 5. Pam has code 1. Rain fell on the lake. What is the code for Kimi? Reply with just the digit.",
+  "first_answer": "5",
+  "last": "Kim has code 9. John has code 8. Kimi has code 5. Pam has code 1. Rain fell on the lake. Kim has code 9. What is the code for Kimi? Reply with just the digit.",
+  "last_answer": "9"
+ },
+ {
+  "i": 64,
+  "query": "Eve",
+  "look": "7",
+  "key": "6",
+  "first": "Even has code 7. Even has code 7. Lea has code 5. Zane has code 2. Eve has code 6. Rain fell on the lake. What is the code for Eve? Reply with just the digit.",
+  "first_answer": "7",
+  "last": "Even has code 7. Lea has code 5. Zane has code 2. Eve has code 6. Rain fell on the lake. Even has code 7. What is the code for Eve? Reply with just the digit.",
+  "last_answer": "7"
+ },
+ {
+  "i": 65,
+  "query": "Jona",
+  "look": "9",
+  "key": "6",
+  "first": "Jon has code 9. Jona has code 6. Ted has code 5. Jon has code 9. Zac has code 7. Rain fell on the lake. What is the code for Jona? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Jona has code 6. Ted has code 5. Jon has code 9. Zac has code 7. Rain fell on the lake. Jon has code 9. What is the code for Jona? Reply with just the digit.",
+  "last_answer": "9"
+ },
+ {
+  "i": 66,
+  "query": "Lou",
+  "look": "8",
+  "key": "9",
+  "first": "Lous has code 8. Lous has code 8. Jay has code 4. Lou has code 9. Don has code 7. Rain fell on the lake. What is the code for Lou? Reply with just the digit.",
+  "first_answer": "4",
+  "last": "Lous has code 8. Jay has code 4. Lou has code 9. Don has code 7. Rain fell on the lake. Lous has code 8. What is the code for Lou? Reply with just the digit.",
+  "last_answer": "8"
+ },
+ {
+  "i": 67,
+  "query": "Ada",
+  "look": "6",
+  "key": "2",
+  "first": "Adam has code 6. Adam has code 6. Ada has code 2. Bert has code 1. Ted has code 7. Rain fell on the lake. What is the code for Ada? Reply with just the digit.",
+  "first_answer": "2",
+  "last": "Adam has code 6. Ada has code 2. Bert has code 1. Ted has code 7. Rain fell on the lake. Adam has code 6. What is the code for Ada? Reply with just the digit.",
+  "last_answer": "6"
+ },
+ {
+  "i": 68,
+  "query": "Jane",
+  "look": "7",
+  "key": "8",
+  "first": "Jan has code 7. Wes has code 9. Jan has code 7. Jane has code 8. Finn has code 1. Rain fell on the lake. What is the code for Jane? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Wes has code 9. Jan has code 7. Jane has code 8. Finn has code 1. Rain fell on the lake. Jan has code 7. What is the code for Jane? Reply with just the digit.",
+  "last_answer": "7"
+ },
+ {
+  "i": 69,
+  "query": "Jon",
+  "look": "9",
+  "key": "2",
+  "first": "Jona has code 9. Jon has code 2. Bob has code 1. Hao has code 8. Jona has code 9. Rain fell on the lake. What is the code for Jon? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Jon has code 2. Bob has code 1. Hao has code 8. Jona has code 9. Rain fell on the lake. Jona has code 9. What is the code for Jon? Reply with just the digit.",
+  "last_answer": "9"
+ },
+ {
+  "i": 70,
+  "query": "Ali",
+  "look": "1",
+  "key": "5",
+  "first": "Alia has code 1. Sky has code 8. Iris has code 2. Ali has code 5. Alia has code 1. Rain fell on the lake. What is the code for Ali? Reply with just the digit.",
+  "first_answer": "1",
+  "last": "Sky has code 8. Iris has code 2. Ali has code 5. Alia has code 1. Rain fell on the lake. Alia has code 1. What is the code for Ali? Reply with just the digit.",
+  "last_answer": "1"
+ },
+ {
+  "i": 71,
+  "query": "Ray",
+  "look": "3",
+  "key": "4",
+  "first": "Raya has code 3. Mel has code 6. Raya has code 3. Pete has code 9. Ray has code 4. Rain fell on the lake. What is the code for Ray? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Mel has code 6. Raya has code 3. Pete has code 9. Ray has code 4. Rain fell on the lake. Raya has code 3. What is the code for Ray? Reply with just the digit.",
+  "last_answer": "3"
+ },
+ {
+  "i": 72,
+  "query": "Adam",
+  "look": "6",
+  "key": "2",
+  "first": "Ada has code 6. Ada has code 6. Rex has code 5. Dina has code 7. Adam has code 2. Rain fell on the lake. What is the code for Adam? Reply with just the digit.",
+  "first_answer": "2",
+  "last": "Ada has code 6. Rex has code 5. Dina has code 7. Adam has code 2. Rain fell on the lake. Ada has code 6. What is the code for Adam? Reply with just the digit.",
+  "last_answer": "6"
+ },
+ {
+  "i": 73,
+  "query": "Even",
+  "look": "1",
+  "key": "7",
+  "first": "Eve has code 1. Even has code 7. Uri has code 5. Eve has code 1. Cam has code 4. Rain fell on the lake. What is the code for Even? Reply with just the digit.",
+  "first_answer": "1",
+  "last": "Even has code 7. Uri has code 5. Eve has code 1. Cam has code 4. Rain fell on the lake. Eve has code 1. What is the code for Even? Reply with just the digit.",
+  "last_answer": "1"
+ },
+ {
+  "i": 74,
+  "query": "Eli",
+  "look": "4",
+  "key": "8",
+  "first": "Elia has code 4. Ruth has code 1. Elia has code 4. Eli has code 8. Nora has code 3. Rain fell on the lake. What is the code for Eli? Reply with just the digit.",
+  "first_answer": "3",
+  "last": "Ruth has code 1. Elia has code 4. Eli has code 8. Nora has code 3. Rain fell on the lake. Elia has code 4. What is the code for Eli? Reply with just the digit.",
+  "last_answer": "4"
+ },
+ {
+  "i": 75,
+  "query": "Jane",
+  "look": "2",
+  "key": "8",
+  "first": "Jan has code 2. Jan has code 2. Neo has code 1. Hugo has code 3. Jane has code 8. Rain fell on the lake. What is the code for Jane? Reply with just the digit.",
+  "first_answer": "8",
+  "last": "Jan has code 2. Neo has code 1. Hugo has code 3. Jane has code 8. Rain fell on the lake. Jan has code 2. What is the code for Jane? Reply with just the digit.",
+  "last_answer": "2"
+ },
+ {
+  "i": 76,
+  "query": "Mega",
+  "look": "4",
+  "key": "8",
+  "first": "Meg has code 4. Meg has code 4. John has code 2. Ida has code 7. Mega has code 8. Rain fell on the lake. What is the code for Mega? Reply with just the digit.",
+  "first_answer": "8",
+  "last": "Meg has code 4. John has code 2. Ida has code 7. Mega has code 8. Rain fell on the lake. Meg has code 4. What is the code for Mega? Reply with just the digit.",
+  "last_answer": "4"
+ },
+ {
+  "i": 77,
+  "query": "Kim",
+  "look": "3",
+  "key": "8",
+  "first": "Kimi has code 3. Kimi has code 3. Kim has code 8. Uri has code 6. Hao has code 2. Rain fell on the lake. What is the code for Kim? Reply with just the digit.",
+  "first_answer": "3",
+  "last": "Kimi has code 3. Kim has code 8. Uri has code 6. Hao has code 2. Rain fell on the lake. Kimi has code 3. What is the code for Kim? Reply with just the digit.",
+  "last_answer": "3"
+ },
+ {
+  "i": 78,
+  "query": "Ben",
+  "look": "2",
+  "key": "8",
+  "first": "Beny has code 2. Mel has code 9. Ben has code 8. Beny has code 2. Pete has code 3. Rain fell on the lake. What is the code for Ben? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Mel has code 9. Ben has code 8. Beny has code 2. Pete has code 3. Rain fell on the lake. Beny has code 2. What is the code for Ben? Reply with just the digit.",
+  "last_answer": "2"
+ },
+ {
+  "i": 79,
+  "query": "Eve",
+  "look": "9",
+  "key": "4",
+  "first": "Even has code 9. Even has code 9. Fox has code 7. Eve has code 4. Hugo has code 3. Rain fell on the lake. What is the code for Eve? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Even has code 9. Fox has code 7. Eve has code 4. Hugo has code 3. Rain fell on the lake. Even has code 9. What is the code for Eve? Reply with just the digit.",
+  "last_answer": "9"
+ },
+ {
+  "i": 80,
+  "query": "Beny",
+  "look": "7",
+  "key": "5",
+  "first": "Ben has code 7. Beny has code 5. Mel has code 6. Luis has code 9. Ben has code 7. Rain fell on the lake. What is the code for Beny? Reply with just the digit.",
+  "first_answer": "7",
+  "last": "Beny has code 5. Mel has code 6. Luis has code 9. Ben has code 7. Rain fell on the lake. Ben has code 7. What is the code for Beny? Reply with just the digit.",
+  "last_answer": "7"
+ },
+ {
+  "i": 81,
+  "query": "Jon",
+  "look": "6",
+  "key": "7",
+  "first": "Jona has code 6. Jona has code 6. Beth has code 2. Clay has code 1. Jon has code 7. Rain fell on the lake. What is the code for Jon? Reply with just the digit.",
+  "first_answer": "6",
+  "last": "Jona has code 6. Beth has code 2. Clay has code 1. Jon has code 7. Rain fell on the lake. Jona has code 6. What is the code for Jon? Reply with just the digit.",
+  "last_answer": "6"
+ },
+ {
+  "i": 82,
+  "query": "Ben",
+  "look": "8",
+  "key": "3",
+  "first": "Beny has code 8. Beny has code 8. Mel has code 5. Ben has code 3. Gale has code 9. Rain fell on the lake. What is the code for Ben? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Beny has code 8. Mel has code 5. Ben has code 3. Gale has code 9. Rain fell on the lake. Beny has code 8. What is the code for Ben? Reply with just the digit.",
+  "last_answer": "8"
+ },
+ {
+  "i": 83,
+  "query": "Alia",
+  "look": "3",
+  "key": "5",
+  "first": "Ali has code 3. Ali has code 3. Alia has code 5. Wes has code 1. Bert has code 8. Rain fell on the lake. What is the code for Alia? Reply with just the digit.",
+  "first_answer": "3",
+  "last": "Ali has code 3. Alia has code 5. Wes has code 1. Bert has code 8. Rain fell on the lake. Ali has code 3. What is the code for Alia? Reply with just the digit.",
+  "last_answer": "3"
+ },
+ {
+  "i": 84,
+  "query": "Ian",
+  "look": "7",
+  "key": "2",
+  "first": "Iana has code 7. Bert has code 9. Ian has code 2. Mel has code 1. Iana has code 7. Rain fell on the lake. What is the code for Ian? Reply with just the digit.",
+  "first_answer": "7",
+  "last": "Bert has code 9. Ian has code 2. Mel has code 1. Iana has code 7. Rain fell on the lake. Iana has code 7. What is the code for Ian? Reply with just the digit.",
+  "last_answer": "7"
+ },
+ {
+  "i": 85,
+  "query": "Eli",
+  "look": "3",
+  "key": "9",
+  "first": "Elia has code 3. Elia has code 3. Ida has code 6. Eli has code 9. Lea has code 2. Rain fell on the lake. What is the code for Eli? Reply with just the digit.",
+  "first_answer": "6",
+  "last": "Elia has code 3. Ida has code 6. Eli has code 9. Lea has code 2. Rain fell on the lake. Elia has code 3. What is the code for Eli? Reply with just the digit.",
+  "last_answer": "3"
+ },
+ {
+  "i": 86,
+  "query": "Leo",
+  "look": "7",
+  "key": "3",
+  "first": "Leon has code 7. Eric has code 2. Wes has code 8. Leo has code 3. Leon has code 7. Rain fell on the lake. What is the code for Leo? Reply with just the digit.",
+  "first_answer": "7",
+  "last": "Eric has code 2. Wes has code 8. Leo has code 3. Leon has code 7. Rain fell on the lake. Leon has code 7. What is the code for Leo? Reply with just the digit.",
+  "last_answer": "7"
+ },
+ {
+  "i": 87,
+  "query": "Kimi",
+  "look": "7",
+  "key": "4",
+  "first": "Kim has code 7. Kimi has code 4. Ruth has code 1. Kim has code 7. Ted has code 3. Rain fell on the lake. What is the code for Kimi? Reply with just the digit.",
+  "first_answer": "7",
+  "last": "Kimi has code 4. Ruth has code 1. Kim has code 7. Ted has code 3. Rain fell on the lake. Kim has code 7. What is the code for Kimi? Reply with just the digit.",
+  "last_answer": "7"
+ },
+ {
+  "i": 88,
+  "query": "Leo",
+  "look": "6",
+  "key": "1",
+  "first": "Leon has code 6. Leo has code 1. Cam has code 8. Rex has code 7. Leon has code 6. Rain fell on the lake. What is the code for Leo? Reply with just the digit.",
+  "first_answer": "6",
+  "last": "Leo has code 1. Cam has code 8. Rex has code 7. Leon has code 6. Rain fell on the lake. Leon has code 6. What is the code for Leo? Reply with just the digit.",
+  "last_answer": "6"
+ },
+ {
+  "i": 89,
+  "query": "Toma",
+  "look": "3",
+  "key": "5",
+  "first": "Tom has code 3. Iris has code 4. Toma has code 5. Mel has code 7. Tom has code 3. Rain fell on the lake. What is the code for Toma? Reply with just the digit.",
+  "first_answer": "7",
+  "last": "Iris has code 4. Toma has code 5. Mel has code 7. Tom has code 3. Rain fell on the lake. Tom has code 3. What is the code for Toma? Reply with just the digit.",
+  "last_answer": "3"
+ },
+ {
+  "i": 90,
+  "query": "Miah",
+  "look": "2",
+  "key": "7",
+  "first": "Mia has code 2. Mia has code 2. Miah has code 7. Ida has code 5. Eva has code 9. Rain fell on the lake. What is the code for Miah? Reply with just the digit.",
+  "first_answer": "7",
+  "last": "Mia has code 2. Miah has code 7. Ida has code 5. Eva has code 9. Rain fell on the lake. Mia has code 2. What is the code for Miah? Reply with just the digit.",
+  "last_answer": "2"
+ },
+ {
+  "i": 91,
+  "query": "Toma",
+  "look": "3",
+  "key": "8",
+  "first": "Tom has code 3. Toma has code 8. Beth has code 1. Eva has code 9. Tom has code 3. Rain fell on the lake. What is the code for Toma? Reply with just the digit.",
+  "first_answer": "3",
+  "last": "Toma has code 8. Beth has code 1. Eva has code 9. Tom has code 3. Rain fell on the lake. Tom has code 3. What is the code for Toma? Reply with just the digit.",
+  "last_answer": "3"
+ },
+ {
+  "i": 92,
+  "query": "Elia",
+  "look": "4",
+  "key": "9",
+  "first": "Eli has code 4. Neo has code 8. Eli has code 4. Ted has code 7. Elia has code 9. Rain fell on the lake. What is the code for Elia? Reply with just the digit.",
+  "first_answer": "9",
+  "last": "Neo has code 8. Eli has code 4. Ted has code 7. Elia has code 9. Rain fell on the lake. Eli has code 4. What is the code for Elia? Reply with just the digit.",
+  "last_answer": "4"
+ },
+ {
+  "i": 93,
+  "query": "Lous",
+  "look": "3",
+  "key": "8",
+  "first": "Lou has code 3. Gina has code 1. Ruth has code 7. Lou has code 3. Lous has code 8. Rain fell on the lake. What is the code for Lous? Reply with just the digit.",
+  "first_answer": "3",
+  "last": "Gina has code 1. Ruth has code 7. Lou has code 3. Lous has code 8. Rain fell on the lake. Lou has code 3. What is the code for Lous? Reply with just the digit.",
+  "last_answer": "3"
+ },
+ {
+  "i": 94,
+  "query": "Mega",
+  "look": "8",
+  "key": "1",
+  "first": "Meg has code 8. Val has code 9. Mega has code 1. Meg has code 8. Hao has code 6. Rain fell on the lake. What is the code for Mega? Reply with just the digit.",
+  "first_answer": "6",
+  "last": "Val has code 9. Mega has code 1. Meg has code 8. Hao has code 6. Rain fell on the lake. Meg has code 8. What is the code for Mega? Reply with just the digit.",
+  "last_answer": "8"
+ },
+ {
+  "i": 95,
+  "query": "Raya",
+  "look": "3",
+  "key": "2",
+  "first": "Ray has code 3. Raya has code 2. Ray has code 3. Nora has code 7. Val has code 5. Rain fell on the lake. What is the code for Raya? Reply with just the digit.",
+  "first_answer": "7",
+  "last": "Raya has code 2. Ray has code 3. Nora has code 7. Val has code 5. Rain fell on the lake. Ray has code 3. What is the code for Raya? Reply with just the digit.",
+  "last_answer": "3"
+ },
+ {
+  "i": 96,
+  "query": "Elia",
+  "look": "1",
+  "key": "7",
+  "first": "Eli has code 1. Dina has code 6. Eli has code 1. Elia has code 7. Zane has code 3. Rain fell on the lake. What is the code for Elia? Reply with just the digit.",
+  "first_answer": "7",
+  "last": "Dina has code 6. Eli has code 1. Elia has code 7. Zane has code 3. Rain fell on the lake. Eli has code 1. What is the code for Elia? Reply with just the digit.",
+  "last_answer": "1"
+ }
+]

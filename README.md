@@ -18,6 +18,8 @@ In [a second small test](eight-turns/FINDING.md), we asked a question in eight t
 
 [After the turn](after-the-turn/) asked a small model twice, with the order turned round, and sent its narrowest steady wins to a larger model for a second look.
 
+[Six pictures](six-pictures/) is a first look at two small models on a lookup task, beside three pieces of old geometry.
+
 ## Why two places?
 
 The first player stands at your question and answers it as worded. The second strips the question to its bare bones, solves that, and carries the result back into your words.

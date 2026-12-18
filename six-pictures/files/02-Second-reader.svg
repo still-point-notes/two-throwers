@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="672" viewBox="0 0 1200 672" role="img" aria-labelledby="ti de" stroke-linejoin="round"><title id="ti">The second reader</title><desc id="de">Each point is SmolLM2’s answer to one page. Horizontal position is the exact weighted share of Qwen replies disagreeing with it. Points stack vertically to prevent overlap.</desc>
+<rect x="0" y="0" width="1200" height="672" rx="0" stroke="none" fill="#fbfaf5" stroke-width="1" />
+<text x="57" y="45" fill="#586B78" font-size="17" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">02   /   MEASURED    /    48 LOOKUP PAGES</text>
+<text x="55" y="105" fill="#102F42" font-size="50" text-anchor="start" font-family="Georgia, Liberation Serif, serif" font-weight="400" >The second reader</text>
+<circle cx="878" cy="83" r="9" stroke="none" fill="#1766B2" stroke-width="0" />
+<text x="898" y="91" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >Right</text>
+<circle cx="1019" cy="83" r="9" stroke="none" fill="#CF5418" stroke-width="0" />
+<text x="1039" y="91" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >Wrong</text>
+<line x1="56" y1="132" x2="1144" y2="132" stroke="#CCD6D7" fill="none" stroke-width="1.5" />
+<text x="56" y="186" fill="#102F42" font-size="26" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >SmolLM2 360M</text>
+<text x="956" y="186" fill="#1766B2" font-size="21" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >22 right</text>
+<text x="1140" y="186" fill="#CF5418" font-size="21" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >26 wrong</text>
+<line x1="82" y1="549" x2="1118" y2="549" stroke="#102F42" fill="none" stroke-width="2" />
+<line x1="82" y1="219" x2="82" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="82" y1="549" x2="82" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="82" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0</text>
+<line x1="185.6" y1="219" x2="185.6" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="185.6" y1="549" x2="185.6" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="185.6" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0.1</text>
+<line x1="289.2" y1="219" x2="289.2" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="289.2" y1="549" x2="289.2" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="289.2" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0.2</text>
+<line x1="392.8" y1="219" x2="392.8" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="392.8" y1="549" x2="392.8" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="392.8" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0.3</text>
+<line x1="496.4" y1="219" x2="496.4" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="496.4" y1="549" x2="496.4" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="496.4" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0.4</text>
+<line x1="600" y1="219" x2="600" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="600" y1="549" x2="600" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="600" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0.5</text>
+<line x1="703.6" y1="219" x2="703.6" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="703.6" y1="549" x2="703.6" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="703.6" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0.6</text>
+<line x1="807.2" y1="219" x2="807.2" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="807.2" y1="549" x2="807.2" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="807.2" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0.7</text>
+<line x1="910.8" y1="219" x2="910.8" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="910.8" y1="549" x2="910.8" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="910.8" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0.8</text>
+<line x1="1014.4" y1="219" x2="1014.4" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="1014.4" y1="549" x2="1014.4" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="1014.4" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0.9</text>
+<line x1="1118" y1="219" x2="1118" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="1118" y1="549" x2="1118" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="1118" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >1</text>
+<g class="observation"><title>Page 23 · 0.00000 · right</title>
+<circle cx="82" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 28 · 0.00000 · right</title>
+<circle cx="82" cy="511" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 40 · 0.00000 · right</title>
+<circle cx="82" cy="490" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 24 · 0.00186 · right</title>
+<circle cx="83.931" cy="469" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 34 · 0.00715 · right</title>
+<circle cx="89.412" cy="448" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 26 · 0.02264 · right</title>
+<circle cx="105.451" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 4 · 0.02500 · right</title>
+<circle cx="107.903" cy="511" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 37 · 0.03294 · right</title>
+<circle cx="116.123" cy="490" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 44 · 0.03312 · right</title>
+<circle cx="116.308" cy="469" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 25 · 0.04800 · right</title>
+<circle cx="131.723" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 35 · 0.05056 · right</title>
+<circle cx="134.381" cy="511" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 27 · 0.06512 · right</title>
+<circle cx="149.462" cy="490" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 13 · 0.09187 · right</title>
+<circle cx="177.175" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 17 · 0.10906 · right</title>
+<circle cx="194.986" cy="511" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 3 · 0.12616 · right</title>
+<circle cx="212.701" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 31 · 0.16216 · right</title>
+<circle cx="250.002" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 33 · 0.17551 · right</title>
+<circle cx="263.828" cy="511" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 18 · 0.20350 · right</title>
+<circle cx="292.828" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 21 · 0.21699 · right</title>
+<circle cx="306.807" cy="511" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 30 · 0.22415 · right</title>
+<circle cx="314.224" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 39 · 0.27600 · right</title>
+<circle cx="367.941" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 47 · 0.31513 · wrong</title>
+<circle cx="408.47" cy="532" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 48 · 0.43416 · wrong</title>
+<circle cx="531.788" cy="532" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 22 · 0.54710 · right</title>
+<circle cx="648.792" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 19 · 0.71624 · wrong</title>
+<circle cx="824.021" cy="532" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 8 · 0.72265 · wrong</title>
+<circle cx="830.67" cy="511" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 7 · 0.75396 · wrong</title>
+<circle cx="863.105" cy="532" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 45 · 0.86043 · wrong</title>
+<circle cx="973.41" cy="532" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 43 · 0.89249 · wrong</title>
+<circle cx="1006.625" cy="532" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 20 · 0.89349 · wrong</title>
+<circle cx="1007.66" cy="511" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 41 · 0.93842 · wrong</title>
+<circle cx="1054.202" cy="532" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 11 · 0.94114 · wrong</title>
+<circle cx="1057.019" cy="511" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 12 · 0.94491 · wrong</title>
+<circle cx="1060.93" cy="490" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 42 · 0.95744 · wrong</title>
+<circle cx="1073.906" cy="469" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 1 · 1.00000 · wrong</title>
+<circle cx="1118" cy="532" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 2 · 1.00000 · wrong</title>
+<circle cx="1118" cy="511" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 5 · 1.00000 · wrong</title>
+<circle cx="1118" cy="490" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 6 · 1.00000 · wrong</title>
+<circle cx="1118" cy="469" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 9 · 1.00000 · wrong</title>
+<circle cx="1118" cy="448" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 10 · 1.00000 · wrong</title>
+<circle cx="1118" cy="427" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 14 · 1.00000 · wrong</title>
+<circle cx="1118" cy="406" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 15 · 1.00000 · wrong</title>
+<circle cx="1118" cy="385" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 16 · 1.00000 · wrong</title>
+<circle cx="1118" cy="364" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 29 · 1.00000 · wrong</title>
+<circle cx="1118" cy="343" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 32 · 1.00000 · wrong</title>
+<circle cx="1118" cy="322" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 36 · 1.00000 · wrong</title>
+<circle cx="1118" cy="301" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 38 · 1.00000 · wrong</title>
+<circle cx="1118" cy="280" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 46 · 1.00000 · wrong</title>
+<circle cx="1118" cy="259" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<text x="600" y="636" fill="#102F42" font-size="24" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >Weighted disagreement  /  Qwen 0.5B + 1.5B</text>
+</svg>

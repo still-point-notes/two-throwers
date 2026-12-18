@@ -1,0 +1,1321 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Six pictures · Readers and geometry</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#e8eeed;color:#102F42;font:15px Arial,sans-serif}nav{position:sticky;top:0;overflow:auto;display:flex;background:#102f42;padding:0 max(10px, (100% - 1200px)/2);scrollbar-width:thin}a{flex:auto;text-align:center;color:white;text-decoration:none;white-space:nowrap;padding:18px 14px}a:hover,a:focus{background:#235475}section{max-width:1200px;margin:30px auto;scroll-margin-top:80px}svg{width:100%;height:auto;display:block}g.observation:hover circle{stroke:#172f43;stroke-width:3} @media print{@page{size:A4 landscape;margin:8mm}nav{display:none}section{break-inside:avoid;break-after:page;margin:0 auto;height:192mm}section:last-of-type{break-after:auto}svg{width:100%;height:100%}}
+</style><nav aria-label="Plates"><a href="#fig1">01 &nbsp; The shuffle</a><a href="#fig2">02 &nbsp; The second reader</a><a href="#fig3">03 &nbsp; The last record</a><a href="#fig4">04 &nbsp; The diagonal</a><a href="#fig5">05 &nbsp; One full turn</a><a href="#fig6">06 &nbsp; Equal bands</a></nav><main><section id="fig1"><svg xmlns="http://www.w3.org/2000/svg" width="1200" height="913" viewBox="0 0 1200 913" role="img" aria-labelledby="t1 d1" stroke-linejoin="round"><title id="t1">The shuffle</title><desc id="d1">One dot per lookup page. On Qwen most wrong answers survive fewer permutations. SmolLM2 shows more overlap. The two axes use the same scale.</desc>
+<rect x="0" y="0" width="1200" height="913" rx="0" stroke="none" fill="#fbfaf5" stroke-width="1" />
+<text x="57" y="45" fill="#586B78" font-size="17" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">01   /   MEASURED    /    96 PAGES PER READER</text>
+<text x="55" y="105" fill="#102F42" font-size="50" text-anchor="start" font-family="Georgia, Liberation Serif, serif" font-weight="400" >The shuffle</text>
+<circle cx="878" cy="83" r="9" stroke="none" fill="#1766B2" stroke-width="0" />
+<text x="898" y="91" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >Right</text>
+<circle cx="1019" cy="83" r="9" stroke="none" fill="#CF5418" stroke-width="0" />
+<text x="1039" y="91" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >Wrong</text>
+<line x1="56" y1="132" x2="1144" y2="132" stroke="#CCD6D7" fill="none" stroke-width="1.5" />
+<text x="58" y="190" fill="#102F42" font-size="27" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >Qwen 0.5B</text>
+<text x="956" y="190" fill="#1766B2" font-size="21" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >75 right</text>
+<text x="1140" y="190" fill="#CF5418" font-size="21" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >21 wrong</text>
+<line x1="73" y1="453" x2="1129" y2="453" stroke="#102F42" fill="none" stroke-width="1.8" />
+<line x1="73" y1="453" x2="73" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="73" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0</text>
+<line x1="73" y1="222" x2="73" y2="451" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="3 5"/>
+<line x1="117" y1="453" x2="117" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="117" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >1</text>
+<g class="observation"><title>Page 39 · 1 of 24 · wrong</title>
+<circle cx="117" cy="438" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="161" y1="453" x2="161" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="161" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >2</text>
+<g class="observation"><title>Page 56 · 2 of 24 · wrong</title>
+<circle cx="161" cy="438" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 86 · 2 of 24 · wrong</title>
+<circle cx="161" cy="419" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="205" y1="453" x2="205" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="205" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >3</text>
+<g class="observation"><title>Page 22 · 3 of 24 · wrong</title>
+<circle cx="205" cy="438" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="249" y1="453" x2="249" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="249" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >4</text>
+<line x1="249" y1="222" x2="249" y2="451" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="3 5"/>
+<g class="observation"><title>Page 1 · 4 of 24 · wrong</title>
+<circle cx="249" cy="438" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="293" y1="453" x2="293" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="293" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >5</text>
+<g class="observation"><title>Page 11 · 5 of 24 · right</title>
+<circle cx="293" cy="438" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 2 · 5 of 24 · wrong</title>
+<circle cx="293" cy="419" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="337" y1="453" x2="337" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="337" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >6</text>
+<g class="observation"><title>Page 14 · 6 of 24 · right</title>
+<circle cx="337" cy="438" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 17 · 6 of 24 · wrong</title>
+<circle cx="337" cy="419" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 29 · 6 of 24 · wrong</title>
+<circle cx="337" cy="400" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="381" y1="453" x2="381" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="381" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >7</text>
+<g class="observation"><title>Page 61 · 7 of 24 · wrong</title>
+<circle cx="381" cy="438" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="425" y1="453" x2="425" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="425" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >8</text>
+<line x1="425" y1="222" x2="425" y2="451" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="3 5"/>
+<g class="observation"><title>Page 10 · 8 of 24 · wrong</title>
+<circle cx="425" cy="438" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 35 · 8 of 24 · wrong</title>
+<circle cx="425" cy="419" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="469" y1="453" x2="469" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="469" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >9</text>
+<g class="observation"><title>Page 25 · 9 of 24 · wrong</title>
+<circle cx="469" cy="438" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 75 · 9 of 24 · wrong</title>
+<circle cx="469" cy="419" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="513" y1="453" x2="513" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="513" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >10</text>
+<g class="observation"><title>Page 19 · 10 of 24 · right</title>
+<circle cx="513" cy="438" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 74 · 10 of 24 · wrong</title>
+<circle cx="513" cy="419" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="557" y1="453" x2="557" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="557" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >11</text>
+<g class="observation"><title>Page 12 · 11 of 24 · wrong</title>
+<circle cx="557" cy="438" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 41 · 11 of 24 · wrong</title>
+<circle cx="557" cy="419" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="601" y1="453" x2="601" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="601" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >12</text>
+<line x1="601" y1="222" x2="601" y2="451" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="3 5"/>
+<g class="observation"><title>Page 3 · 12 of 24 · right</title>
+<circle cx="601" cy="438" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 73 · 12 of 24 · right</title>
+<circle cx="601" cy="419" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 78 · 12 of 24 · right</title>
+<circle cx="601" cy="400" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 77 · 12 of 24 · wrong</title>
+<circle cx="601" cy="381" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="645" y1="453" x2="645" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="645" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >13</text>
+<g class="observation"><title>Page 55 · 13 of 24 · right</title>
+<circle cx="645" cy="438" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 58 · 13 of 24 · wrong</title>
+<circle cx="645" cy="419" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="689" y1="453" x2="689" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="689" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >14</text>
+<g class="observation"><title>Page 51 · 14 of 24 · right</title>
+<circle cx="689" cy="438" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 92 · 14 of 24 · right</title>
+<circle cx="689" cy="419" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<line x1="733" y1="453" x2="733" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="733" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >15</text>
+<g class="observation"><title>Page 46 · 15 of 24 · right</title>
+<circle cx="733" cy="438" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<line x1="777" y1="453" x2="777" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="777" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >16</text>
+<line x1="777" y1="222" x2="777" y2="451" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="3 5"/>
+<g class="observation"><title>Page 16 · 16 of 24 · right</title>
+<circle cx="777" cy="438" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 45 · 16 of 24 · right</title>
+<circle cx="777" cy="419" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 48 · 16 of 24 · right</title>
+<circle cx="777" cy="400" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 50 · 16 of 24 · right</title>
+<circle cx="777" cy="381" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 52 · 16 of 24 · right</title>
+<circle cx="777" cy="362" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 82 · 16 of 24 · right</title>
+<circle cx="777" cy="343" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 13 · 16 of 24 · wrong</title>
+<circle cx="777" cy="324" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 66 · 16 of 24 · wrong</title>
+<circle cx="777" cy="305" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="821" y1="453" x2="821" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="821" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >17</text>
+<g class="observation"><title>Page 44 · 17 of 24 · right</title>
+<circle cx="821" cy="438" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 47 · 17 of 24 · right</title>
+<circle cx="821" cy="419" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 94 · 17 of 24 · right</title>
+<circle cx="821" cy="400" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<line x1="865" y1="453" x2="865" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="865" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >18</text>
+<g class="observation"><title>Page 6 · 18 of 24 · right</title>
+<circle cx="865" cy="438" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 24 · 18 of 24 · right</title>
+<circle cx="865" cy="419" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 30 · 18 of 24 · right</title>
+<circle cx="865" cy="400" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 60 · 18 of 24 · right</title>
+<circle cx="865" cy="381" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 85 · 18 of 24 · right</title>
+<circle cx="865" cy="362" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 88 · 18 of 24 · right</title>
+<circle cx="865" cy="343" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 20 · 18 of 24 · wrong</title>
+<circle cx="865" cy="324" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="909" y1="453" x2="909" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="909" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >19</text>
+<g class="observation"><title>Page 7 · 19 of 24 · right</title>
+<circle cx="909" cy="438" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 15 · 19 of 24 · right</title>
+<circle cx="909" cy="419" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 49 · 19 of 24 · right</title>
+<circle cx="909" cy="400" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 76 · 19 of 24 · right</title>
+<circle cx="909" cy="381" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<line x1="953" y1="453" x2="953" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="953" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >20</text>
+<line x1="953" y1="222" x2="953" y2="451" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="3 5"/>
+<g class="observation"><title>Page 4 · 20 of 24 · right</title>
+<circle cx="953" cy="438" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 8 · 20 of 24 · right</title>
+<circle cx="953" cy="419" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 27 · 20 of 24 · right</title>
+<circle cx="953" cy="400" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 42 · 20 of 24 · right</title>
+<circle cx="953" cy="381" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 54 · 20 of 24 · right</title>
+<circle cx="953" cy="362" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 68 · 20 of 24 · right</title>
+<circle cx="953" cy="343" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 71 · 20 of 24 · right</title>
+<circle cx="953" cy="324" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 81 · 20 of 24 · right</title>
+<circle cx="953" cy="305" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 84 · 20 of 24 · right</title>
+<circle cx="953" cy="286" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 90 · 20 of 24 · right</title>
+<circle cx="953" cy="267" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 93 · 20 of 24 · right</title>
+<circle cx="953" cy="248" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 95 · 20 of 24 · right</title>
+<circle cx="953" cy="229" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<line x1="997" y1="453" x2="997" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="997" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >21</text>
+<g class="observation"><title>Page 26 · 21 of 24 · right</title>
+<circle cx="997" cy="438" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 28 · 21 of 24 · right</title>
+<circle cx="997" cy="419" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 34 · 21 of 24 · right</title>
+<circle cx="997" cy="400" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 64 · 21 of 24 · right</title>
+<circle cx="997" cy="381" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 70 · 21 of 24 · right</title>
+<circle cx="997" cy="362" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 83 · 21 of 24 · right</title>
+<circle cx="997" cy="343" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 91 · 21 of 24 · right</title>
+<circle cx="997" cy="324" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 96 · 21 of 24 · right</title>
+<circle cx="997" cy="305" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<line x1="1041" y1="453" x2="1041" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="1041" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >22</text>
+<g class="observation"><title>Page 5 · 22 of 24 · right</title>
+<circle cx="1041" cy="438" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 9 · 22 of 24 · right</title>
+<circle cx="1041" cy="419" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 38 · 22 of 24 · right</title>
+<circle cx="1041" cy="400" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 43 · 22 of 24 · right</title>
+<circle cx="1041" cy="381" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 57 · 22 of 24 · right</title>
+<circle cx="1041" cy="362" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 65 · 22 of 24 · right</title>
+<circle cx="1041" cy="343" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 67 · 22 of 24 · right</title>
+<circle cx="1041" cy="324" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<line x1="1085" y1="453" x2="1085" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="1085" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >23</text>
+<g class="observation"><title>Page 18 · 23 of 24 · right</title>
+<circle cx="1085" cy="438" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 23 · 23 of 24 · right</title>
+<circle cx="1085" cy="419" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 31 · 23 of 24 · right</title>
+<circle cx="1085" cy="400" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 32 · 23 of 24 · right</title>
+<circle cx="1085" cy="381" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 33 · 23 of 24 · right</title>
+<circle cx="1085" cy="362" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 36 · 23 of 24 · right</title>
+<circle cx="1085" cy="343" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 59 · 23 of 24 · right</title>
+<circle cx="1085" cy="324" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 62 · 23 of 24 · right</title>
+<circle cx="1085" cy="305" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 69 · 23 of 24 · right</title>
+<circle cx="1085" cy="286" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 72 · 23 of 24 · right</title>
+<circle cx="1085" cy="267" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 80 · 23 of 24 · right</title>
+<circle cx="1085" cy="248" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 89 · 23 of 24 · right</title>
+<circle cx="1085" cy="229" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<line x1="1129" y1="453" x2="1129" y2="460" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="1129" y="487" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >24</text>
+<line x1="1129" y1="222" x2="1129" y2="451" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="3 5"/>
+<g class="observation"><title>Page 21 · 24 of 24 · right</title>
+<circle cx="1129" cy="438" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 37 · 24 of 24 · right</title>
+<circle cx="1129" cy="419" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 40 · 24 of 24 · right</title>
+<circle cx="1129" cy="400" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 53 · 24 of 24 · right</title>
+<circle cx="1129" cy="381" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 63 · 24 of 24 · right</title>
+<circle cx="1129" cy="362" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 79 · 24 of 24 · right</title>
+<circle cx="1129" cy="343" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 87 · 24 of 24 · right</title>
+<circle cx="1129" cy="324" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<text x="58" y="535" fill="#102F42" font-size="27" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >SmolLM2 360M</text>
+<text x="956" y="535" fill="#1766B2" font-size="21" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >44 right</text>
+<text x="1140" y="535" fill="#CF5418" font-size="21" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >52 wrong</text>
+<line x1="73" y1="798" x2="1129" y2="798" stroke="#102F42" fill="none" stroke-width="1.8" />
+<line x1="73" y1="798" x2="73" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="73" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0</text>
+<line x1="73" y1="567" x2="73" y2="796" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="3 5"/>
+<line x1="117" y1="798" x2="117" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="117" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >1</text>
+<g class="observation"><title>Page 37 · 1 of 24 · right</title>
+<circle cx="117" cy="783" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<line x1="161" y1="798" x2="161" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="161" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >2</text>
+<line x1="205" y1="798" x2="205" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="205" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >3</text>
+<g class="observation"><title>Page 62 · 3 of 24 · wrong</title>
+<circle cx="205" cy="783" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="249" y1="798" x2="249" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="249" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >4</text>
+<line x1="249" y1="567" x2="249" y2="796" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="3 5"/>
+<g class="observation"><title>Page 60 · 4 of 24 · right</title>
+<circle cx="249" cy="783" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 7 · 4 of 24 · wrong</title>
+<circle cx="249" cy="764" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 18 · 4 of 24 · wrong</title>
+<circle cx="249" cy="745" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 21 · 4 of 24 · wrong</title>
+<circle cx="249" cy="726" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 47 · 4 of 24 · wrong</title>
+<circle cx="249" cy="707" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="293" y1="798" x2="293" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="293" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >5</text>
+<g class="observation"><title>Page 61 · 5 of 24 · right</title>
+<circle cx="293" cy="783" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 9 · 5 of 24 · wrong</title>
+<circle cx="293" cy="764" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 30 · 5 of 24 · wrong</title>
+<circle cx="293" cy="745" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 51 · 5 of 24 · wrong</title>
+<circle cx="293" cy="726" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="337" y1="798" x2="337" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="337" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >6</text>
+<g class="observation"><title>Page 23 · 6 of 24 · wrong</title>
+<circle cx="337" cy="783" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 49 · 6 of 24 · wrong</title>
+<circle cx="337" cy="764" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="381" y1="798" x2="381" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="381" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >7</text>
+<g class="observation"><title>Page 79 · 7 of 24 · right</title>
+<circle cx="381" cy="783" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 35 · 7 of 24 · wrong</title>
+<circle cx="381" cy="764" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 96 · 7 of 24 · wrong</title>
+<circle cx="381" cy="745" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="425" y1="798" x2="425" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="425" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >8</text>
+<line x1="425" y1="567" x2="425" y2="796" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="3 5"/>
+<g class="observation"><title>Page 15 · 8 of 24 · right</title>
+<circle cx="425" cy="783" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 8 · 8 of 24 · wrong</title>
+<circle cx="425" cy="764" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 19 · 8 of 24 · wrong</title>
+<circle cx="425" cy="745" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 40 · 8 of 24 · wrong</title>
+<circle cx="425" cy="726" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 64 · 8 of 24 · wrong</title>
+<circle cx="425" cy="707" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 90 · 8 of 24 · wrong</title>
+<circle cx="425" cy="688" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 91 · 8 of 24 · wrong</title>
+<circle cx="425" cy="669" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="469" y1="798" x2="469" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="469" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >9</text>
+<g class="observation"><title>Page 41 · 9 of 24 · right</title>
+<circle cx="469" cy="783" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 59 · 9 of 24 · wrong</title>
+<circle cx="469" cy="764" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 71 · 9 of 24 · wrong</title>
+<circle cx="469" cy="745" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 74 · 9 of 24 · wrong</title>
+<circle cx="469" cy="726" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 88 · 9 of 24 · wrong</title>
+<circle cx="469" cy="707" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 94 · 9 of 24 · wrong</title>
+<circle cx="469" cy="688" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="513" y1="798" x2="513" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="513" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >10</text>
+<g class="observation"><title>Page 5 · 10 of 24 · right</title>
+<circle cx="513" cy="783" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 13 · 10 of 24 · right</title>
+<circle cx="513" cy="764" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 16 · 10 of 24 · right</title>
+<circle cx="513" cy="745" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 28 · 10 of 24 · right</title>
+<circle cx="513" cy="726" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 50 · 10 of 24 · right</title>
+<circle cx="513" cy="707" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 57 · 10 of 24 · right</title>
+<circle cx="513" cy="688" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 75 · 10 of 24 · right</title>
+<circle cx="513" cy="669" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 93 · 10 of 24 · right</title>
+<circle cx="513" cy="650" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 11 · 10 of 24 · wrong</title>
+<circle cx="513" cy="631" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 22 · 10 of 24 · wrong</title>
+<circle cx="513" cy="612" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 29 · 10 of 24 · wrong</title>
+<circle cx="513" cy="593" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="557" y1="798" x2="557" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="557" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >11</text>
+<g class="observation"><title>Page 42 · 11 of 24 · right</title>
+<circle cx="557" cy="783" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 43 · 11 of 24 · right</title>
+<circle cx="557" cy="764" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 6 · 11 of 24 · wrong</title>
+<circle cx="557" cy="745" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 26 · 11 of 24 · wrong</title>
+<circle cx="557" cy="726" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="601" y1="798" x2="601" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="601" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >12</text>
+<line x1="601" y1="567" x2="601" y2="796" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="3 5"/>
+<g class="observation"><title>Page 3 · 12 of 24 · right</title>
+<circle cx="601" cy="783" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 25 · 12 of 24 · right</title>
+<circle cx="601" cy="764" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 36 · 12 of 24 · right</title>
+<circle cx="601" cy="745" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 63 · 12 of 24 · right</title>
+<circle cx="601" cy="726" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 39 · 12 of 24 · wrong</title>
+<circle cx="601" cy="707" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="645" y1="798" x2="645" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="645" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >13</text>
+<g class="observation"><title>Page 44 · 13 of 24 · right</title>
+<circle cx="645" cy="783" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 53 · 13 of 24 · right</title>
+<circle cx="645" cy="764" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 58 · 13 of 24 · right</title>
+<circle cx="645" cy="745" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 27 · 13 of 24 · wrong</title>
+<circle cx="645" cy="726" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 77 · 13 of 24 · wrong</title>
+<circle cx="645" cy="707" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="689" y1="798" x2="689" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="689" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >14</text>
+<g class="observation"><title>Page 65 · 14 of 24 · right</title>
+<circle cx="689" cy="783" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 72 · 14 of 24 · right</title>
+<circle cx="689" cy="764" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 33 · 14 of 24 · wrong</title>
+<circle cx="689" cy="745" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 45 · 14 of 24 · wrong</title>
+<circle cx="689" cy="726" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 54 · 14 of 24 · wrong</title>
+<circle cx="689" cy="707" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 80 · 14 of 24 · wrong</title>
+<circle cx="689" cy="688" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="733" y1="798" x2="733" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="733" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >15</text>
+<g class="observation"><title>Page 34 · 15 of 24 · right</title>
+<circle cx="733" cy="783" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 38 · 15 of 24 · right</title>
+<circle cx="733" cy="764" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 73 · 15 of 24 · right</title>
+<circle cx="733" cy="745" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 87 · 15 of 24 · right</title>
+<circle cx="733" cy="726" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 24 · 15 of 24 · wrong</title>
+<circle cx="733" cy="707" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 66 · 15 of 24 · wrong</title>
+<circle cx="733" cy="688" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 85 · 15 of 24 · wrong</title>
+<circle cx="733" cy="669" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="777" y1="798" x2="777" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="777" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >16</text>
+<line x1="777" y1="567" x2="777" y2="796" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="3 5"/>
+<g class="observation"><title>Page 12 · 16 of 24 · right</title>
+<circle cx="777" cy="783" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 20 · 16 of 24 · right</title>
+<circle cx="777" cy="764" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 76 · 16 of 24 · right</title>
+<circle cx="777" cy="745" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<line x1="821" y1="798" x2="821" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="821" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >17</text>
+<g class="observation"><title>Page 52 · 17 of 24 · right</title>
+<circle cx="821" cy="783" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 92 · 17 of 24 · right</title>
+<circle cx="821" cy="764" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 32 · 17 of 24 · wrong</title>
+<circle cx="821" cy="745" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 69 · 17 of 24 · wrong</title>
+<circle cx="821" cy="726" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 70 · 17 of 24 · wrong</title>
+<circle cx="821" cy="707" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 78 · 17 of 24 · wrong</title>
+<circle cx="821" cy="688" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 81 · 17 of 24 · wrong</title>
+<circle cx="821" cy="669" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 95 · 17 of 24 · wrong</title>
+<circle cx="821" cy="650" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="865" y1="798" x2="865" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="865" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >18</text>
+<g class="observation"><title>Page 31 · 18 of 24 · right</title>
+<circle cx="865" cy="783" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 1 · 18 of 24 · wrong</title>
+<circle cx="865" cy="764" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 2 · 18 of 24 · wrong</title>
+<circle cx="865" cy="745" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 68 · 18 of 24 · wrong</title>
+<circle cx="865" cy="726" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 89 · 18 of 24 · wrong</title>
+<circle cx="865" cy="707" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="909" y1="798" x2="909" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="909" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >19</text>
+<g class="observation"><title>Page 10 · 19 of 24 · wrong</title>
+<circle cx="909" cy="783" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 83 · 19 of 24 · wrong</title>
+<circle cx="909" cy="764" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="953" y1="798" x2="953" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="953" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >20</text>
+<line x1="953" y1="567" x2="953" y2="796" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="3 5"/>
+<line x1="997" y1="798" x2="997" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="997" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >21</text>
+<g class="observation"><title>Page 14 · 21 of 24 · right</title>
+<circle cx="997" cy="783" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 17 · 21 of 24 · right</title>
+<circle cx="997" cy="764" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 48 · 21 of 24 · right</title>
+<circle cx="997" cy="745" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 67 · 21 of 24 · right</title>
+<circle cx="997" cy="726" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 82 · 21 of 24 · right</title>
+<circle cx="997" cy="707" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<line x1="1041" y1="798" x2="1041" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="1041" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >22</text>
+<g class="observation"><title>Page 86 · 22 of 24 · right</title>
+<circle cx="1041" cy="783" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 84 · 22 of 24 · wrong</title>
+<circle cx="1041" cy="764" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="1085" y1="798" x2="1085" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="1085" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >23</text>
+<g class="observation"><title>Page 4 · 23 of 24 · right</title>
+<circle cx="1085" cy="783" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 46 · 23 of 24 · right</title>
+<circle cx="1085" cy="764" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 55 · 23 of 24 · right</title>
+<circle cx="1085" cy="745" r="8.25" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 56 · 23 of 24 · wrong</title>
+<circle cx="1085" cy="726" r="8.25" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="1129" y1="798" x2="1129" y2="805" stroke="#586B78" fill="none" stroke-width="1.3" />
+<text x="1129" y="832" fill="#586B78" font-size="19" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >24</text>
+<line x1="1129" y1="567" x2="1129" y2="796" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="601" y="881" fill="#102F42" font-size="24" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >Orders that kept the original answer  /  24</text>
+</svg></section><section id="fig2"><svg xmlns="http://www.w3.org/2000/svg" width="1200" height="672" viewBox="0 0 1200 672" role="img" aria-labelledby="t2 d2" stroke-linejoin="round"><title id="t2">The second reader</title><desc id="d2">Each point is SmolLM2’s answer to one page. Horizontal position is the exact weighted share of Qwen replies disagreeing with it. Points stack vertically to prevent overlap.</desc>
+<rect x="0" y="0" width="1200" height="672" rx="0" stroke="none" fill="#fbfaf5" stroke-width="1" />
+<text x="57" y="45" fill="#586B78" font-size="17" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">02   /   MEASURED    /    48 LOOKUP PAGES</text>
+<text x="55" y="105" fill="#102F42" font-size="50" text-anchor="start" font-family="Georgia, Liberation Serif, serif" font-weight="400" >The second reader</text>
+<circle cx="878" cy="83" r="9" stroke="none" fill="#1766B2" stroke-width="0" />
+<text x="898" y="91" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >Right</text>
+<circle cx="1019" cy="83" r="9" stroke="none" fill="#CF5418" stroke-width="0" />
+<text x="1039" y="91" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >Wrong</text>
+<line x1="56" y1="132" x2="1144" y2="132" stroke="#CCD6D7" fill="none" stroke-width="1.5" />
+<text x="56" y="186" fill="#102F42" font-size="26" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >SmolLM2 360M</text>
+<text x="956" y="186" fill="#1766B2" font-size="21" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >22 right</text>
+<text x="1140" y="186" fill="#CF5418" font-size="21" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >26 wrong</text>
+<line x1="82" y1="549" x2="1118" y2="549" stroke="#102F42" fill="none" stroke-width="2" />
+<line x1="82" y1="219" x2="82" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="82" y1="549" x2="82" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="82" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0</text>
+<line x1="185.6" y1="219" x2="185.6" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="185.6" y1="549" x2="185.6" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="185.6" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0.1</text>
+<line x1="289.2" y1="219" x2="289.2" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="289.2" y1="549" x2="289.2" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="289.2" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0.2</text>
+<line x1="392.8" y1="219" x2="392.8" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="392.8" y1="549" x2="392.8" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="392.8" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0.3</text>
+<line x1="496.4" y1="219" x2="496.4" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="496.4" y1="549" x2="496.4" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="496.4" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0.4</text>
+<line x1="600" y1="219" x2="600" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="600" y1="549" x2="600" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="600" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0.5</text>
+<line x1="703.6" y1="219" x2="703.6" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="703.6" y1="549" x2="703.6" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="703.6" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0.6</text>
+<line x1="807.2" y1="219" x2="807.2" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="807.2" y1="549" x2="807.2" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="807.2" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0.7</text>
+<line x1="910.8" y1="219" x2="910.8" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="910.8" y1="549" x2="910.8" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="910.8" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0.8</text>
+<line x1="1014.4" y1="219" x2="1014.4" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="1014.4" y1="549" x2="1014.4" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="1014.4" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0.9</text>
+<line x1="1118" y1="219" x2="1118" y2="549" stroke="#CCD6D7" fill="none" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="1118" y1="549" x2="1118" y2="557" stroke="#102F42" fill="none" stroke-width="1.5" />
+<text x="1118" y="585" fill="#586B78" font-size="20" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >1</text>
+<g class="observation"><title>Page 23 · 0.00000 · right</title>
+<circle cx="82" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 28 · 0.00000 · right</title>
+<circle cx="82" cy="511" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 40 · 0.00000 · right</title>
+<circle cx="82" cy="490" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 24 · 0.00186 · right</title>
+<circle cx="83.931" cy="469" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 34 · 0.00715 · right</title>
+<circle cx="89.412" cy="448" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 26 · 0.02264 · right</title>
+<circle cx="105.451" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 4 · 0.02500 · right</title>
+<circle cx="107.903" cy="511" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 37 · 0.03294 · right</title>
+<circle cx="116.123" cy="490" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 44 · 0.03312 · right</title>
+<circle cx="116.308" cy="469" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 25 · 0.04800 · right</title>
+<circle cx="131.723" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 35 · 0.05056 · right</title>
+<circle cx="134.381" cy="511" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 27 · 0.06512 · right</title>
+<circle cx="149.462" cy="490" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 13 · 0.09187 · right</title>
+<circle cx="177.175" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 17 · 0.10906 · right</title>
+<circle cx="194.986" cy="511" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 3 · 0.12616 · right</title>
+<circle cx="212.701" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 31 · 0.16216 · right</title>
+<circle cx="250.002" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 33 · 0.17551 · right</title>
+<circle cx="263.828" cy="511" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 18 · 0.20350 · right</title>
+<circle cx="292.828" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 21 · 0.21699 · right</title>
+<circle cx="306.807" cy="511" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 30 · 0.22415 · right</title>
+<circle cx="314.224" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 39 · 0.27600 · right</title>
+<circle cx="367.941" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 47 · 0.31513 · wrong</title>
+<circle cx="408.47" cy="532" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 48 · 0.43416 · wrong</title>
+<circle cx="531.788" cy="532" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 22 · 0.54710 · right</title>
+<circle cx="648.792" cy="532" r="9.35" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 19 · 0.71624 · wrong</title>
+<circle cx="824.021" cy="532" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 8 · 0.72265 · wrong</title>
+<circle cx="830.67" cy="511" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 7 · 0.75396 · wrong</title>
+<circle cx="863.105" cy="532" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 45 · 0.86043 · wrong</title>
+<circle cx="973.41" cy="532" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 43 · 0.89249 · wrong</title>
+<circle cx="1006.625" cy="532" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 20 · 0.89349 · wrong</title>
+<circle cx="1007.66" cy="511" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 41 · 0.93842 · wrong</title>
+<circle cx="1054.202" cy="532" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 11 · 0.94114 · wrong</title>
+<circle cx="1057.019" cy="511" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 12 · 0.94491 · wrong</title>
+<circle cx="1060.93" cy="490" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 42 · 0.95744 · wrong</title>
+<circle cx="1073.906" cy="469" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 1 · 1.00000 · wrong</title>
+<circle cx="1118" cy="532" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 2 · 1.00000 · wrong</title>
+<circle cx="1118" cy="511" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 5 · 1.00000 · wrong</title>
+<circle cx="1118" cy="490" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 6 · 1.00000 · wrong</title>
+<circle cx="1118" cy="469" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 9 · 1.00000 · wrong</title>
+<circle cx="1118" cy="448" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 10 · 1.00000 · wrong</title>
+<circle cx="1118" cy="427" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 14 · 1.00000 · wrong</title>
+<circle cx="1118" cy="406" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 15 · 1.00000 · wrong</title>
+<circle cx="1118" cy="385" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 16 · 1.00000 · wrong</title>
+<circle cx="1118" cy="364" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 29 · 1.00000 · wrong</title>
+<circle cx="1118" cy="343" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 32 · 1.00000 · wrong</title>
+<circle cx="1118" cy="322" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 36 · 1.00000 · wrong</title>
+<circle cx="1118" cy="301" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 38 · 1.00000 · wrong</title>
+<circle cx="1118" cy="280" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 46 · 1.00000 · wrong</title>
+<circle cx="1118" cy="259" r="9.35" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<text x="600" y="636" fill="#102F42" font-size="24" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >Weighted disagreement  /  Qwen 0.5B + 1.5B</text>
+</svg></section><section id="fig3"><svg xmlns="http://www.w3.org/2000/svg" width="1200" height="822" viewBox="0 0 1200 822" role="img" aria-labelledby="t3 d3" stroke-linejoin="round"><title id="t3">The last record</title><desc id="d3">Mia’s code is 6. In this page, moving a duplicate record for Miah from the beginning to the end changes the answer from 6 to 4. The bottom bars show all 96 pages.</desc>
+<rect x="0" y="0" width="1200" height="822" rx="0" stroke="none" fill="#fbfaf5" stroke-width="1" />
+<text x="57" y="45" fill="#586B78" font-size="17" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">03   /   MEASURED    /    SMOLLM2 360M    /    RAIN · PAGE 04</text>
+<text x="55" y="105" fill="#102F42" font-size="50" text-anchor="start" font-family="Georgia, Liberation Serif, serif" font-weight="400" >The last record</text>
+<circle cx="878" cy="83" r="9" stroke="none" fill="#1766B2" stroke-width="0" />
+<text x="898" y="91" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >Right</text>
+<circle cx="1019" cy="83" r="9" stroke="none" fill="#CF5418" stroke-width="0" />
+<text x="1039" y="91" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >Wrong</text>
+<line x1="56" y1="132" x2="1144" y2="132" stroke="#CCD6D7" fill="none" stroke-width="1.5" />
+<line x1="600" y1="162" x2="600" y2="782" stroke="#CCD6D7" fill="none" stroke-width="1.5" />
+<text x="60" y="184" fill="#586B78" font-size="17" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">DUPLICATE FIRST</text>
+<rect x="60" y="202" width="505" height="44" rx="5" stroke="none" fill="#F8DFCE" stroke-width="1" />
+<text x="76" y="232" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >Miah</text>
+<text x="186" y="231" fill="#CF5418" font-size="17" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">COPY</text>
+<text x="538" y="232" fill="#102F42" font-size="25" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >4</text>
+<text x="76" y="278" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >Gale</text>
+<text x="538" y="278" fill="#102F42" font-size="25" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >1</text>
+<text x="76" y="324" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >Miah</text>
+<text x="538" y="324" fill="#102F42" font-size="25" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >4</text>
+<text x="76" y="370" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >Uri</text>
+<text x="538" y="370" fill="#102F42" font-size="25" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >2</text>
+<rect x="60" y="386" width="505" height="44" rx="5" stroke="none" fill="#D3E7F6" stroke-width="1" />
+<text x="76" y="416" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >Mia</text>
+<text x="538" y="416" fill="#102F42" font-size="25" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >6</text>
+<circle cx="530" cy="407" r="19" stroke="#1766B2" fill="none" stroke-width="2.25" />
+<text x="76" y="462" fill="#586B78" font-size="23" text-anchor="start" font-family="Georgia, Liberation Serif, serif" font-weight="400" font-style="italic">Rain fell on the lake.</text>
+<line x1="60" y1="500" x2="565" y2="500" stroke="#CCD6D7" fill="none" stroke-width="2" />
+<text x="70" y="547" fill="#102F42" font-size="29" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >Mia’s code?</text>
+<circle cx="530" cy="536" r="29" stroke="none" fill="#1766B2" stroke-width="0" />
+<text x="530" y="547" fill="white" font-size="31" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >6</text>
+<text x="60" y="638" fill="#586B78" font-size="17" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">LOOKALIKE ANSWERS</text>
+<text x="60" y="698" fill="#CF5418" font-size="53" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >53</text>
+<text x="132" y="698" fill="#586B78" font-size="29" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >/ 96</text>
+<rect x="60" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="75.85" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="91.7" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="107.55" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="123.4" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="139.25" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="155.1" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="170.95" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="186.8" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="202.65" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="218.5" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="234.35" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="250.2" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="266.05" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="281.9" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="297.75" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="313.6" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="329.45" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="345.3" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="361.15" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="377" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="392.85" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="408.7" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="424.55" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="440.4" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="456.25" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="472.1" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="487.95" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="503.8" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="519.65" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="535.5" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="551.35" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="60" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="75.85" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="91.7" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="107.55" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="123.4" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="139.25" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="155.1" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="170.95" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="186.8" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="202.65" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="218.5" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="234.35" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="250.2" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="266.05" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="281.9" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="297.75" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="313.6" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="329.45" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="345.3" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="361.15" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="377" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="392.85" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="408.7" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="424.55" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="440.4" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="456.25" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="472.1" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="487.95" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="503.8" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="519.65" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="535.5" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="551.35" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="60" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="75.85" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="91.7" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="107.55" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="123.4" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="139.25" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="155.1" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="170.95" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="186.8" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="202.65" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="218.5" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="234.35" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="250.2" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="266.05" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="281.9" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="297.75" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="313.6" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="329.45" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="345.3" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="361.15" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="377" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="392.85" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="408.7" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="424.55" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="440.4" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="456.25" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="472.1" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="487.95" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="503.8" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="519.65" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="535.5" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<rect x="551.35" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+<text x="630" y="184" fill="#586B78" font-size="17" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">DUPLICATE LAST</text>
+<text x="646" y="232" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >Gale</text>
+<text x="1108" y="232" fill="#102F42" font-size="25" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >1</text>
+<text x="646" y="278" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >Miah</text>
+<text x="1108" y="278" fill="#102F42" font-size="25" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >4</text>
+<text x="646" y="324" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >Uri</text>
+<text x="1108" y="324" fill="#102F42" font-size="25" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >2</text>
+<rect x="630" y="340" width="505" height="44" rx="5" stroke="none" fill="#D3E7F6" stroke-width="1" />
+<text x="646" y="370" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >Mia</text>
+<text x="1108" y="370" fill="#102F42" font-size="25" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >6</text>
+<text x="646" y="416" fill="#586B78" font-size="23" text-anchor="start" font-family="Georgia, Liberation Serif, serif" font-weight="400" font-style="italic">Rain fell on the lake.</text>
+<rect x="630" y="432" width="505" height="44" rx="5" stroke="none" fill="#F8DFCE" stroke-width="1" />
+<text x="646" y="462" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >Miah</text>
+<text x="756" y="461" fill="#CF5418" font-size="17" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">COPY</text>
+<text x="1108" y="462" fill="#102F42" font-size="25" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >4</text>
+<circle cx="1100" cy="453" r="19" stroke="#CF5418" fill="none" stroke-width="2.25" />
+<line x1="630" y1="500" x2="1135" y2="500" stroke="#CCD6D7" fill="none" stroke-width="2" />
+<text x="640" y="547" fill="#102F42" font-size="29" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >Mia’s code?</text>
+<circle cx="1100" cy="536" r="29" stroke="none" fill="#CF5418" stroke-width="0" />
+<text x="1100" y="547" fill="white" font-size="31" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >4</text>
+<text x="630" y="638" fill="#586B78" font-size="17" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">LOOKALIKE ANSWERS</text>
+<text x="630" y="698" fill="#CF5418" font-size="53" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >95</text>
+<text x="702" y="698" fill="#586B78" font-size="29" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >/ 96</text>
+<rect x="630" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="645.85" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="661.7" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="677.55" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="693.4" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="709.25" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="725.1" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="740.95" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="756.8" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="772.65" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="788.5" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="804.35" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="820.2" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="836.05" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="851.9" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="867.75" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="883.6" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="899.45" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="915.3" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="931.15" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="947" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="962.85" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="978.7" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="994.55" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1010.4" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1026.25" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1042.1" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1057.95" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1073.8" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1089.65" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1105.5" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1121.35" y="723" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="630" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="645.85" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="661.7" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="677.55" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="693.4" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="709.25" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="725.1" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="740.95" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="756.8" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="772.65" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="788.5" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="804.35" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="820.2" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="836.05" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="851.9" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="867.75" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="883.6" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="899.45" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="915.3" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="931.15" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="947" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="962.85" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="978.7" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="994.55" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1010.4" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1026.25" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1042.1" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1057.95" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1073.8" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1089.65" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1105.5" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1121.35" y="739" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="630" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="645.85" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="661.7" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="677.55" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="693.4" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="709.25" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="725.1" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="740.95" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="756.8" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="772.65" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="788.5" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="804.35" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="820.2" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="836.05" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="851.9" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="867.75" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="883.6" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="899.45" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="915.3" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="931.15" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="947" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="962.85" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="978.7" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="994.55" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1010.4" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1026.25" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1042.1" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1057.95" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1073.8" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1089.65" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1105.5" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#CF5418" stroke-width="1" />
+<rect x="1121.35" y="755" width="12.65" height="12.65" rx="2" stroke="none" fill="#D7DDDC" stroke-width="1" />
+</svg></section><section id="fig4"><svg xmlns="http://www.w3.org/2000/svg" width="1200" height="746" viewBox="0 0 1200 746" role="img" aria-labelledby="t4 d4" stroke-linejoin="round"><title id="t4">The diagonal</title><desc id="d4">The diagonal divides one unit square into two halves. Four equal halves meet in the blue diamond. Its area is 2 and each of its sides is the same diagonal.</desc>
+<rect x="0" y="0" width="1200" height="746" rx="0" stroke="none" fill="#fbfaf5" stroke-width="1" />
+<text x="57" y="45" fill="#586B78" font-size="17" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">04   /   EXACT    /    UNIT SQUARE</text>
+<text x="55" y="105" fill="#102F42" font-size="50" text-anchor="start" font-family="Georgia, Liberation Serif, serif" font-weight="400" >The diagonal</text>
+<line x1="56" y1="132" x2="1144" y2="132" stroke="#CCD6D7" fill="none" stroke-width="1.5" />
+<text x="274" y="196" fill="#586B78" font-size="17" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">UNIT SQUARE</text>
+<text x="856" y="196" fill="#586B78" font-size="17" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">SQUARE ON THE DIAGONAL</text>
+<rect x="166" y="315" width="210" height="210" rx="0" stroke="#102F42" fill="#fbfaf5" stroke-width="2.5" />
+<path d="M166 315 H376 L166 525 Z" stroke="#102F42" fill="#D3E7F6" stroke-width="2.5" />
+<line x1="166" y1="525" x2="376" y2="315" stroke="#1766B2" fill="none" stroke-width="5" />
+<line x1="166" y1="555" x2="376" y2="555" stroke="#586B78" fill="none" stroke-width="1.7" />
+<line x1="166" y1="561" x2="166" y2="549" stroke="#586B78" fill="none" stroke-width="1.7" />
+<line x1="376" y1="561" x2="376" y2="549" stroke="#586B78" fill="none" stroke-width="1.7" />
+<text x="271" y="592" fill="#586B78" font-size="26" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >1</text>
+<line x1="135" y1="315" x2="135" y2="525" stroke="#586B78" fill="none" stroke-width="1.7" />
+<line x1="129" y1="315" x2="141" y2="315" stroke="#586B78" fill="none" stroke-width="1.7" />
+<line x1="129" y1="525" x2="141" y2="525" stroke="#586B78" fill="none" stroke-width="1.7" />
+<text x="109" y="430" fill="#586B78" font-size="26" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >1</text>
+<text x="224" y="379" fill="#1766B2" font-size="32" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >½</text>
+<text x="317" y="493" fill="#586B78" font-size="32" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >½</text>
+<g transform="translate(271 420) rotate(-45)">
+<rect x="-35" y="-23" width="70" height="45" rx="7" stroke="none" fill="#fbfaf5" stroke-width="1" />
+<text x="0" y="10" fill="#1766B2" font-size="30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >√2</text>
+</g>
+<line x1="460" y1="420" x2="539" y2="420" stroke="#102F42" fill="none" stroke-width="2" />
+<path d="M539 420 l-16.0 -7.04 l-0.0 14.08 Z" stroke="#102F42" fill="#102F42" stroke-width="1.5" />
+<rect x="646" y="220" width="420" height="420" rx="0" stroke="#CCD6D7" fill="none" stroke-width="1.6" />
+<path d="M646 430 L856 220 L1066 430 L856 640 Z" stroke="#1766B2" fill="#D3E7F6" stroke-width="3.2" />
+<line x1="856" y1="220" x2="856" y2="640" stroke="#586B78" fill="none" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="646" y1="430" x2="1066" y2="430" stroke="#586B78" fill="none" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="646" y1="430" x2="856" y2="220" stroke="#1766B2" fill="none" stroke-width="5" />
+<text x="786" y="371" fill="#1766B2" font-size="34" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >½</text>
+<text x="926" y="371" fill="#1766B2" font-size="34" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >½</text>
+<text x="786" y="511" fill="#1766B2" font-size="34" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >½</text>
+<text x="926" y="511" fill="#1766B2" font-size="34" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >½</text>
+<g transform="translate(732 307) rotate(-45)">
+<text x="0" y="6" fill="#1766B2" font-size="29" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >√2</text>
+</g>
+<text x="271" y="704" fill="#102F42" font-size="33" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >1 × 1 = 1</text>
+<text x="856" y="704" fill="#1766B2" font-size="33" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >4 × ½ = 2</text>
+</svg></section><section id="fig5"><svg xmlns="http://www.w3.org/2000/svg" width="1200" height="745" viewBox="0 0 1200 745" role="img" aria-labelledby="t5 d5" stroke-linejoin="round"><title id="t5">One full turn</title><desc id="d5">A marked point on the rim of a circle of diameter one traces the orange arc as the circle rolls without slipping. The distance between contacts is pi.</desc>
+<rect x="0" y="0" width="1200" height="745" rx="0" stroke="none" fill="#fbfaf5" stroke-width="1" />
+<text x="57" y="45" fill="#586B78" font-size="17" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">05   /   EXACT    /    UNIT DIAMETER</text>
+<text x="55" y="105" fill="#102F42" font-size="50" text-anchor="start" font-family="Georgia, Liberation Serif, serif" font-weight="400" >One full turn</text>
+<line x1="56" y1="132" x2="1144" y2="132" stroke="#CCD6D7" fill="none" stroke-width="1.5" />
+<line x1="59" y1="509" x2="1141" y2="509" stroke="#102F42" fill="none" stroke-width="2.4" />
+<circle cx="204.159" cy="383" r="126" stroke="#1766B2" fill="none" stroke-width="3" />
+<line x1="204.159" y1="383" x2="204.159" y2="509" stroke="#1766B2" fill="none" stroke-width="3" />
+<circle cx="204.159" cy="383" r="4" stroke="none" fill="#1766B2" stroke-width="0" />
+<text x="204.159" y="206" fill="#586B78" font-size="17" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">0</text>
+<circle cx="600" cy="383" r="126" stroke="#7EA8C4" fill="none" stroke-width="3" />
+<line x1="600" y1="383" x2="600" y2="257" stroke="#1766B2" fill="none" stroke-width="3" />
+<circle cx="600" cy="383" r="4" stroke="none" fill="#1766B2" stroke-width="0" />
+<text x="600" y="206" fill="#586B78" font-size="17" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">½ TURN</text>
+<circle cx="995.841" cy="383" r="126" stroke="#1766B2" fill="none" stroke-width="3" />
+<line x1="995.841" y1="383" x2="995.841" y2="509" stroke="#1766B2" fill="none" stroke-width="3" />
+<circle cx="995.841" cy="383" r="4" stroke="none" fill="#1766B2" stroke-width="0" />
+<text x="995.841" y="206" fill="#586B78" font-size="17" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">1 TURN</text>
+<line x1="56.159" y1="509" x2="56.159" y2="257" stroke="#586B78" fill="none" stroke-width="1.7" />
+<line x1="62.159" y1="509" x2="50.159" y2="509" stroke="#586B78" fill="none" stroke-width="1.7" />
+<line x1="62.159" y1="257" x2="50.159" y2="257" stroke="#586B78" fill="none" stroke-width="1.7" />
+<rect x="40.159" y="363" width="32" height="40" rx="0" stroke="none" fill="#fbfaf5" stroke-width="1" />
+<text x="56.159" y="393" fill="#586B78" font-size="26" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >1</text>
+<path d="M204.159 509 L204.159 508.99 L204.16 508.96 L204.16 508.91 L204.162 508.841 L204.165 508.751 L204.168 508.642 L204.174 508.513 L204.181 508.364 L204.19 508.195 L204.201 508.006 L204.215 507.798 L204.231 507.57 L204.251 507.322 L204.273 507.055 L204.3 506.768 L204.33 506.462 L204.364 506.136 L204.402 505.79 L204.444 505.426 L204.492 505.041 L204.544 504.638 L204.601 504.215 L204.664 503.774 L204.733 503.313 L204.807 502.833 L204.888 502.334 L204.975 501.817 L205.068 501.28 L205.169 500.725 L205.277 500.152 L205.391 499.56 L205.514 498.949 L205.644 498.32 L205.782 497.673 L205.929 497.008 L206.084 496.325 L206.247 495.624 L206.42 494.905 L206.602 494.169 L206.793 493.415 L206.994 492.643 L207.204 491.854 L207.425 491.048 L207.655 490.225 L207.896 489.385 L208.148 488.529 L208.411 487.655 L208.685 486.765 L208.97 485.859 L209.267 484.936 L209.575 483.997 L209.895 483.043 L210.227 482.072 L210.572 481.086 L210.929 480.085 L211.299 479.068 L211.681 478.036 L212.077 476.989 L212.486 475.927 L212.908 474.85 L213.344 473.759 L213.794 472.653 L214.258 471.534 L214.736 470.4 L215.228 469.253 L215.735 468.092 L216.256 466.917 L216.792 465.73 L217.344 464.529 L217.91 463.315 L218.492 462.089 L219.089 460.85 L219.702 459.599 L220.331 458.336 L220.975 457.061 L221.636 455.774 L222.313 454.476 L223.007 453.166 L223.716 451.846 L224.443 450.514 L225.186 449.172 L225.947 447.819 L226.724 446.457 L227.519 445.084 L228.331 443.701 L229.16 442.309 L230.007 440.907 L230.871 439.496 L231.754 438.077 L232.654 436.648 L233.572 435.211 L234.508 433.766 L235.463 432.313 L236.436 430.852 L237.427 429.384 L238.437 427.908 L239.465 426.425 L240.512 424.935 L241.578 423.439 L242.662 421.936 L243.766 420.427 L244.889 418.912 L246.03 417.392 L247.191 415.866 L248.371 414.335 L249.57 412.799 L250.789 411.258 L252.027 409.713 L253.284 408.163 L254.561 406.61 L255.857 405.053 L257.174 403.492 L258.509 401.928 L259.865 400.362 L261.24 398.792 L262.634 397.22 L264.049 395.646 L265.483 394.069 L266.937 392.491 L268.411 390.912 L269.905 389.331 L271.419 387.749 L272.953 386.166 L274.506 384.583 L276.08 383 L277.673 381.417 L279.286 379.834 L280.919 378.251 L282.572 376.669 L284.245 375.088 L285.938 373.509 L287.65 371.931 L289.383 370.354 L291.135 368.78 L292.907 367.208 L294.699 365.638 L296.51 364.072 L298.341 362.508 L300.192 360.947 L302.062 359.39 L303.952 357.837 L305.861 356.287 L307.79 354.742 L309.738 353.201 L311.705 351.665 L313.692 350.134 L315.698 348.608 L317.723 347.088 L319.767 345.573 L321.831 344.064 L323.913 342.561 L326.014 341.065 L328.133 339.575 L330.272 338.092 L332.429 336.616 L334.604 335.148 L336.798 333.687 L339.01 332.234 L341.241 330.789 L343.489 329.352 L345.756 327.923 L348.04 326.504 L350.342 325.093 L352.662 323.691 L355 322.299 L357.354 320.916 L359.727 319.543 L362.116 318.181 L364.522 316.828 L366.946 315.486 L369.386 314.154 L371.843 312.834 L374.316 311.524 L376.806 310.226 L379.312 308.939 L381.834 307.664 L384.372 306.401 L386.926 305.15 L389.495 303.911 L392.08 302.685 L394.68 301.471 L397.296 300.27 L399.926 299.083 L402.571 297.908 L405.231 296.747 L407.906 295.6 L410.595 294.466 L413.298 293.347 L416.015 292.241 L418.745 291.15 L421.49 290.073 L424.247 289.011 L427.019 287.964 L429.803 286.932 L432.6 285.915 L435.409 284.914 L438.231 283.928 L441.066 282.957 L443.912 282.003 L446.771 281.064 L449.641 280.141 L452.523 279.235 L455.416 278.345 L458.32 277.471 L461.235 276.615 L464.16 275.775 L467.096 274.952 L470.042 274.146 L472.998 273.357 L475.965 272.585 L478.94 271.831 L481.925 271.095 L484.919 270.376 L487.922 269.675 L490.934 268.992 L493.954 268.327 L496.983 267.68 L500.019 267.051 L503.064 266.44 L506.115 265.848 L509.175 265.275 L512.241 264.72 L515.314 264.183 L518.394 263.666 L521.48 263.167 L524.572 262.687 L527.67 262.226 L530.774 261.785 L533.883 261.362 L536.998 260.959 L540.117 260.574 L543.241 260.21 L546.37 259.864 L549.503 259.538 L552.64 259.232 L555.78 258.945 L558.924 258.678 L562.071 258.43 L565.221 258.202 L568.374 257.994 L571.53 257.805 L574.688 257.636 L577.847 257.487 L581.009 257.358 L584.172 257.249 L587.336 257.159 L590.501 257.09 L593.667 257.04 L596.833 257.01 L600 257 L603.167 257.01 L606.333 257.04 L609.499 257.09 L612.664 257.159 L615.828 257.249 L618.991 257.358 L622.153 257.487 L625.312 257.636 L628.47 257.805 L631.626 257.994 L634.779 258.202 L637.929 258.43 L641.076 258.678 L644.22 258.945 L647.36 259.232 L650.497 259.538 L653.63 259.864 L656.759 260.21 L659.883 260.574 L663.002 260.959 L666.117 261.362 L669.226 261.785 L672.33 262.226 L675.428 262.687 L678.52 263.167 L681.606 263.666 L684.686 264.183 L687.759 264.72 L690.825 265.275 L693.885 265.848 L696.936 266.44 L699.981 267.051 L703.017 267.68 L706.046 268.327 L709.066 268.992 L712.078 269.675 L715.081 270.376 L718.075 271.095 L721.06 271.831 L724.035 272.585 L727.002 273.357 L729.958 274.146 L732.904 274.952 L735.84 275.775 L738.765 276.615 L741.68 277.471 L744.584 278.345 L747.477 279.235 L750.359 280.141 L753.229 281.064 L756.088 282.003 L758.934 282.957 L761.769 283.928 L764.591 284.914 L767.4 285.915 L770.197 286.932 L772.981 287.964 L775.753 289.011 L778.51 290.073 L781.255 291.15 L783.985 292.241 L786.702 293.347 L789.405 294.466 L792.094 295.6 L794.769 296.747 L797.429 297.908 L800.074 299.083 L802.704 300.27 L805.32 301.471 L807.92 302.685 L810.505 303.911 L813.074 305.15 L815.628 306.401 L818.166 307.664 L820.688 308.939 L823.194 310.226 L825.684 311.524 L828.157 312.834 L830.614 314.154 L833.054 315.486 L835.478 316.828 L837.884 318.181 L840.273 319.543 L842.646 320.916 L845 322.299 L847.338 323.691 L849.658 325.093 L851.96 326.504 L854.244 327.923 L856.511 329.352 L858.759 330.789 L860.99 332.234 L863.202 333.687 L865.396 335.148 L867.571 336.616 L869.728 338.092 L871.867 339.575 L873.986 341.065 L876.087 342.561 L878.169 344.064 L880.233 345.573 L882.277 347.088 L884.302 348.608 L886.308 350.134 L888.295 351.665 L890.262 353.201 L892.21 354.742 L894.139 356.287 L896.048 357.837 L897.938 359.39 L899.808 360.947 L901.659 362.508 L903.49 364.072 L905.301 365.638 L907.093 367.208 L908.865 368.78 L910.617 370.354 L912.35 371.931 L914.062 373.509 L915.755 375.088 L917.428 376.669 L919.081 378.251 L920.714 379.834 L922.327 381.417 L923.92 383 L925.494 384.583 L927.047 386.166 L928.581 387.749 L930.095 389.331 L931.589 390.912 L933.063 392.491 L934.517 394.069 L935.951 395.646 L937.366 397.22 L938.76 398.792 L940.135 400.362 L941.491 401.928 L942.826 403.492 L944.143 405.053 L945.439 406.61 L946.716 408.163 L947.973 409.713 L949.211 411.258 L950.43 412.799 L951.629 414.335 L952.809 415.866 L953.97 417.392 L955.111 418.912 L956.234 420.427 L957.338 421.936 L958.422 423.439 L959.488 424.935 L960.535 426.425 L961.563 427.908 L962.573 429.384 L963.564 430.852 L964.537 432.313 L965.492 433.766 L966.428 435.211 L967.346 436.648 L968.246 438.077 L969.129 439.496 L969.993 440.907 L970.84 442.309 L971.669 443.701 L972.481 445.084 L973.276 446.457 L974.053 447.819 L974.814 449.172 L975.557 450.514 L976.284 451.846 L976.993 453.166 L977.687 454.476 L978.364 455.774 L979.025 457.061 L979.669 458.336 L980.298 459.599 L980.911 460.85 L981.508 462.089 L982.09 463.315 L982.656 464.529 L983.208 465.73 L983.744 466.917 L984.265 468.092 L984.772 469.253 L985.264 470.4 L985.742 471.534 L986.206 472.653 L986.656 473.759 L987.092 474.85 L987.514 475.927 L987.923 476.989 L988.319 478.036 L988.701 479.068 L989.071 480.085 L989.428 481.086 L989.773 482.072 L990.105 483.043 L990.425 483.997 L990.733 484.936 L991.03 485.859 L991.315 486.765 L991.589 487.655 L991.852 488.529 L992.104 489.385 L992.345 490.225 L992.575 491.048 L992.796 491.854 L993.006 492.643 L993.207 493.415 L993.398 494.169 L993.58 494.905 L993.753 495.624 L993.916 496.325 L994.071 497.008 L994.218 497.673 L994.356 498.32 L994.486 498.949 L994.609 499.56 L994.723 500.152 L994.831 500.725 L994.932 501.28 L995.025 501.817 L995.112 502.334 L995.193 502.833 L995.267 503.313 L995.336 503.774 L995.399 504.215 L995.456 504.638 L995.508 505.041 L995.556 505.426 L995.598 505.79 L995.636 506.136 L995.67 506.462 L995.7 506.768 L995.727 507.055 L995.749 507.322 L995.769 507.57 L995.785 507.798 L995.799 508.006 L995.81 508.195 L995.819 508.364 L995.826 508.513 L995.832 508.642 L995.835 508.751 L995.838 508.841 L995.84 508.91 L995.84 508.96 L995.841 508.99 L995.841 509" stroke="#CF5418" fill="none" stroke-width="3.2" />
+<path d="M327.07116011436517 340.3190220490933 l-13.924976368212857 2.7952518928914873 l6.578060083375107 9.359632767342267 Z" stroke="#CF5418" fill="#CF5418" stroke-width="1.5" />
+<path d="M872.9288398856347 340.3190220490932 l-7.346916284837755 -12.154884660233751 l-6.578060083375103 9.359632767342271 Z" stroke="#CF5418" fill="#CF5418" stroke-width="1.5" />
+<line x1="204.159" y1="509" x2="995.841" y2="509" stroke="#1766B2" fill="none" stroke-width="5" />
+<circle cx="204.159" cy="509" r="9" stroke="#fbfaf5" fill="#CF5418" stroke-width="2" />
+<circle cx="600" cy="257" r="9" stroke="#fbfaf5" fill="#CF5418" stroke-width="2" />
+<circle cx="995.841" cy="509" r="9" stroke="#fbfaf5" fill="#CF5418" stroke-width="2" />
+<line x1="204.159" y1="570" x2="995.841" y2="570" stroke="#586B78" fill="none" stroke-width="1.7" />
+<line x1="204.159" y1="576" x2="204.159" y2="564" stroke="#586B78" fill="none" stroke-width="1.7" />
+<line x1="995.841" y1="576" x2="995.841" y2="564" stroke="#586B78" fill="none" stroke-width="1.7" />
+<rect x="570" y="548" width="60" height="46" rx="0" stroke="none" fill="#fbfaf5" stroke-width="1" />
+<text x="600" y="581" fill="#1766B2" font-size="37" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >π</text>
+<text x="600" y="687" fill="#1766B2" font-size="36" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >π × 1 = π</text>
+</svg></section><section id="fig6"><svg xmlns="http://www.w3.org/2000/svg" width="1200" height="746" viewBox="0 0 1200 746" role="img" aria-labelledby="t6 d6" stroke-linejoin="round"><title id="t6">Equal bands</title><desc id="d6">The side view of a sphere of radius r inside a cylinder, and the cylinder wall cut open to scale. Equal-height bands have equal area at any height. The two end caps are excluded.</desc>
+<rect x="0" y="0" width="1200" height="746" rx="0" stroke="none" fill="#fbfaf5" stroke-width="1" />
+<text x="57" y="45" fill="#586B78" font-size="17" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">06   /   EXACT    /    SPHERE AND CYLINDER</text>
+<text x="55" y="105" fill="#102F42" font-size="50" text-anchor="start" font-family="Georgia, Liberation Serif, serif" font-weight="400" >Equal bands</text>
+<line x1="56" y1="132" x2="1144" y2="132" stroke="#CCD6D7" fill="none" stroke-width="1.5" />
+<text x="201" y="203" fill="#586B78" font-size="17" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">SPHERE</text>
+<text x="762.434" y="203" fill="#586B78" font-size="17" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">CYLINDER WALL</text>
+<rect x="92" y="292" width="218" height="218" rx="0" stroke="#586B78" fill="none" stroke-width="1.7" />
+<defs><clipPath id="ball"><circle cx="201" cy="401" r="109"/></clipPath></defs>
+<circle cx="201" cy="401" r="109" stroke="none" fill="#e8f2f7" stroke-width="0" />
+<g clip-path="url(#ball)">
+<rect x="92" y="292" width="218" height="21.8" rx="0" stroke="none" fill="#f1f6f7" stroke-width="1" />
+</g>
+<rect x="420" y="292" width="684.867" height="21.8" rx="0" stroke="none" fill="#f1f6f7" stroke-width="1" />
+<g clip-path="url(#ball)">
+<rect x="92" y="313.8" width="218" height="21.8" rx="0" stroke="none" fill="#dcebf4" stroke-width="1" />
+</g>
+<rect x="420" y="313.8" width="684.867" height="21.8" rx="0" stroke="none" fill="#dcebf4" stroke-width="1" />
+<line x1="135.6" y1="313.8" x2="266.4" y2="313.8" stroke="#92adbf" fill="none" stroke-width="1" />
+<line x1="420" y1="313.8" x2="1104.867" y2="313.8" stroke="#92adbf" fill="none" stroke-width="1" />
+<g clip-path="url(#ball)">
+<rect x="92" y="335.6" width="218" height="21.8" rx="0" stroke="none" fill="#CF5418" stroke-width="1" />
+</g>
+<rect x="420" y="335.6" width="684.867" height="21.8" rx="0" stroke="none" fill="#CF5418" stroke-width="1" />
+<line x1="113.8" y1="335.6" x2="288.2" y2="335.6" stroke="#92adbf" fill="none" stroke-width="1" />
+<line x1="420" y1="335.6" x2="1104.867" y2="335.6" stroke="#92adbf" fill="none" stroke-width="1" />
+<g clip-path="url(#ball)">
+<rect x="92" y="357.4" width="218" height="21.8" rx="0" stroke="none" fill="#CF5418" stroke-width="1" />
+</g>
+<rect x="420" y="357.4" width="684.867" height="21.8" rx="0" stroke="none" fill="#CF5418" stroke-width="1" />
+<g clip-path="url(#ball)">
+<rect x="92" y="379.2" width="218" height="21.8" rx="0" stroke="none" fill="#f1f6f7" stroke-width="1" />
+</g>
+<rect x="420" y="379.2" width="684.867" height="21.8" rx="0" stroke="none" fill="#f1f6f7" stroke-width="1" />
+<line x1="94.202" y1="379.2" x2="307.798" y2="379.2" stroke="#92adbf" fill="none" stroke-width="1" />
+<line x1="420" y1="379.2" x2="1104.867" y2="379.2" stroke="#92adbf" fill="none" stroke-width="1" />
+<g clip-path="url(#ball)">
+<rect x="92" y="401" width="218" height="21.8" rx="0" stroke="none" fill="#dcebf4" stroke-width="1" />
+</g>
+<rect x="420" y="401" width="684.867" height="21.8" rx="0" stroke="none" fill="#dcebf4" stroke-width="1" />
+<line x1="92" y1="401" x2="310" y2="401" stroke="#92adbf" fill="none" stroke-width="1" />
+<line x1="420" y1="401" x2="1104.867" y2="401" stroke="#92adbf" fill="none" stroke-width="1" />
+<g clip-path="url(#ball)">
+<rect x="92" y="422.8" width="218" height="21.8" rx="0" stroke="none" fill="#f1f6f7" stroke-width="1" />
+</g>
+<rect x="420" y="422.8" width="684.867" height="21.8" rx="0" stroke="none" fill="#f1f6f7" stroke-width="1" />
+<line x1="94.202" y1="422.8" x2="307.798" y2="422.8" stroke="#92adbf" fill="none" stroke-width="1" />
+<line x1="420" y1="422.8" x2="1104.867" y2="422.8" stroke="#92adbf" fill="none" stroke-width="1" />
+<g clip-path="url(#ball)">
+<rect x="92" y="444.6" width="218" height="21.8" rx="0" stroke="none" fill="#dcebf4" stroke-width="1" />
+</g>
+<rect x="420" y="444.6" width="684.867" height="21.8" rx="0" stroke="none" fill="#dcebf4" stroke-width="1" />
+<line x1="101.1" y1="444.6" x2="300.9" y2="444.6" stroke="#92adbf" fill="none" stroke-width="1" />
+<line x1="420" y1="444.6" x2="1104.867" y2="444.6" stroke="#92adbf" fill="none" stroke-width="1" />
+<g clip-path="url(#ball)">
+<rect x="92" y="466.4" width="218" height="21.8" rx="0" stroke="none" fill="#f1f6f7" stroke-width="1" />
+</g>
+<rect x="420" y="466.4" width="684.867" height="21.8" rx="0" stroke="none" fill="#f1f6f7" stroke-width="1" />
+<line x1="113.8" y1="466.4" x2="288.2" y2="466.4" stroke="#92adbf" fill="none" stroke-width="1" />
+<line x1="420" y1="466.4" x2="1104.867" y2="466.4" stroke="#92adbf" fill="none" stroke-width="1" />
+<g clip-path="url(#ball)">
+<rect x="92" y="488.2" width="218" height="21.8" rx="0" stroke="none" fill="#dcebf4" stroke-width="1" />
+</g>
+<rect x="420" y="488.2" width="684.867" height="21.8" rx="0" stroke="none" fill="#dcebf4" stroke-width="1" />
+<line x1="135.6" y1="488.2" x2="266.4" y2="488.2" stroke="#92adbf" fill="none" stroke-width="1" />
+<line x1="420" y1="488.2" x2="1104.867" y2="488.2" stroke="#92adbf" fill="none" stroke-width="1" />
+<circle cx="201" cy="401" r="109" stroke="#1766B2" fill="none" stroke-width="3" />
+<line x1="288.2" y1="335.6" x2="420" y2="335.6" stroke="#CF5418" fill="none" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="307.798" y1="379.2" x2="420" y2="379.2" stroke="#CF5418" fill="none" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="365" y1="335.6" x2="365" y2="379.2" stroke="#CF5418" fill="none" stroke-width="1.7" />
+<line x1="359" y1="335.6" x2="371" y2="335.6" stroke="#CF5418" fill="none" stroke-width="1.7" />
+<line x1="359" y1="379.2" x2="371" y2="379.2" stroke="#CF5418" fill="none" stroke-width="1.7" />
+<text x="383" y="366.4" fill="#CF5418" font-size="23" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >h</text>
+<rect x="420" y="292" width="684.867" height="218" rx="0" stroke="#1766B2" fill="none" stroke-width="2.5" />
+<line x1="420" y1="260" x2="1104.867" y2="260" stroke="#586B78" fill="none" stroke-width="1.7" />
+<line x1="420" y1="266" x2="420" y2="254" stroke="#586B78" fill="none" stroke-width="1.7" />
+<line x1="1104.867" y1="266" x2="1104.867" y2="254" stroke="#586B78" fill="none" stroke-width="1.7" />
+<rect x="717.434" y="242" width="90" height="40" rx="0" stroke="none" fill="#fbfaf5" stroke-width="1" />
+<text x="762.434" y="267" fill="#586B78" font-size="25" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >2πr</text>
+<line x1="1132.867" y1="292" x2="1132.867" y2="510" stroke="#586B78" fill="none" stroke-width="1.7" />
+<line x1="1126.867" y1="292" x2="1138.867" y2="292" stroke="#586B78" fill="none" stroke-width="1.7" />
+<line x1="1126.867" y1="510" x2="1138.867" y2="510" stroke="#586B78" fill="none" stroke-width="1.7" />
+<rect x="1111.867" y="384" width="43" height="37" rx="0" stroke="none" fill="#fbfaf5" stroke-width="1" />
+<text x="1132.867" y="410" fill="#586B78" font-size="24" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >2r</text>
+<circle cx="201" cy="401" r="4" stroke="none" fill="#102F42" stroke-width="0" />
+<line x1="201" y1="401" x2="310" y2="401" stroke="#102F42" fill="none" stroke-width="2.4" />
+<text x="255.5" y="427" fill="#102F42" font-size="23" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >r</text>
+<text x="201" y="366.4" fill="white" font-size="24" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >2πrh</text>
+<text x="762.434" y="366.4" fill="white" font-size="24" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >2πrh</text>
+<text x="201" y="611" fill="#1766B2" font-size="36" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >4πr²</text>
+<text x="365" y="611" fill="#102F42" font-size="39" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >=</text>
+<text x="762.434" y="611" fill="#1766B2" font-size="36" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >2πr × 2r</text>
+<text x="201" y="659" fill="#586B78" font-size="17" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">SURFACE AREA</text>
+<text x="762.434" y="659" fill="#586B78" font-size="17" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">SIDE AREA</text>
+</svg></section></main></html>

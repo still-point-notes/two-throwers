@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="746" viewBox="0 0 1200 746" role="img" aria-labelledby="ti de" stroke-linejoin="round"><title id="ti">The diagonal</title><desc id="de">The diagonal divides one unit square into two halves. Four equal halves meet in the blue diamond. Its area is 2 and each of its sides is the same diagonal.</desc>
+<rect x="0" y="0" width="1200" height="746" rx="0" stroke="none" fill="#fbfaf5" stroke-width="1" />
+<text x="57" y="45" fill="#586B78" font-size="17" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">04   /   EXACT    /    UNIT SQUARE</text>
+<text x="55" y="105" fill="#102F42" font-size="50" text-anchor="start" font-family="Georgia, Liberation Serif, serif" font-weight="400" >The diagonal</text>
+<line x1="56" y1="132" x2="1144" y2="132" stroke="#CCD6D7" fill="none" stroke-width="1.5" />
+<text x="274" y="196" fill="#586B78" font-size="17" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">UNIT SQUARE</text>
+<text x="856" y="196" fill="#586B78" font-size="17" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">SQUARE ON THE DIAGONAL</text>
+<rect x="166" y="315" width="210" height="210" rx="0" stroke="#102F42" fill="#fbfaf5" stroke-width="2.5" />
+<path d="M166 315 H376 L166 525 Z" stroke="#102F42" fill="#D3E7F6" stroke-width="2.5" />
+<line x1="166" y1="525" x2="376" y2="315" stroke="#1766B2" fill="none" stroke-width="5" />
+<line x1="166" y1="555" x2="376" y2="555" stroke="#586B78" fill="none" stroke-width="1.7" />
+<line x1="166" y1="561" x2="166" y2="549" stroke="#586B78" fill="none" stroke-width="1.7" />
+<line x1="376" y1="561" x2="376" y2="549" stroke="#586B78" fill="none" stroke-width="1.7" />
+<text x="271" y="592" fill="#586B78" font-size="26" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >1</text>
+<line x1="135" y1="315" x2="135" y2="525" stroke="#586B78" fill="none" stroke-width="1.7" />
+<line x1="129" y1="315" x2="141" y2="315" stroke="#586B78" fill="none" stroke-width="1.7" />
+<line x1="129" y1="525" x2="141" y2="525" stroke="#586B78" fill="none" stroke-width="1.7" />
+<text x="109" y="430" fill="#586B78" font-size="26" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >1</text>
+<text x="224" y="379" fill="#1766B2" font-size="32" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >½</text>
+<text x="317" y="493" fill="#586B78" font-size="32" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >½</text>
+<g transform="translate(271 420) rotate(-45)">
+<rect x="-35" y="-23" width="70" height="45" rx="7" stroke="none" fill="#fbfaf5" stroke-width="1" />
+<text x="0" y="10" fill="#1766B2" font-size="30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >√2</text>
+</g>
+<line x1="460" y1="420" x2="539" y2="420" stroke="#102F42" fill="none" stroke-width="2" />
+<path d="M539 420 l-16.0 -7.04 l-0.0 14.08 Z" stroke="#102F42" fill="#102F42" stroke-width="1.5" />
+<rect x="646" y="220" width="420" height="420" rx="0" stroke="#CCD6D7" fill="none" stroke-width="1.6" />
+<path d="M646 430 L856 220 L1066 430 L856 640 Z" stroke="#1766B2" fill="#D3E7F6" stroke-width="3.2" />
+<line x1="856" y1="220" x2="856" y2="640" stroke="#586B78" fill="none" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="646" y1="430" x2="1066" y2="430" stroke="#586B78" fill="none" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="646" y1="430" x2="856" y2="220" stroke="#1766B2" fill="none" stroke-width="5" />
+<text x="786" y="371" fill="#1766B2" font-size="34" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >½</text>
+<text x="926" y="371" fill="#1766B2" font-size="34" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >½</text>
+<text x="786" y="511" fill="#1766B2" font-size="34" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >½</text>
+<text x="926" y="511" fill="#1766B2" font-size="34" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >½</text>
+<g transform="translate(732 307) rotate(-45)">
+<text x="0" y="6" fill="#1766B2" font-size="29" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >√2</text>
+</g>
+<text x="271" y="704" fill="#102F42" font-size="33" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >1 × 1 = 1</text>
+<text x="856" y="704" fill="#1766B2" font-size="33" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="500" >4 × ½ = 2</text>
+</svg>

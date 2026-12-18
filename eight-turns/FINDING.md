@@ -21,3 +21,9 @@ We picked this example because it shows the turning at work. Most questions were
 - **It's a small test.** We used two sizes of one family of models, and questions we made up ourselves. The larger one got 75 of 80 right and none wrong. Both models saw the same 80 questions. None wrong here doesn't mean it's never wrong.
 
 An outside AI ran the test. We recounted it from the recorded answers with [our own script](README.md). We did not run the model again, and no outside expert has reviewed it.
+
+## Who was there before us
+
+Others have shown that models can carry more than they say (Orgad and others, 2024; Gekhman and others, 2025). Burns and others (2022) used a statement and its opposite to find what a model holds inside. Others have corrected a model's lean toward one answer, with labelled examples (Bhatt and Ivanova, 2026) and without them (batch calibration, Zhou and others, 2024; PriDe, Zheng and others, 2024, which shuffles the order of the answers). We know the last two only from how Bhatt and Ivanova describe them.
+
+What we haven't found is this combination: many turned versions of one question, where the right answer flips in ways you know beforehand, with each reply turned back and counted. If you know where it's been done, please tell us.

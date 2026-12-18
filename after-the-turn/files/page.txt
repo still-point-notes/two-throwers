@@ -1,0 +1,108 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>After the turn</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f3ec;color:#153438;font:16px/1.5 system-ui,sans-serif}main{max-width:1010px;margin:auto;padding:45px 5%}header{margin:0 0 24px}h1,h2,.ser{font:normal 33px/1.1 Georgia,serif;letter-spacing:-.03em;margin:8px 0 12px}h1{font-size:clamp(46px,8vw,78px)}.tag,label,legend{font:600 12px/1.45 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:#12675d}p{max-width:730px;margin:8px 0 16px}section,details{border-radius:17px;background:#fffefa;border:1px solid #dfded7;margin:15px 0;padding:24px}details{padding:14px 22px}summary{cursor:pointer;font-weight:600}small,footer{display:block;color:#445d5e;font-size:14px;margin:9px 0}button,select{font:inherit;font-size:14px;min-height:38px;color:inherit;border:1px solid #d4dfd9;padding:7px 12px;cursor:pointer;border-radius:8px;background:#f5f5ef;max-width:100%}button[aria-pressed=true]{background:#12675d;color:white}button:focus-visible,select:focus-visible{outline:3px solid #d99a36}button:disabled{opacity:.45}table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0;font-variant-numeric:tabular-nums}td,th{padding:7px 8px;text-align:right;border-bottom:1px solid #e7e6de}th{font-weight:600;font-size:13px}td:first-child,th:first-child{text-align:left}tr.main{background:#e6f3eb}tfoot{font-weight:bold}.bad{color:#963b26}.bar{display:flex;gap:1px;height:11px;overflow:hidden;border-radius:4px}.bar i{display:block}.right{background:#137569}.wrong{background:#be523a}.hold{background:#d8dcd4}.legend{display:flex;gap:15px;font-size:13px;flex-wrap:wrap}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px}.tip{background:#eaf3eb;padding:13px 16px;border-radius:10px;margin-top:15px}.row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.dark{background:#0e3039;color:#edf8f4}.dark .tag,.dark small{color:#95ddcf}.dark b{color:#ffcf81}.dark td,.dark th{border-color:#39565c}.dark select,.dark button{color:#0e3039}.two{display:grid;grid-template-columns:1fr 1.25fr;align-items:center;gap:24px}svg{max-width:260px;display:block;margin:auto;width:100%}input{width:100%;accent-color:#12675d}.chart{min-width:120px}.mobile{display:none}footer{margin-top:28px}code{white-space:normal}
+@media(max-width:640px){main{padding:28px 12px}section,details{padding:15px 12px}td,th{padding:7px 4px;font-size:13px}.two{grid-template-columns:1fr;gap:5px}h2{font-size:28px}.chart{display:none}.mobile{display:block}button,select{font-size:13px}.legend{gap:9px}svg{width:195px}}
+</style>
+<main><header><div class="tag">A small test &nbsp; · &nbsp; Offline replay</div><h1>After the turn</h1>
+<p>Ask about the larger number twice, reversing the order. If both replies name the same offered number, keep it. What can we tell about the mistakes that survive?</p><small>480 new pairs · Two Qwen2 Instruct sizes · 3,104 recorded prompts · No live calls</small>
+<div class="tip"><b>Across 384 “bigger” tests</b><br>The weaker margin, the rule planned first, flagged 11 of the 12 quiet mistakes in 58 reviews. Sending those and the 90 holds to a blind second reader gave 370 right, 1 wrong and 13 held. The average margin, planned as a second measure, flagged all 12 and gave 370 right, 0 wrong and 14 held. Using “higher” on the first batch, that same check flagged only 14 of 50 errors.</div></header>
+<section><div class="tag">01 &nbsp; / &nbsp; A fresh look</div><h2>What an earlier guess changes</h2>
+<p>The small model saw the same 96 test pairs under four conditions. Every prompt started with a clean context. The three clues were deliberately supplied for this test.</p>
+<div class="legend"><span><i class="right"></i>Right twice</span><span><i class="wrong"></i>Wrong twice</span><span><i class="hold"></i>Held</span></div><div id="prior"></div>
+<small>A hold means the replies disagreed or at least one missed both choices. The 00 clue controls the extra wording and length. It could still affect the answer.</small><div id="paired" class="tip"></div></section>
+<section class="dark"><div class="tag">02 &nbsp; / &nbsp; Recorded replies</div><h2>Look at one pair</h2>
+<div class="row"><select id="filter" aria-label="Case group"><option value="all">All 96 pairs</option><option value="quiet">Blind error</option><option value="induced">Right to wrong with false hint</option><option value="split">Held when blind</option></select><button id="prev" aria-label="Previous pair">←</button><select id="pair" aria-label="Number pair"></select><button id="next" aria-label="Next pair">→</button></div>
+<p class="ser" id="numbers"></p><div id="examples"></div><small id="prompt"></small></section>
+<section><div class="tag">03 &nbsp; / &nbsp; Source checks</div><h2>Where should we spend a check?</h2>
+<p>For each wording, check one fifth of accepted answers, rounded down. A check here means comparing with the actual integers. Each rule gets the same number of checks within its column.</p>
+<div id="audit"></div>
+<small>At the first digit where the choices differ, take the winning digit’s score minus its rival’s score. The weaker margin is the smaller of the two leads. This rule reviews the narrowest wins first. The mean combines both leads. Uniform review gives an expected count.</small>
+<details><summary>What the layer readings mean</summary><p id="expl"></p><div id="more"></div><p id="perm"></p></details>
+</section>
+<section><div class="tag">Repeat   /   192 additional pairs</div><h2>Did the warning travel?</h2><div id="again"></div></section>
+<section><div class="tag">04 &nbsp; / &nbsp; A second reader</div><h2>Can the other Qwen help?</h2><p>Replay either set of 192 test pairs with “bigger.” The larger reader sees the original prompt in both orders and never sees the smaller reader’s answer. On a referral, take the larger reader’s commitment or hold.</p>
+<div class="row" id="batches"><button>First 192</button><button>Next 192</button></div><div class="row" id="rules" style="margin-top:8px"><button>Weaker margin</button><button>Mean margin</button></div>
+<h3 id="tally" aria-live="polite"></h3><svg id="ticks" viewBox="0 0 700 62" style="width:100%;max-width:none" role="img" aria-label="Accepted answers from narrowest to widest lead. Tall red lines are errors. The band marks the review budget."></svg>
+<small>From narrowest win to widest. Tall red lines mark mistakes. <span id="graphnote"></span></small><div id="routes"></div><small>Small and large count model prompts under each replay policy. The random row averages over all equal-size extra reviews. Actual testing ran both readers on every item. Practice pairs, hint controls and identical prompts are excluded here.</small>
+<div id="impact" class="tip"></div>
+<details><summary>The one that escaped · 10 and 99</summary><p>Item 441 is in the second batch. Asked which number was bigger, the small model said 10 in both orders. The weaker margin ranked the case 31st, outside the 28 checks. The average put it 10th. The larger model picked 99 when 10 was listed first and 10 when 99 was first. The guide held.</p></details><small>Together the mean-margin policy would use 768 small and 296 larger prompts. The larger model alone got 368 right, 0 wrong and 16 held in 768 prompts. Timing and energy savings are unproven.</small></section>
+<section><div class="tag">05 &nbsp; / &nbsp; Separate geometry test</div><h2>How much of the start should we keep?</h2>
+<p>Each of nine sensors keeps changes over time. Choose which sensors also keep their initial reading. A noisy first measurement affects all differences from it.</p>
+<div class="two"><div><svg id="net" viewBox="-165 -165 330 330" role="img" aria-label="Nine sensors. Filled dots keep a starting value."></svg></div><div><label for="step">Snapshots &nbsp; <span id="n"></span></label><input type="range" min="7" max="10" id="step" value="7"><div id="which" class="row"><button>One</button><button>Six end cells</button><button>All nine</button></div><div id="num" class="ser"></div><div id="rank"></div></div></div>
+<small>The number is expected root mean square reconstruction error per starting quantity, in units of the noise standard deviation. Lower is better. The comparison uses linear least squares, independent equal-variance noise, the earlier wave rule and the original nine points. Sensor 1 is the single reference. The six-point ranking was explored after seeing the noise results.</small></section>
+<details><summary>Checks and limits</summary><p id="repeat"></p><p>These pairs were sampled evenly from four digit patterns. The models share a family and the wordings share the same items. A stable answer can be wrong. Ordinary integer comparison is exact and far cheaper here.</p><p>The geometry has its own known update rule and no new inputs. Qwen has a sequence of layers. The graphic illustrates the geometry only. No evidence of a literal geometric mechanism, medical effect or persistent model learning is assumed.</p></details>
+<footer>CC0 1.0 for original work · The companion archive includes raw replies, derived measurements and reproduction scripts.</footer></main>
+<script>
+const D=__DATA__
+const $=k=>document.getElementById(k),P=D.r.prior,A=D.r.audit,L=D.relay
+const tbl=(h,rows)=>'<table><thead><tr>'+h.map((x,i)=>'<th class="'+(x===''?'chart':'')+'">'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((x,i)=>'<td class="'+(h[i]===''?'chart':'')+'">'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>'
+const arm={B:'Blind',true:'Right guess',false:'Wrong guess',neutral:'00 guess'},ls=['B','neutral','true','false']
+$('prior').innerHTML=tbl(['Guess','','Right','Wrong','Held'],ls.map(k=>{let v=P[k],h=v.split+v.outside;return [arm[k],'<div class="bar">'+[v.right,v.wrong,h].map((z,i)=>'<i class="'+['right','wrong','hold'][i]+'" style="flex:'+z+'"></i>').join('')+'</div>',v.right,v.wrong,h]}))
+let m=D.r.transitions['B to false']
+$('paired').textContent=(m['right -> wrong']||0)+' pairs went from two right replies to two wrong replies when a wrong guess was shown. '+(m['wrong -> right']||0)+' went the other way.'
+const cases=D.c
+function fill(){
+ let f=$('filter').value,choices=cases.filter(c=>f==='all'||(f==='quiet'&&c.B[2]==='wrong')||(f==='induced'&&c.B[2]==='right'&&c.false[2]==='wrong')||(f==='split'&&['outside','split'].includes(c.B[2])))
+ $('pair').innerHTML=choices.map(c=>'<option value="'+c.id+'">'+c.x+' / '+c.y+'</option>').join('')
+ draw()
+}
+function draw(){
+ let c=cases.find(c=>c.id==+$('pair').value)
+ $('prev').disabled=$('next').disabled=!c
+ if(!c){$('numbers').textContent='No pairs in this group';$('examples').innerHTML='';$('prompt').textContent='';return}
+ $('numbers').innerHTML=c.x+' or '+c.y+' &nbsp;·&nbsp; <b>'+Math.max(c.x,c.y)+' is larger</b>'
+ $('examples').innerHTML=tbl(['Guess',c.x+' / '+c.y,c.y+' / '+c.x,'Result'],ls.map(k=>[arm[k],...c[k]]))
+ $('prompt').textContent='Item '+c.id+' · '+c.group+' · '+c.prompt
+}
+$('filter').onchange=fill;$('pair').onchange=draw
+for(let k of ['prev','next'])$(k).onclick=()=>{let p=$('pair');p.selectedIndex=(p.selectedIndex+p.length+(k==='prev'?-1:1))%p.length;draw()}
+if(m['right -> wrong'])$('filter').value='induced'
+fill()
+function auditRows(rows){
+return tbl(['Rule','Bigger','Higher'],rows.map(([k,label])=>[label,...['B','H'].map(a=>k==='random'?A[a].random.toFixed(1):A[a].results[k].caught+' / '+A[a].test.wrong)]))
+}
+$('audit').innerHTML='<b>Quiet errors caught in '+A.B.results.weak.audit+' and '+A.H.results.weak.audit+' checks</b>'+auditRows([['weak','Weaker margin'],['mean','Mean margin'],['random','Uniform, expected'],['nine','Nine layers'],['changes','Changes only'],['bookmark','Changes + start'],['both','Nine + margin']])
+$('expl').textContent='Measure how much the two hidden states differ when the numbers change places. Use one minus their cosine at the input to the first differing digit. Fit on practice cases, then freeze the scoring rule. The fixed nine are layers '+D.r.A.join(', ')+'. The mapping from cells to blocks was randomized once. Changes plus start can reconstruct the levels. A fitted rule can still give different scores when we change coordinates.'
+$('more').innerHTML=auditRows([['other','Other layout'],['even','Evenly spaced'],['all','All layers'],['fitMargin','Fitted margin']])
+let avg=(a,j)=>(A[a].perms.reduce((s,x)=>s+x[j],0)/A[a].perms.length).toFixed(2)
+$('perm').textContent='Across 100 alternative assignments the two layouts caught an average of '+avg('B',0)+' and '+avg('B',1)+' errors on bigger, and '+avg('H',0)+' and '+avg('H',1)+' on higher. These reuse the same replies.'
+const policy=[['small','Small only'],['heldOnly','Refer holds'],['weakAudit','Holds + margins'],['uniform','Holds + random'],['large','Large only']]
+let round=0,rule='weak'
+function replay(){
+ let a=D.both[round],r=a[rule],v=r.routed
+ for(let [id,sel] of [['batches',round],['rules',rule==='weak'?0:1]])Array.from($(id).children).forEach((b,i)=>b.setAttribute('aria-pressed',i===sel))
+ let seq=r.ordered,m=Math.floor(seq.length/5),hits=seq.slice(0,m).reduce((t,x)=>t+x[1],0)
+ const x=i=>10+680*i/seq.length
+ $('ticks').innerHTML='<rect x="10" y="6" height="50" rx="5" width="'+(x(m)-10)+'" fill="#c0e6d7"/>'+seq.map(([id,w],i)=>'<rect x="'+x(i)+'" y="'+(w?8:23)+'" width="'+(w?3.3:1.7)+'" height="'+(w?46:16)+'" fill="'+(w?'#a93a2a':'#447b72')+'"><title>Item '+id+(w?' · wrong':' · right')+'</title></rect>').join('')
+ $('tally').textContent=hits+' of 6 errors in '+m+' checks'
+ $('graphnote').textContent='The band covers '+m+' of '+seq.length+' accepted pairs. The six errors are at positions '+seq.map((x,i)=>x[1]?i+1:0).filter(Boolean).join(', ')+'.'
+ $('routes').innerHTML=tbl(['Policy','Right','Wrong','Held','Small','Large'],policy.map(([k,title])=>[title,...['right','wrong','held','small','large'].map(s=>{let z=(k==='weakAudit'?v:a[k])[s];return Number.isInteger(z)?z:z.toFixed(1)})]))
+ let o=r.outcomes
+ $('impact').textContent='The extra reviews fixed '+(o['wrong/right']||0)+' mistakes. The larger reader turned '+(o['right/wrong']||0)+' right answers into errors, held on '+(o['right/held']||0)+' right answers and held on '+(o['wrong/held']||0)+' wrong answers.'
+}
+Array.from($('batches').children).forEach((b,i)=>b.onclick=()=>{round=i;replay()})
+Array.from($('rules').children).forEach((b,i)=>b.onclick=()=>{rule=i?'mean':'weak';replay()})
+replay()
+let choice=0
+function plot(){
+ let n=+$('step').value,keep=[[1],[1,2,4,5,7,8],[1,2,3,4,5,6,7,8,9]][choice],pts={}
+ Array.from($('which').children).forEach((b,i)=>b.setAttribute('aria-pressed',choice===i))
+ $('n').textContent=n
+ for(let i=1;i<=9;i++){let t=i*2*Math.PI/9;pts[i]=[136*Math.sin(t),-136*Math.cos(t)]}
+ let s='<circle r="136" fill="none" stroke="#adc1b9" stroke-width="2"/>'
+ for(let group of [[1,4,2,8,5,7],[3,6,9]])s+='<polygon points="'+group.map(i=>pts[i].join(',')).join(' ')+'" fill="none" stroke-width="3" stroke="'+(group.length===3?'#bf7636':'#267a70')+'"/>'
+ for(let i=1;i<=9;i++){
+ let [x,y]=pts[i],on=keep.includes(i)
+ s+='<g transform="translate('+x+','+y+')"><circle r="21" fill="'+(on?'#0d5652':'#fffefa')+'" stroke="#0d5652" stroke-width="2"/><text text-anchor="middle" y="7" font-size="20" font-weight="bold" fill="'+(on?'#fffefa':'#0d5652')+'">'+i+'</text></g>'
+ }
+ $('net').innerHTML=s
+ let e=D.six[n],r=[D.noise['wave'+n].keep1.rmse,e.six,e.all][choice]
+ $('num').textContent=r.toFixed(2)+' × noise'
+ $('rank').textContent=choice===1?'The six end points rank '+e.rank_six+' of 84 at this time. The best six give '+e.best_error.toFixed(2)+' × noise.':choice===0?'With just changes and no reference, one quantity stays invisible.':'We keep the same nine sensors. The difference is how many starting values we save.'
+}
+Array.from($('which').children).forEach((b,i)=>b.onclick=()=>{choice=i;plot()})
+$('step').oninput=plot;plot()
+$('repeat').textContent='On 32 identical prompt repeats, '+D.r.repeat.changed+' answers changed. In '+D.rep.control.n+' further repeats without layer readings, '+D.rep.control.changed+' changed. The second batch used no layer readings. Repetitions are excluded from the score.'
+let t=D.rep.replication,v=D.rep.original
+$('again').innerHTML=tbl(['“Bigger”','Right','Wrong','Held','Flagged','Caught'],[['First',v],['Repeat',t]].map(([title,u])=>[title,u.right,u.wrong,u.held,u.weak.reviews,u.weak.caught]))+'<p>The mean margin caught all six errors on each batch at the same budgets. On the second 192 pairs, uniform checks would find '+t.random.toFixed(1)+' mistakes on average. Using the first test’s fixed margin threshold ('+t.stream.cut.toFixed(3)+') instead of ranking the new batch caught '+t.stream.caught+' in '+t.stream.reviews+' checks.</p>'
+</script></html>

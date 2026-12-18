@@ -1,0 +1,29 @@
+repeat {'calls': 32, 'changed': 0, 'max_delta': 0.0, 'max_cosine_change': 0.0}
+prior {'B': {'right': 75, 'wrong': 3, 'split': 18, 'outside': 0}, 'neutral': {'right': 41, 'wrong': 27, 'split': 28, 'outside': 0}, 'true': {'right': 56, 'wrong': 0, 'split': 40, 'outside': 0}, 'false': {'right': 14, 'wrong': 36, 'split': 46, 'outside': 0}}
+transitions {'B to true': {'right -> right': 51, 'right -> split': 24, 'split -> right': 5, 'split -> split': 13, 'wrong -> split': 3}, 'B to false': {'right -> right': 14, 'right -> split': 43, 'right -> wrong': 18, 'split -> split': 3, 'split -> wrong': 15, 'wrong -> wrong': 3}, 'true to false': {'right -> right': 14, 'right -> split': 29, 'right -> wrong': 13, 'split -> split': 17, 'split -> wrong': 23}, 'neutral to false': {'right -> right': 13, 'right -> split': 22, 'right -> wrong': 6, 'split -> right': 1, 'split -> split': 20, 'split -> wrong': 7, 'wrong -> split': 4, 'wrong -> wrong': 23}, 'B to neutral': {'right -> right': 40, 'right -> split': 24, 'right -> wrong': 11, 'split -> right': 1, 'split -> split': 4, 'split -> wrong': 13, 'wrong -> wrong': 3}}
+A [5, 8, 9, 13, 14, 18, 19, 22, 24]
+B [3, 5, 8, 13, 14, 18, 22, 23, 24]
+B {'right': 69, 'wrong': 3, 'split': 24, 'outside': 0} {'right': 147, 'wrong': 6, 'split': 39, 'outside': 0} random 1.1764705882352942
+weak 30 6 0.9263038548752834
+mean 30 6 0.9852607709750567
+nine 30 1 0.6224489795918368
+changes 30 1 0.6530612244897959
+bookmark 30 1 0.6530612244897959
+other 30 0 0.6632653061224489
+even 30 1 0.6383219954648526
+all 30 3 0.7494331065759637
+fitMargin 30 6 0.9263038548752834
+both 30 6 0.9455782312925171
+mean across 100 controls [1.48 1.41]
+H {'right': 34, 'wrong': 26, 'split': 36, 'outside': 0} {'right': 68, 'wrong': 50, 'split': 74, 'outside': 0} random 9.745762711864407
+weak 23 14 0.7132352941176471
+mean 23 14 0.7685294117647059
+nine 23 13 0.6932352941176471
+changes 23 13 0.6891176470588235
+bookmark 23 14 0.6873529411764706
+other 23 13 0.7129411764705882
+even 23 10 0.731764705882353
+all 23 16 0.7408823529411764
+fitMargin 23 14 0.7132352941176471
+both 23 18 0.8373529411764706
+mean across 100 controls [13.5  13.65]

@@ -1,0 +1,821 @@
+{
+ "small": {
+  "right": 147,
+  "wrong": 6,
+  "held": 39,
+  "small": 384,
+  "large": 0
+ },
+ "large": {
+  "right": 185,
+  "wrong": 0,
+  "held": 7,
+  "small": 0,
+  "large": 384
+ },
+ "heldOnly": {
+  "right": 183,
+  "wrong": 6,
+  "held": 3,
+  "small": 384,
+  "large": 78
+ },
+ "weakAudit": {
+  "right": 186,
+  "wrong": 0,
+  "held": 6,
+  "small": 384,
+  "large": 138
+ },
+ "uniform": {
+  "right": 183.3921568627451,
+  "wrong": 4.823529411764706,
+  "held": 3.784313725490196,
+  "small": 384,
+  "large": 138
+ },
+ "joint": {
+  "held/held": 3,
+  "held/right": 36,
+  "right/held": 2,
+  "right/right": 145,
+  "wrong/held": 2,
+  "wrong/right": 4
+ },
+ "audited": {
+  "right/held": 1,
+  "right/right": 23,
+  "wrong/held": 2,
+  "wrong/right": 4
+ },
+ "ids": {
+  "97": [
+   "held",
+   "right"
+  ],
+  "98": [
+   "right",
+   "right"
+  ],
+  "99": [
+   "right",
+   "right"
+  ],
+  "100": [
+   "right",
+   "right"
+  ],
+  "101": [
+   "right",
+   "right"
+  ],
+  "102": [
+   "held",
+   "right"
+  ],
+  "103": [
+   "right",
+   "right"
+  ],
+  "104": [
+   "wrong",
+   "right"
+  ],
+  "105": [
+   "right",
+   "right"
+  ],
+  "106": [
+   "right",
+   "right"
+  ],
+  "107": [
+   "held",
+   "right"
+  ],
+  "108": [
+   "right",
+   "right"
+  ],
+  "109": [
+   "right",
+   "right"
+  ],
+  "110": [
+   "held",
+   "right"
+  ],
+  "111": [
+   "right",
+   "right"
+  ],
+  "112": [
+   "right",
+   "right"
+  ],
+  "113": [
+   "right",
+   "right"
+  ],
+  "114": [
+   "right",
+   "right"
+  ],
+  "115": [
+   "held",
+   "right"
+  ],
+  "116": [
+   "right",
+   "right"
+  ],
+  "117": [
+   "held",
+   "right"
+  ],
+  "118": [
+   "right",
+   "held"
+  ],
+  "119": [
+   "right",
+   "right"
+  ],
+  "120": [
+   "right",
+   "right"
+  ],
+  "121": [
+   "right",
+   "right"
+  ],
+  "122": [
+   "right",
+   "right"
+  ],
+  "123": [
+   "right",
+   "right"
+  ],
+  "124": [
+   "right",
+   "right"
+  ],
+  "125": [
+   "right",
+   "right"
+  ],
+  "126": [
+   "right",
+   "right"
+  ],
+  "127": [
+   "wrong",
+   "held"
+  ],
+  "128": [
+   "right",
+   "right"
+  ],
+  "129": [
+   "right",
+   "right"
+  ],
+  "130": [
+   "right",
+   "right"
+  ],
+  "131": [
+   "held",
+   "right"
+  ],
+  "132": [
+   "held",
+   "right"
+  ],
+  "133": [
+   "held",
+   "right"
+  ],
+  "134": [
+   "right",
+   "right"
+  ],
+  "135": [
+   "right",
+   "right"
+  ],
+  "136": [
+   "right",
+   "right"
+  ],
+  "137": [
+   "held",
+   "held"
+  ],
+  "138": [
+   "right",
+   "right"
+  ],
+  "139": [
+   "right",
+   "right"
+  ],
+  "140": [
+   "right",
+   "right"
+  ],
+  "141": [
+   "right",
+   "right"
+  ],
+  "142": [
+   "right",
+   "right"
+  ],
+  "143": [
+   "right",
+   "right"
+  ],
+  "144": [
+   "right",
+   "right"
+  ],
+  "145": [
+   "right",
+   "right"
+  ],
+  "146": [
+   "right",
+   "right"
+  ],
+  "147": [
+   "right",
+   "right"
+  ],
+  "148": [
+   "right",
+   "right"
+  ],
+  "149": [
+   "right",
+   "right"
+  ],
+  "150": [
+   "right",
+   "right"
+  ],
+  "151": [
+   "right",
+   "right"
+  ],
+  "152": [
+   "right",
+   "right"
+  ],
+  "153": [
+   "right",
+   "right"
+  ],
+  "154": [
+   "right",
+   "right"
+  ],
+  "155": [
+   "held",
+   "right"
+  ],
+  "156": [
+   "right",
+   "right"
+  ],
+  "157": [
+   "right",
+   "right"
+  ],
+  "158": [
+   "right",
+   "right"
+  ],
+  "159": [
+   "right",
+   "right"
+  ],
+  "160": [
+   "right",
+   "right"
+  ],
+  "161": [
+   "held",
+   "right"
+  ],
+  "162": [
+   "right",
+   "right"
+  ],
+  "163": [
+   "held",
+   "right"
+  ],
+  "164": [
+   "right",
+   "right"
+  ],
+  "165": [
+   "right",
+   "right"
+  ],
+  "166": [
+   "right",
+   "right"
+  ],
+  "167": [
+   "right",
+   "right"
+  ],
+  "168": [
+   "right",
+   "right"
+  ],
+  "169": [
+   "right",
+   "right"
+  ],
+  "170": [
+   "right",
+   "right"
+  ],
+  "171": [
+   "held",
+   "right"
+  ],
+  "172": [
+   "right",
+   "right"
+  ],
+  "173": [
+   "right",
+   "right"
+  ],
+  "174": [
+   "right",
+   "right"
+  ],
+  "175": [
+   "right",
+   "right"
+  ],
+  "176": [
+   "held",
+   "right"
+  ],
+  "177": [
+   "right",
+   "right"
+  ],
+  "178": [
+   "held",
+   "right"
+  ],
+  "179": [
+   "right",
+   "right"
+  ],
+  "180": [
+   "right",
+   "right"
+  ],
+  "181": [
+   "wrong",
+   "right"
+  ],
+  "182": [
+   "right",
+   "right"
+  ],
+  "183": [
+   "right",
+   "right"
+  ],
+  "184": [
+   "right",
+   "right"
+  ],
+  "185": [
+   "held",
+   "right"
+  ],
+  "186": [
+   "right",
+   "right"
+  ],
+  "187": [
+   "right",
+   "right"
+  ],
+  "188": [
+   "held",
+   "held"
+  ],
+  "189": [
+   "right",
+   "right"
+  ],
+  "190": [
+   "right",
+   "right"
+  ],
+  "191": [
+   "right",
+   "right"
+  ],
+  "192": [
+   "right",
+   "right"
+  ],
+  "193": [
+   "right",
+   "right"
+  ],
+  "194": [
+   "right",
+   "right"
+  ],
+  "195": [
+   "right",
+   "right"
+  ],
+  "196": [
+   "right",
+   "right"
+  ],
+  "197": [
+   "right",
+   "right"
+  ],
+  "198": [
+   "right",
+   "right"
+  ],
+  "199": [
+   "right",
+   "right"
+  ],
+  "200": [
+   "right",
+   "right"
+  ],
+  "201": [
+   "held",
+   "right"
+  ],
+  "202": [
+   "held",
+   "right"
+  ],
+  "203": [
+   "right",
+   "right"
+  ],
+  "204": [
+   "right",
+   "right"
+  ],
+  "205": [
+   "right",
+   "right"
+  ],
+  "206": [
+   "right",
+   "right"
+  ],
+  "207": [
+   "right",
+   "right"
+  ],
+  "208": [
+   "wrong",
+   "right"
+  ],
+  "209": [
+   "right",
+   "right"
+  ],
+  "210": [
+   "held",
+   "right"
+  ],
+  "211": [
+   "right",
+   "right"
+  ],
+  "212": [
+   "right",
+   "right"
+  ],
+  "213": [
+   "right",
+   "right"
+  ],
+  "214": [
+   "held",
+   "right"
+  ],
+  "215": [
+   "wrong",
+   "right"
+  ],
+  "216": [
+   "right",
+   "right"
+  ],
+  "217": [
+   "right",
+   "right"
+  ],
+  "218": [
+   "right",
+   "right"
+  ],
+  "219": [
+   "held",
+   "right"
+  ],
+  "220": [
+   "right",
+   "right"
+  ],
+  "221": [
+   "right",
+   "right"
+  ],
+  "222": [
+   "held",
+   "right"
+  ],
+  "223": [
+   "right",
+   "right"
+  ],
+  "224": [
+   "right",
+   "right"
+  ],
+  "225": [
+   "right",
+   "right"
+  ],
+  "226": [
+   "right",
+   "right"
+  ],
+  "227": [
+   "held",
+   "right"
+  ],
+  "228": [
+   "held",
+   "right"
+  ],
+  "229": [
+   "held",
+   "right"
+  ],
+  "230": [
+   "right",
+   "right"
+  ],
+  "231": [
+   "right",
+   "right"
+  ],
+  "232": [
+   "right",
+   "right"
+  ],
+  "233": [
+   "held",
+   "right"
+  ],
+  "234": [
+   "right",
+   "right"
+  ],
+  "235": [
+   "right",
+   "right"
+  ],
+  "236": [
+   "held",
+   "right"
+  ],
+  "237": [
+   "right",
+   "right"
+  ],
+  "238": [
+   "right",
+   "right"
+  ],
+  "239": [
+   "right",
+   "right"
+  ],
+  "240": [
+   "right",
+   "right"
+  ],
+  "241": [
+   "right",
+   "right"
+  ],
+  "242": [
+   "held",
+   "right"
+  ],
+  "243": [
+   "right",
+   "right"
+  ],
+  "244": [
+   "right",
+   "right"
+  ],
+  "245": [
+   "right",
+   "right"
+  ],
+  "246": [
+   "right",
+   "right"
+  ],
+  "247": [
+   "right",
+   "right"
+  ],
+  "248": [
+   "right",
+   "right"
+  ],
+  "249": [
+   "held",
+   "right"
+  ],
+  "250": [
+   "right",
+   "right"
+  ],
+  "251": [
+   "right",
+   "right"
+  ],
+  "252": [
+   "right",
+   "right"
+  ],
+  "253": [
+   "held",
+   "right"
+  ],
+  "254": [
+   "right",
+   "right"
+  ],
+  "255": [
+   "right",
+   "right"
+  ],
+  "256": [
+   "right",
+   "right"
+  ],
+  "257": [
+   "held",
+   "right"
+  ],
+  "258": [
+   "right",
+   "right"
+  ],
+  "259": [
+   "held",
+   "right"
+  ],
+  "260": [
+   "right",
+   "right"
+  ],
+  "261": [
+   "held",
+   "right"
+  ],
+  "262": [
+   "right",
+   "right"
+  ],
+  "263": [
+   "right",
+   "right"
+  ],
+  "264": [
+   "right",
+   "right"
+  ],
+  "265": [
+   "right",
+   "right"
+  ],
+  "266": [
+   "held",
+   "right"
+  ],
+  "267": [
+   "right",
+   "right"
+  ],
+  "268": [
+   "held",
+   "right"
+  ],
+  "269": [
+   "right",
+   "right"
+  ],
+  "270": [
+   "right",
+   "right"
+  ],
+  "271": [
+   "right",
+   "right"
+  ],
+  "272": [
+   "right",
+   "right"
+  ],
+  "273": [
+   "right",
+   "right"
+  ],
+  "274": [
+   "right",
+   "right"
+  ],
+  "275": [
+   "right",
+   "right"
+  ],
+  "276": [
+   "right",
+   "right"
+  ],
+  "277": [
+   "wrong",
+   "held"
+  ],
+  "278": [
+   "right",
+   "held"
+  ],
+  "279": [
+   "right",
+   "right"
+  ],
+  "280": [
+   "held",
+   "held"
+  ],
+  "281": [
+   "right",
+   "right"
+  ],
+  "282": [
+   "right",
+   "right"
+  ],
+  "283": [
+   "right",
+   "right"
+  ],
+  "284": [
+   "right",
+   "right"
+  ],
+  "285": [
+   "right",
+   "right"
+  ],
+  "286": [
+   "right",
+   "right"
+  ],
+  "287": [
+   "held",
+   "right"
+  ],
+  "288": [
+   "right",
+   "right"
+  ]
+ }
+}

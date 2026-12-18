@@ -16,6 +16,8 @@ In [a second small test](eight-turns/FINDING.md), we asked a question in eight t
 
 [Which way to ask?](which-way/) tried letting one correction choose between two ways of asking. It lost to asking the same good question every time.
 
+[After the turn](after-the-turn/) asked a small model twice, with the order turned round, and sent its narrowest steady wins to a larger model for a second look.
+
 ## Why two places?
 
 The first player stands at your question and answers it as worded. The second strips the question to its bare bones, solves that, and carries the result back into your words.

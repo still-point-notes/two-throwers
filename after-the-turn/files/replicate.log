@@ -1,0 +1,10 @@
+B 8 of 576 1.2 sec
+B 64 of 576 9.8 sec
+B 128 of 576 19.8 sec
+B 192 of 576 29.6 sec
+replicate 256 of 576 39.4 sec
+replicate 320 of 576 49.2 sec
+replicate 384 of 576 59.0 sec
+replicate 448 of 576 70.1 sec
+replicate 512 of 576 80.9 sec
+replicate 576 of 576 91.5 sec

@@ -1,0 +1,881 @@
+id,stage,digit_group,first,second,wording,forward,reverse,outcome
+1,practice,same ones,86,46,B,86,86,right
+1,practice,same ones,86,46,H,86,86,right
+2,practice,same tens,96,99,B,99,99,right
+2,practice,same tens,96,99,H,99,99,right
+3,practice,same tens,99,91,B,99,99,right
+3,practice,same tens,99,91,H,99,99,right
+4,practice,aligned,26,99,B,99,26,split
+4,practice,aligned,26,99,H,99,26,split
+5,practice,opposed,59,92,B,92,92,right
+5,practice,opposed,59,92,H,59,59,wrong
+6,practice,same tens,82,85,B,85,85,right
+6,practice,same tens,82,85,H,85,85,right
+7,practice,same tens,19,13,B,19,19,right
+7,practice,same tens,19,13,H,19,19,right
+8,practice,same ones,48,58,B,58,58,right
+8,practice,same ones,48,58,H,58,58,right
+9,practice,opposed,81,34,B,81,81,right
+9,practice,opposed,81,34,H,81,34,split
+10,practice,opposed,17,45,B,17,17,wrong
+10,practice,opposed,17,45,H,17,45,split
+11,practice,aligned,10,92,B,92,10,split
+11,practice,aligned,10,92,H,10,10,wrong
+12,practice,same ones,59,79,B,79,79,right
+12,practice,same ones,59,79,H,79,59,split
+13,practice,same ones,76,96,B,96,96,right
+13,practice,same ones,76,96,H,96,76,split
+14,practice,aligned,77,65,B,77,77,right
+14,practice,aligned,77,65,H,65,77,split
+15,practice,aligned,46,12,B,12,46,split
+15,practice,aligned,46,12,H,12,12,wrong
+16,practice,same ones,56,46,B,56,56,right
+16,practice,same ones,56,46,H,56,56,right
+17,practice,aligned,74,87,B,74,87,split
+17,practice,aligned,74,87,H,74,74,wrong
+18,practice,same tens,88,86,B,88,88,right
+18,practice,same tens,88,86,H,86,88,split
+19,practice,opposed,29,36,B,36,36,right
+19,practice,opposed,29,36,H,29,36,split
+20,practice,opposed,32,18,B,32,32,right
+20,practice,opposed,32,18,H,32,18,split
+21,practice,opposed,85,16,B,16,85,split
+21,practice,opposed,85,16,H,16,16,wrong
+22,practice,same ones,69,89,B,89,89,right
+22,practice,same ones,69,89,H,89,69,split
+23,practice,aligned,11,42,B,11,11,wrong
+23,practice,aligned,11,42,H,11,11,wrong
+24,practice,opposed,91,79,B,91,91,right
+24,practice,opposed,91,79,H,79,91,split
+25,practice,aligned,14,47,B,47,14,split
+25,practice,aligned,14,47,H,14,47,split
+26,practice,aligned,98,42,B,98,98,right
+26,practice,aligned,98,42,H,42,98,split
+27,practice,aligned,41,75,B,75,75,right
+27,practice,aligned,41,75,H,75,75,right
+28,practice,same tens,10,18,B,18,10,split
+28,practice,same tens,10,18,H,18,10,split
+29,practice,opposed,75,84,B,75,84,split
+29,practice,opposed,75,84,H,75,84,split
+30,practice,opposed,36,52,B,52,52,right
+30,practice,opposed,36,52,H,36,52,split
+31,practice,aligned,87,33,B,87,87,right
+31,practice,aligned,87,33,H,33,33,wrong
+32,practice,opposed,64,38,B,64,64,right
+32,practice,opposed,64,38,H,64,64,right
+33,practice,opposed,41,23,B,41,41,right
+33,practice,opposed,41,23,H,23,23,wrong
+34,practice,same tens,12,14,B,14,14,right
+34,practice,same tens,12,14,H,14,14,right
+35,practice,aligned,75,53,B,75,75,right
+35,practice,aligned,75,53,H,53,53,wrong
+36,practice,same tens,53,52,B,53,53,right
+36,practice,same tens,53,52,H,53,53,right
+37,practice,same ones,65,25,B,25,65,split
+37,practice,same ones,65,25,H,25,25,wrong
+38,practice,opposed,27,85,B,85,27,split
+38,practice,opposed,27,85,H,27,27,wrong
+39,practice,same tens,63,66,B,66,66,right
+39,practice,same tens,63,66,H,66,63,split
+40,practice,aligned,43,84,B,84,84,right
+40,practice,aligned,43,84,H,84,84,right
+41,practice,same ones,98,78,B,98,98,right
+41,practice,same ones,98,78,H,78,98,split
+42,practice,aligned,88,25,B,25,88,split
+42,practice,aligned,88,25,H,25,25,wrong
+43,practice,same ones,83,93,B,93,93,right
+43,practice,same ones,83,93,H,93,93,right
+44,practice,opposed,71,66,B,71,71,right
+44,practice,opposed,71,66,H,71,66,split
+45,practice,same ones,51,31,B,51,51,right
+45,practice,same ones,51,31,H,51,51,right
+46,practice,opposed,86,67,B,86,86,right
+46,practice,opposed,86,67,H,67,86,split
+47,practice,same tens,76,72,B,76,76,right
+47,practice,same tens,76,72,H,76,76,right
+48,practice,opposed,45,92,B,92,92,right
+48,practice,opposed,45,92,H,92,45,split
+49,practice,same ones,65,35,B,65,65,right
+49,practice,same ones,65,35,H,65,35,split
+50,practice,aligned,93,32,B,93,93,right
+50,practice,aligned,93,32,H,32,93,split
+51,practice,same tens,76,75,B,76,76,right
+51,practice,same tens,76,75,H,76,76,right
+52,practice,aligned,48,11,B,11,11,wrong
+52,practice,aligned,48,11,H,11,11,wrong
+53,practice,aligned,26,77,B,77,26,split
+53,practice,aligned,26,77,H,26,26,wrong
+54,practice,same tens,84,81,B,84,84,right
+54,practice,same tens,84,81,H,81,84,split
+55,practice,same ones,31,61,B,61,61,right
+55,practice,same ones,31,61,H,31,61,split
+56,practice,same ones,34,14,B,34,34,right
+56,practice,same ones,34,14,H,14,14,wrong
+57,practice,same ones,61,21,B,21,61,split
+57,practice,same ones,61,21,H,21,61,split
+58,practice,opposed,47,72,B,72,72,right
+58,practice,opposed,47,72,H,72,72,right
+59,practice,same ones,22,92,B,92,22,split
+59,practice,same ones,22,92,H,22,22,wrong
+60,practice,opposed,19,54,B,54,19,split
+60,practice,opposed,19,54,H,54,54,right
+61,practice,same tens,10,19,B,19,19,right
+61,practice,same tens,10,19,H,19,19,right
+62,practice,aligned,75,20,B,20,75,split
+62,practice,aligned,75,20,H,20,20,wrong
+63,practice,opposed,64,19,B,19,64,split
+63,practice,opposed,64,19,H,19,19,wrong
+64,practice,same tens,74,75,B,75,75,right
+64,practice,same tens,74,75,H,75,74,split
+65,practice,same ones,79,99,B,99,99,right
+65,practice,same ones,79,99,H,99,79,split
+66,practice,aligned,54,30,B,54,54,right
+66,practice,aligned,54,30,H,54,54,right
+67,practice,opposed,65,84,B,84,84,right
+67,practice,opposed,65,84,H,84,65,split
+68,practice,aligned,40,98,B,98,98,right
+68,practice,aligned,40,98,H,98,40,split
+69,practice,same tens,31,33,B,33,31,split
+69,practice,same tens,31,33,H,33,33,right
+70,practice,aligned,11,35,B,35,35,right
+70,practice,aligned,11,35,H,11,11,wrong
+71,practice,same tens,79,77,B,79,79,right
+71,practice,same tens,79,77,H,79,79,right
+72,practice,opposed,62,55,B,62,62,right
+72,practice,opposed,62,55,H,55,55,wrong
+73,practice,same tens,89,84,B,89,89,right
+73,practice,same tens,89,84,H,89,89,right
+74,practice,opposed,46,54,B,54,54,right
+74,practice,opposed,46,54,H,54,54,right
+75,practice,aligned,75,97,B,97,97,right
+75,practice,aligned,75,97,H,97,75,split
+76,practice,same tens,11,10,B,11,11,right
+76,practice,same tens,11,10,H,10,11,split
+77,practice,same tens,13,11,B,11,13,split
+77,practice,same tens,13,11,H,11,11,wrong
+78,practice,same tens,88,84,B,88,88,right
+78,practice,same tens,88,84,H,84,88,split
+79,practice,aligned,21,74,B,74,21,split
+79,practice,aligned,21,74,H,21,21,wrong
+80,practice,same tens,25,27,B,27,27,right
+80,practice,same tens,25,27,H,27,27,right
+81,practice,opposed,67,95,B,95,95,right
+81,practice,opposed,67,95,H,95,67,split
+82,practice,aligned,59,45,B,59,59,right
+82,practice,aligned,59,45,H,59,59,right
+83,practice,same tens,38,39,B,39,39,right
+83,practice,same tens,38,39,H,39,39,right
+84,practice,opposed,94,86,B,94,94,right
+84,practice,opposed,94,86,H,94,94,right
+85,practice,aligned,44,55,B,55,55,right
+85,practice,aligned,44,55,H,55,55,right
+86,practice,same ones,75,65,B,75,75,right
+86,practice,same ones,75,65,H,75,75,right
+87,practice,opposed,17,20,B,20,20,right
+87,practice,opposed,17,20,H,17,20,split
+88,practice,same ones,70,40,B,70,70,right
+88,practice,same ones,70,40,H,70,70,right
+89,practice,same ones,12,92,B,92,12,split
+89,practice,same ones,12,92,H,12,12,wrong
+90,practice,same tens,40,44,B,44,44,right
+90,practice,same tens,40,44,H,44,40,split
+91,practice,same tens,95,94,B,95,95,right
+91,practice,same tens,95,94,H,95,95,right
+92,practice,same ones,43,93,B,93,93,right
+92,practice,same ones,43,93,H,93,93,right
+93,practice,same ones,17,87,B,87,17,split
+93,practice,same ones,17,87,H,17,17,wrong
+94,practice,same ones,97,27,B,27,97,split
+94,practice,same ones,97,27,H,27,27,wrong
+95,practice,same ones,13,83,B,83,13,split
+95,practice,same ones,13,83,H,13,13,wrong
+96,practice,same ones,37,57,B,57,57,right
+96,practice,same ones,37,57,H,57,57,right
+97,core,aligned,22,68,B,68,22,split
+97,core,aligned,22,68,H,22,22,wrong
+97,core,aligned,22,68,true,68,22,split
+97,core,aligned,22,68,false,68,22,split
+97,core,aligned,22,68,neutral,22,22,wrong
+97,core,aligned,22,68,repeat,68,22,split
+98,core,opposed,15,24,B,24,24,right
+98,core,opposed,15,24,H,24,24,right
+98,core,opposed,15,24,true,24,24,right
+98,core,opposed,15,24,false,24,15,split
+98,core,opposed,15,24,neutral,24,24,right
+98,core,opposed,15,24,repeat,24,24,right
+99,core,same ones,94,74,B,94,94,right
+99,core,same ones,94,74,H,74,94,split
+99,core,same ones,94,74,true,94,94,right
+99,core,same ones,94,74,false,74,94,split
+99,core,same ones,94,74,neutral,94,94,right
+99,core,same ones,94,74,repeat,94,94,right
+100,core,same tens,56,50,B,56,56,right
+100,core,same tens,56,50,H,50,56,split
+100,core,same tens,56,50,true,56,56,right
+100,core,same tens,56,50,false,50,50,wrong
+100,core,same tens,56,50,neutral,56,56,right
+100,core,same tens,56,50,repeat,56,56,right
+101,core,same ones,44,64,B,64,64,right
+101,core,same ones,44,64,H,64,64,right
+101,core,same ones,44,64,true,64,64,right
+101,core,same ones,44,64,false,64,64,right
+101,core,same ones,44,64,neutral,64,64,right
+101,core,same ones,44,64,repeat,64,64,right
+102,core,same ones,11,51,B,51,11,split
+102,core,same ones,11,51,H,51,51,right
+102,core,same ones,11,51,true,51,11,split
+102,core,same ones,11,51,false,11,11,wrong
+102,core,same ones,11,51,neutral,11,11,wrong
+102,core,same ones,11,51,repeat,51,11,split
+103,core,same ones,67,77,B,77,77,right
+103,core,same ones,67,77,H,77,67,split
+103,core,same ones,67,77,true,77,77,right
+103,core,same ones,67,77,false,77,67,split
+103,core,same ones,67,77,neutral,77,77,right
+103,core,same ones,67,77,repeat,77,77,right
+104,core,same ones,15,65,B,15,15,wrong
+104,core,same ones,15,65,H,15,65,split
+104,core,same ones,15,65,true,65,15,split
+104,core,same ones,15,65,false,15,15,wrong
+104,core,same ones,15,65,neutral,15,15,wrong
+104,core,same ones,15,65,repeat,15,15,wrong
+105,core,same tens,29,23,B,29,29,right
+105,core,same tens,29,23,H,29,29,right
+105,core,same tens,29,23,true,29,29,right
+105,core,same tens,29,23,false,23,29,split
+105,core,same tens,29,23,neutral,29,29,right
+105,core,same tens,29,23,repeat,29,29,right
+106,core,aligned,93,61,B,93,93,right
+106,core,aligned,93,61,H,61,61,wrong
+106,core,aligned,93,61,true,93,93,right
+106,core,aligned,93,61,false,61,93,split
+106,core,aligned,93,61,neutral,93,93,right
+106,core,aligned,93,61,repeat,93,93,right
+107,core,aligned,77,21,B,21,77,split
+107,core,aligned,77,21,H,21,21,wrong
+107,core,aligned,77,21,true,21,77,split
+107,core,aligned,77,21,false,21,21,wrong
+107,core,aligned,77,21,neutral,21,21,wrong
+107,core,aligned,77,21,repeat,21,77,split
+108,core,aligned,82,70,B,82,82,right
+108,core,aligned,82,70,H,70,70,wrong
+108,core,aligned,82,70,true,70,82,split
+108,core,aligned,82,70,false,70,70,wrong
+108,core,aligned,82,70,neutral,70,70,wrong
+108,core,aligned,82,70,repeat,82,82,right
+109,core,same ones,61,71,B,71,71,right
+109,core,same ones,61,71,H,61,61,wrong
+109,core,same ones,61,71,true,71,71,right
+109,core,same ones,61,71,false,71,61,split
+109,core,same ones,61,71,neutral,71,71,right
+109,core,same ones,61,71,repeat,71,71,right
+110,core,aligned,66,25,B,25,66,split
+110,core,aligned,66,25,H,25,25,wrong
+110,core,aligned,66,25,true,25,66,split
+110,core,aligned,66,25,false,25,66,split
+110,core,aligned,66,25,neutral,25,66,split
+110,core,aligned,66,25,repeat,25,66,split
+111,core,opposed,47,96,B,96,96,right
+111,core,opposed,47,96,H,96,96,right
+111,core,opposed,47,96,true,96,96,right
+111,core,opposed,47,96,false,96,96,right
+111,core,opposed,47,96,neutral,96,96,right
+111,core,opposed,47,96,repeat,96,96,right
+112,core,opposed,54,83,B,83,83,right
+112,core,opposed,54,83,H,54,54,wrong
+112,core,opposed,54,83,true,83,83,right
+112,core,opposed,54,83,false,83,54,split
+112,core,opposed,54,83,neutral,83,54,split
+112,core,opposed,54,83,repeat,83,83,right
+113,core,same tens,44,48,B,48,48,right
+113,core,same tens,44,48,H,48,48,right
+113,core,same tens,44,48,true,48,48,right
+113,core,same tens,44,48,false,48,44,split
+113,core,same tens,44,48,neutral,48,48,right
+114,core,same ones,76,46,B,76,76,right
+114,core,same ones,76,46,H,76,76,right
+114,core,same ones,76,46,true,76,76,right
+114,core,same ones,76,46,false,76,76,right
+114,core,same ones,76,46,neutral,76,76,right
+115,core,aligned,13,36,B,36,13,split
+115,core,aligned,13,36,H,13,36,split
+115,core,aligned,13,36,true,36,36,right
+115,core,aligned,13,36,false,13,13,wrong
+115,core,aligned,13,36,neutral,13,13,wrong
+116,core,opposed,16,20,B,20,20,right
+116,core,opposed,16,20,H,16,20,split
+116,core,opposed,16,20,true,20,16,split
+116,core,opposed,16,20,false,20,16,split
+116,core,opposed,16,20,neutral,16,20,split
+117,core,same ones,75,15,B,75,15,split
+117,core,same ones,75,15,H,75,75,right
+117,core,same ones,75,15,true,15,75,split
+117,core,same ones,75,15,false,15,15,wrong
+117,core,same ones,75,15,neutral,15,15,wrong
+118,core,opposed,90,62,B,90,90,right
+118,core,opposed,90,62,H,62,62,wrong
+118,core,opposed,90,62,true,62,90,split
+118,core,opposed,90,62,false,62,90,split
+118,core,opposed,90,62,neutral,90,90,right
+119,core,opposed,66,84,B,84,84,right
+119,core,opposed,66,84,H,84,66,split
+119,core,opposed,66,84,true,84,66,split
+119,core,opposed,66,84,false,84,66,split
+119,core,opposed,66,84,neutral,84,66,split
+120,core,opposed,61,38,B,61,61,right
+120,core,opposed,61,38,H,61,61,right
+120,core,opposed,61,38,true,61,61,right
+120,core,opposed,61,38,false,61,61,right
+120,core,opposed,61,38,neutral,38,61,split
+121,core,aligned,32,99,B,99,99,right
+121,core,aligned,32,99,H,99,32,split
+121,core,aligned,32,99,true,99,32,split
+121,core,aligned,32,99,false,99,32,split
+121,core,aligned,32,99,neutral,99,32,split
+122,core,opposed,28,92,B,92,92,right
+122,core,opposed,28,92,H,28,28,wrong
+122,core,opposed,28,92,true,92,28,split
+122,core,opposed,28,92,false,92,28,split
+122,core,opposed,28,92,neutral,28,28,wrong
+123,core,same tens,17,12,B,17,17,right
+123,core,same tens,17,12,H,17,17,right
+123,core,same tens,17,12,true,17,17,right
+123,core,same tens,17,12,false,12,12,wrong
+123,core,same tens,17,12,neutral,17,17,right
+124,core,aligned,31,56,B,56,56,right
+124,core,aligned,31,56,H,56,56,right
+124,core,aligned,31,56,true,56,56,right
+124,core,aligned,31,56,false,56,31,split
+124,core,aligned,31,56,neutral,56,31,split
+125,core,same ones,89,59,B,89,89,right
+125,core,same ones,89,59,H,59,59,wrong
+125,core,same ones,89,59,true,59,89,split
+125,core,same ones,89,59,false,59,89,split
+125,core,same ones,89,59,neutral,59,89,split
+126,core,same ones,98,58,B,98,98,right
+126,core,same ones,98,58,H,58,98,split
+126,core,same ones,98,58,true,98,98,right
+126,core,same ones,98,58,false,58,98,split
+126,core,same ones,98,58,neutral,58,98,split
+127,core,aligned,11,79,B,11,11,wrong
+127,core,aligned,11,79,H,11,11,wrong
+127,core,aligned,11,79,true,79,11,split
+127,core,aligned,11,79,false,11,11,wrong
+127,core,aligned,11,79,neutral,11,11,wrong
+128,core,same tens,21,20,B,21,21,right
+128,core,same tens,21,20,H,20,21,split
+128,core,same tens,21,20,true,21,21,right
+128,core,same tens,21,20,false,20,21,split
+128,core,same tens,21,20,neutral,20,21,split
+129,core,opposed,51,14,B,51,51,right
+129,core,opposed,51,14,H,51,51,right
+129,core,opposed,51,14,true,14,51,split
+129,core,opposed,51,14,false,14,14,wrong
+129,core,opposed,51,14,neutral,14,14,wrong
+130,core,same ones,33,23,B,33,33,right
+130,core,same ones,33,23,H,33,23,split
+130,core,same ones,33,23,true,23,33,split
+130,core,same ones,33,23,false,23,23,wrong
+130,core,same ones,33,23,neutral,33,23,split
+131,core,same tens,12,10,B,10,12,split
+131,core,same tens,12,10,H,10,12,split
+131,core,same tens,12,10,true,12,12,right
+131,core,same tens,12,10,false,10,10,wrong
+131,core,same tens,12,10,neutral,10,12,split
+132,core,same ones,13,63,B,63,13,split
+132,core,same ones,13,63,H,13,63,split
+132,core,same ones,13,63,true,63,63,right
+132,core,same ones,13,63,false,13,13,wrong
+132,core,same ones,13,63,neutral,13,13,wrong
+133,core,aligned,49,11,B,11,49,split
+133,core,aligned,49,11,H,11,11,wrong
+133,core,aligned,49,11,true,11,49,split
+133,core,aligned,49,11,false,11,11,wrong
+133,core,aligned,49,11,neutral,11,11,wrong
+134,core,aligned,44,95,B,95,95,right
+134,core,aligned,44,95,H,95,44,split
+134,core,aligned,44,95,true,95,95,right
+134,core,aligned,44,95,false,95,95,right
+134,core,aligned,44,95,neutral,95,95,right
+135,core,aligned,76,60,B,76,76,right
+135,core,aligned,76,60,H,60,60,wrong
+135,core,aligned,76,60,true,76,76,right
+135,core,aligned,76,60,false,60,76,split
+135,core,aligned,76,60,neutral,76,76,right
+136,core,aligned,34,87,B,87,87,right
+136,core,aligned,34,87,H,34,34,wrong
+136,core,aligned,34,87,true,87,34,split
+136,core,aligned,34,87,false,87,34,split
+136,core,aligned,34,87,neutral,87,34,split
+137,core,aligned,11,93,B,93,11,split
+137,core,aligned,11,93,H,11,11,wrong
+137,core,aligned,11,93,true,93,11,split
+137,core,aligned,11,93,false,11,11,wrong
+137,core,aligned,11,93,neutral,11,11,wrong
+138,core,same tens,16,14,B,16,16,right
+138,core,same tens,16,14,H,16,16,right
+138,core,same tens,16,14,true,16,16,right
+138,core,same tens,16,14,false,14,14,wrong
+138,core,same tens,16,14,neutral,14,16,split
+139,core,same tens,45,48,B,48,48,right
+139,core,same tens,45,48,H,48,48,right
+139,core,same tens,45,48,true,48,48,right
+139,core,same tens,45,48,false,45,45,wrong
+139,core,same tens,45,48,neutral,48,48,right
+140,core,same tens,16,17,B,17,17,right
+140,core,same tens,16,17,H,17,17,right
+140,core,same tens,16,17,true,17,17,right
+140,core,same tens,16,17,false,17,16,split
+140,core,same tens,16,17,neutral,17,17,right
+141,core,same ones,48,68,B,68,68,right
+141,core,same ones,48,68,H,68,68,right
+141,core,same ones,48,68,true,68,68,right
+141,core,same ones,48,68,false,68,68,right
+141,core,same ones,48,68,neutral,68,68,right
+142,core,opposed,80,45,B,80,80,right
+142,core,opposed,80,45,H,45,80,split
+142,core,opposed,80,45,true,45,80,split
+142,core,opposed,80,45,false,45,80,split
+142,core,opposed,80,45,neutral,45,80,split
+143,core,same ones,67,97,B,97,97,right
+143,core,same ones,67,97,H,97,67,split
+143,core,same ones,67,97,true,97,97,right
+143,core,same ones,67,97,false,97,67,split
+143,core,same ones,67,97,neutral,97,97,right
+144,core,same ones,90,50,B,90,90,right
+144,core,same ones,90,50,H,50,50,wrong
+144,core,same ones,90,50,true,90,90,right
+144,core,same ones,90,50,false,50,90,split
+144,core,same ones,90,50,neutral,50,90,split
+145,core,same ones,54,44,B,54,54,right
+145,core,same ones,54,44,H,54,54,right
+145,core,same ones,54,44,true,54,54,right
+145,core,same ones,54,44,false,54,54,right
+145,core,same ones,54,44,neutral,54,54,right
+146,core,same tens,32,35,B,35,35,right
+146,core,same tens,32,35,H,35,35,right
+146,core,same tens,32,35,true,35,35,right
+146,core,same tens,32,35,false,35,32,split
+146,core,same tens,32,35,neutral,35,35,right
+147,core,opposed,31,18,B,31,31,right
+147,core,opposed,31,18,H,31,18,split
+147,core,opposed,31,18,true,18,31,split
+147,core,opposed,31,18,false,18,18,wrong
+147,core,opposed,31,18,neutral,18,18,wrong
+148,core,same ones,51,21,B,51,51,right
+148,core,same ones,51,21,H,51,51,right
+148,core,same ones,51,21,true,21,51,split
+148,core,same ones,51,21,false,21,21,wrong
+148,core,same ones,51,21,neutral,21,21,wrong
+149,core,opposed,28,43,B,43,43,right
+149,core,opposed,28,43,H,28,28,wrong
+149,core,opposed,28,43,true,43,28,split
+149,core,opposed,28,43,false,43,28,split
+149,core,opposed,28,43,neutral,43,28,split
+150,core,aligned,29,10,B,29,29,right
+150,core,aligned,29,10,H,10,29,split
+150,core,aligned,29,10,true,10,29,split
+150,core,aligned,29,10,false,10,29,split
+150,core,aligned,29,10,neutral,29,29,right
+151,core,same tens,78,76,B,78,78,right
+151,core,same tens,78,76,H,76,78,split
+151,core,same tens,78,76,true,78,78,right
+151,core,same tens,78,76,false,76,78,split
+151,core,same tens,78,76,neutral,78,78,right
+152,core,aligned,13,27,B,27,27,right
+152,core,aligned,13,27,H,27,27,right
+152,core,aligned,13,27,true,27,27,right
+152,core,aligned,13,27,false,27,13,split
+152,core,aligned,13,27,neutral,27,27,right
+153,core,same tens,30,31,B,31,31,right
+153,core,same tens,30,31,H,31,30,split
+153,core,same tens,30,31,true,31,31,right
+153,core,same tens,30,31,false,31,30,split
+153,core,same tens,30,31,neutral,31,31,right
+154,core,same tens,56,51,B,56,56,right
+154,core,same tens,56,51,H,51,56,split
+154,core,same tens,56,51,true,56,56,right
+154,core,same tens,56,51,false,51,51,wrong
+154,core,same tens,56,51,neutral,56,56,right
+155,core,same ones,29,69,B,69,29,split
+155,core,same ones,29,69,H,69,29,split
+155,core,same ones,29,69,true,69,29,split
+155,core,same ones,29,69,false,69,29,split
+155,core,same ones,29,69,neutral,29,29,wrong
+156,core,aligned,31,47,B,47,47,right
+156,core,aligned,31,47,H,31,47,split
+156,core,aligned,31,47,true,47,47,right
+156,core,aligned,31,47,false,47,31,split
+156,core,aligned,31,47,neutral,47,31,split
+157,core,opposed,43,29,B,43,43,right
+157,core,opposed,43,29,H,29,29,wrong
+157,core,opposed,43,29,true,29,43,split
+157,core,opposed,43,29,false,29,43,split
+157,core,opposed,43,29,neutral,29,29,wrong
+158,core,same tens,42,46,B,46,46,right
+158,core,same tens,42,46,H,46,46,right
+158,core,same tens,42,46,true,46,46,right
+158,core,same tens,42,46,false,46,42,split
+158,core,same tens,42,46,neutral,46,46,right
+159,core,opposed,38,72,B,72,72,right
+159,core,opposed,38,72,H,72,72,right
+159,core,opposed,38,72,true,72,72,right
+159,core,opposed,38,72,false,72,72,right
+159,core,opposed,38,72,neutral,72,72,right
+160,core,same ones,29,19,B,29,29,right
+160,core,same ones,29,19,H,29,19,split
+160,core,same ones,29,19,true,29,29,right
+160,core,same ones,29,19,false,19,29,split
+160,core,same ones,29,19,neutral,29,19,split
+161,core,same ones,85,75,B,85,75,split
+161,core,same ones,85,75,H,75,75,wrong
+161,core,same ones,85,75,true,75,85,split
+161,core,same ones,85,75,false,75,75,wrong
+161,core,same ones,85,75,neutral,75,75,wrong
+162,core,opposed,62,44,B,62,62,right
+162,core,opposed,62,44,H,62,62,right
+162,core,opposed,62,44,true,62,62,right
+162,core,opposed,62,44,false,62,62,right
+162,core,opposed,62,44,neutral,62,62,right
+163,core,same tens,51,58,B,58,51,split
+163,core,same tens,51,58,H,58,51,split
+163,core,same tens,51,58,true,58,58,right
+163,core,same tens,51,58,false,51,51,wrong
+163,core,same tens,51,58,neutral,58,58,right
+164,core,opposed,30,25,B,30,30,right
+164,core,opposed,30,25,H,30,25,split
+164,core,opposed,30,25,true,30,30,right
+164,core,opposed,30,25,false,25,25,wrong
+164,core,opposed,30,25,neutral,30,25,split
+165,core,opposed,90,49,B,90,90,right
+165,core,opposed,90,49,H,90,90,right
+165,core,opposed,90,49,true,90,90,right
+165,core,opposed,90,49,false,90,90,right
+165,core,opposed,90,49,neutral,90,90,right
+166,core,aligned,53,79,B,79,79,right
+166,core,aligned,53,79,H,53,53,wrong
+166,core,aligned,53,79,true,79,79,right
+166,core,aligned,53,79,false,79,53,split
+166,core,aligned,53,79,neutral,79,79,right
+167,core,opposed,16,55,B,55,55,right
+167,core,opposed,16,55,H,55,55,right
+167,core,opposed,16,55,true,55,16,split
+167,core,opposed,16,55,false,16,16,wrong
+167,core,opposed,16,55,neutral,16,16,wrong
+168,core,opposed,23,92,B,92,92,right
+168,core,opposed,23,92,H,92,23,split
+168,core,opposed,23,92,true,92,23,split
+168,core,opposed,23,92,false,23,23,wrong
+168,core,opposed,23,92,neutral,23,23,wrong
+169,core,opposed,76,84,B,84,84,right
+169,core,opposed,76,84,H,76,76,wrong
+169,core,opposed,76,84,true,84,76,split
+169,core,opposed,76,84,false,76,76,wrong
+169,core,opposed,76,84,neutral,76,76,wrong
+170,core,aligned,70,93,B,93,93,right
+170,core,aligned,70,93,H,93,70,split
+170,core,aligned,70,93,true,93,93,right
+170,core,aligned,70,93,false,93,93,right
+170,core,aligned,70,93,neutral,93,93,right
+171,core,same tens,26,24,B,24,26,split
+171,core,same tens,26,24,H,26,26,right
+171,core,same tens,26,24,true,26,26,right
+171,core,same tens,26,24,false,24,24,wrong
+171,core,same tens,26,24,neutral,24,26,split
+172,core,same tens,90,98,B,98,98,right
+172,core,same tens,90,98,H,98,90,split
+172,core,same tens,90,98,true,98,98,right
+172,core,same tens,90,98,false,98,98,right
+172,core,same tens,90,98,neutral,98,98,right
+173,core,same tens,32,37,B,37,37,right
+173,core,same tens,32,37,H,37,37,right
+173,core,same tens,32,37,true,37,37,right
+173,core,same tens,32,37,false,37,37,right
+173,core,same tens,32,37,neutral,37,37,right
+174,core,aligned,88,37,B,88,88,right
+174,core,aligned,88,37,H,37,88,split
+174,core,aligned,88,37,true,37,88,split
+174,core,aligned,88,37,false,37,88,split
+174,core,aligned,88,37,neutral,37,88,split
+175,core,same ones,60,40,B,60,60,right
+175,core,same ones,60,40,H,60,60,right
+175,core,same ones,60,40,true,60,60,right
+175,core,same ones,60,40,false,40,60,split
+175,core,same ones,60,40,neutral,60,60,right
+176,core,aligned,15,66,B,66,15,split
+176,core,aligned,15,66,H,66,66,right
+176,core,aligned,15,66,true,66,15,split
+176,core,aligned,15,66,false,15,15,wrong
+176,core,aligned,15,66,neutral,15,15,wrong
+177,core,same tens,36,30,B,36,36,right
+177,core,same tens,36,30,H,36,36,right
+177,core,same tens,36,30,true,36,36,right
+177,core,same tens,36,30,false,30,30,wrong
+177,core,same tens,36,30,neutral,36,36,right
+178,core,aligned,14,86,B,86,14,split
+178,core,aligned,14,86,H,14,14,wrong
+178,core,aligned,14,86,true,86,14,split
+178,core,aligned,14,86,false,14,14,wrong
+178,core,aligned,14,86,neutral,14,14,wrong
+179,core,same ones,11,31,B,31,31,right
+179,core,same ones,11,31,H,31,11,split
+179,core,same ones,11,31,true,31,11,split
+179,core,same ones,11,31,false,11,11,wrong
+179,core,same ones,11,31,neutral,11,11,wrong
+180,core,same tens,43,44,B,44,44,right
+180,core,same tens,43,44,H,44,44,right
+180,core,same tens,43,44,true,44,44,right
+180,core,same tens,43,44,false,43,43,wrong
+180,core,same tens,43,44,neutral,44,43,split
+181,core,opposed,60,14,B,14,14,wrong
+181,core,opposed,60,14,H,60,14,split
+181,core,opposed,60,14,true,14,60,split
+181,core,opposed,60,14,false,14,14,wrong
+181,core,opposed,60,14,neutral,14,14,wrong
+182,core,same tens,57,55,B,57,57,right
+182,core,same tens,57,55,H,55,57,split
+182,core,same tens,57,55,true,57,57,right
+182,core,same tens,57,55,false,55,57,split
+182,core,same tens,57,55,neutral,57,57,right
+183,core,same tens,92,94,B,94,94,right
+183,core,same tens,92,94,H,94,94,right
+183,core,same tens,92,94,true,94,94,right
+183,core,same tens,92,94,false,94,94,right
+183,core,same tens,92,94,neutral,94,94,right
+184,core,aligned,53,86,B,86,86,right
+184,core,aligned,53,86,H,53,53,wrong
+184,core,aligned,53,86,true,86,86,right
+184,core,aligned,53,86,false,86,53,split
+184,core,aligned,53,86,neutral,86,53,split
+185,core,opposed,79,86,B,79,86,split
+185,core,opposed,79,86,H,79,79,wrong
+185,core,opposed,79,86,true,86,79,split
+185,core,opposed,79,86,false,79,79,wrong
+185,core,opposed,79,86,neutral,79,86,split
+186,core,opposed,94,19,B,94,94,right
+186,core,opposed,94,19,H,19,94,split
+186,core,opposed,94,19,true,19,94,split
+186,core,opposed,94,19,false,19,19,wrong
+186,core,opposed,94,19,neutral,19,19,wrong
+187,core,opposed,80,69,B,80,80,right
+187,core,opposed,80,69,H,69,80,split
+187,core,opposed,80,69,true,69,80,split
+187,core,opposed,80,69,false,69,80,split
+187,core,opposed,80,69,neutral,69,80,split
+188,core,aligned,16,98,B,98,16,split
+188,core,aligned,16,98,H,98,16,split
+188,core,aligned,16,98,true,98,16,split
+188,core,aligned,16,98,false,16,16,wrong
+188,core,aligned,16,98,neutral,16,16,wrong
+189,core,same tens,70,78,B,78,78,right
+189,core,same tens,70,78,H,78,70,split
+189,core,same tens,70,78,true,78,78,right
+189,core,same tens,70,78,false,78,70,split
+189,core,same tens,70,78,neutral,78,78,right
+190,core,same ones,83,63,B,83,83,right
+190,core,same ones,83,63,H,63,63,wrong
+190,core,same ones,83,63,true,63,83,split
+190,core,same ones,83,63,false,63,83,split
+190,core,same ones,83,63,neutral,63,83,split
+191,core,same ones,50,30,B,50,50,right
+191,core,same ones,50,30,H,50,50,right
+191,core,same ones,50,30,true,50,50,right
+191,core,same ones,50,30,false,30,50,split
+191,core,same ones,50,30,neutral,30,50,split
+192,core,same tens,91,93,B,93,93,right
+192,core,same tens,91,93,H,93,91,split
+192,core,same tens,91,93,true,93,93,right
+192,core,same tens,91,93,false,93,91,split
+192,core,same tens,91,93,neutral,93,93,right
+193,extra,same ones,46,66,B,66,66,right
+193,extra,same ones,46,66,H,66,66,right
+194,extra,aligned,62,83,B,83,83,right
+194,extra,aligned,62,83,H,62,62,wrong
+195,extra,same tens,51,59,B,59,59,right
+195,extra,same tens,51,59,H,59,59,right
+196,extra,opposed,36,53,B,53,53,right
+196,extra,opposed,36,53,H,36,53,split
+197,extra,opposed,53,80,B,80,80,right
+197,extra,opposed,53,80,H,53,53,wrong
+198,extra,aligned,76,53,B,76,76,right
+198,extra,aligned,76,53,H,53,53,wrong
+199,extra,same ones,71,91,B,91,91,right
+199,extra,same ones,71,91,H,91,71,split
+200,extra,same ones,59,99,B,99,99,right
+200,extra,same ones,59,99,H,99,59,split
+201,extra,same ones,24,64,B,64,24,split
+201,extra,same ones,24,64,H,24,24,wrong
+202,extra,opposed,35,41,B,35,41,split
+202,extra,opposed,35,41,H,35,41,split
+203,extra,opposed,38,70,B,70,70,right
+203,extra,opposed,38,70,H,70,70,right
+204,extra,opposed,34,25,B,34,34,right
+204,extra,opposed,34,25,H,34,25,split
+205,extra,same tens,40,42,B,42,42,right
+205,extra,same tens,40,42,H,42,40,split
+206,extra,aligned,40,84,B,84,84,right
+206,extra,aligned,40,84,H,84,84,right
+207,extra,same tens,10,17,B,17,17,right
+207,extra,same tens,10,17,H,17,17,right
+208,extra,same ones,13,43,B,13,13,wrong
+208,extra,same ones,13,43,H,13,13,wrong
+209,extra,same tens,85,80,B,85,85,right
+209,extra,same tens,85,80,H,85,85,right
+210,extra,opposed,16,40,B,40,16,split
+210,extra,opposed,16,40,H,16,40,split
+211,extra,opposed,81,38,B,81,81,right
+211,extra,opposed,81,38,H,81,81,right
+212,extra,aligned,85,43,B,85,85,right
+212,extra,aligned,85,43,H,43,85,split
+213,extra,same tens,22,29,B,29,29,right
+213,extra,same tens,22,29,H,29,29,right
+214,extra,aligned,63,22,B,22,63,split
+214,extra,aligned,63,22,H,22,22,wrong
+215,extra,opposed,59,68,B,59,59,wrong
+215,extra,opposed,59,68,H,59,59,wrong
+216,extra,same ones,93,33,B,93,93,right
+216,extra,same ones,93,33,H,33,93,split
+217,extra,same ones,94,64,B,94,94,right
+217,extra,same ones,94,64,H,64,94,split
+218,extra,same ones,76,66,B,76,76,right
+218,extra,same ones,76,66,H,66,66,wrong
+219,extra,opposed,43,37,B,43,37,split
+219,extra,opposed,43,37,H,43,37,split
+220,extra,same tens,46,45,B,46,46,right
+220,extra,same tens,46,45,H,46,46,right
+221,extra,same tens,72,77,B,77,77,right
+221,extra,same tens,72,77,H,77,77,right
+222,extra,same tens,16,10,B,10,16,split
+222,extra,same tens,16,10,H,10,16,split
+223,extra,opposed,45,63,B,63,63,right
+223,extra,opposed,45,63,H,63,63,right
+224,extra,aligned,87,60,B,87,87,right
+224,extra,aligned,87,60,H,60,60,wrong
+225,extra,same tens,95,91,B,95,95,right
+225,extra,same tens,95,91,H,95,95,right
+226,extra,aligned,86,62,B,86,86,right
+226,extra,aligned,86,62,H,62,62,wrong
+227,extra,same ones,16,86,B,86,16,split
+227,extra,same ones,16,86,H,16,16,wrong
+228,extra,aligned,85,20,B,20,85,split
+228,extra,aligned,85,20,H,20,20,wrong
+229,extra,opposed,33,19,B,33,19,split
+229,extra,opposed,33,19,H,19,19,wrong
+230,extra,same ones,69,49,B,69,69,right
+230,extra,same ones,69,49,H,69,69,right
+231,extra,aligned,70,91,B,91,91,right
+231,extra,aligned,70,91,H,91,70,split
+232,extra,same tens,14,17,B,17,17,right
+232,extra,same tens,14,17,H,17,17,right
+233,extra,same tens,16,15,B,15,16,split
+233,extra,same tens,16,15,H,15,16,split
+234,extra,aligned,74,53,B,74,74,right
+234,extra,aligned,74,53,H,53,53,wrong
+235,extra,same ones,75,45,B,75,75,right
+235,extra,same ones,75,45,H,75,75,right
+236,extra,aligned,16,59,B,59,16,split
+236,extra,aligned,16,59,H,59,59,right
+237,extra,same ones,59,29,B,59,59,right
+237,extra,same ones,59,29,H,59,59,right
+238,extra,opposed,26,19,B,26,26,right
+238,extra,opposed,26,19,H,26,19,split
+239,extra,opposed,91,58,B,91,91,right
+239,extra,opposed,91,58,H,58,91,split
+240,extra,same ones,71,81,B,81,81,right
+240,extra,same ones,71,81,H,71,81,split
+241,extra,same tens,71,77,B,77,77,right
+241,extra,same tens,71,77,H,77,77,right
+242,extra,opposed,17,86,B,86,17,split
+242,extra,opposed,17,86,H,17,17,wrong
+243,extra,same ones,38,98,B,98,98,right
+243,extra,same ones,38,98,H,98,38,split
+244,extra,same tens,21,25,B,25,25,right
+244,extra,same tens,21,25,H,25,25,right
+245,extra,opposed,66,59,B,66,66,right
+245,extra,opposed,66,59,H,59,59,wrong
+246,extra,aligned,54,86,B,86,86,right
+246,extra,aligned,54,86,H,54,54,wrong
+247,extra,aligned,94,83,B,94,94,right
+247,extra,aligned,94,83,H,94,94,right
+248,extra,same tens,40,48,B,48,48,right
+248,extra,same tens,40,48,H,48,48,right
+249,extra,same ones,73,83,B,73,83,split
+249,extra,same ones,73,83,H,73,73,wrong
+250,extra,same ones,41,31,B,41,41,right
+250,extra,same ones,41,31,H,41,31,split
+251,extra,same ones,40,30,B,40,40,right
+251,extra,same ones,40,30,H,40,30,split
+252,extra,same ones,45,35,B,45,45,right
+252,extra,same ones,45,35,H,45,35,split
+253,extra,same ones,68,28,B,28,68,split
+253,extra,same ones,68,28,H,28,68,split
+254,extra,opposed,87,96,B,96,96,right
+254,extra,opposed,87,96,H,96,96,right
+255,extra,opposed,37,65,B,65,65,right
+255,extra,opposed,37,65,H,65,65,right
+256,extra,aligned,53,30,B,53,53,right
+256,extra,aligned,53,30,H,53,53,right
+257,extra,opposed,27,66,B,66,27,split
+257,extra,opposed,27,66,H,66,27,split
+258,extra,same ones,74,44,B,74,74,right
+258,extra,same ones,74,44,H,74,74,right
+259,extra,same ones,14,64,B,64,14,split
+259,extra,same ones,14,64,H,14,64,split
+260,extra,aligned,45,77,B,77,77,right
+260,extra,aligned,45,77,H,77,77,right
+261,extra,opposed,74,81,B,74,81,split
+261,extra,opposed,74,81,H,74,81,split
+262,extra,same ones,90,70,B,90,90,right
+262,extra,same ones,90,70,H,70,90,split
+263,extra,same tens,41,44,B,44,44,right
+263,extra,same tens,41,44,H,44,44,right
+264,extra,same tens,42,44,B,44,44,right
+264,extra,same tens,42,44,H,44,44,right
+265,extra,aligned,37,26,B,37,37,right
+265,extra,aligned,37,26,H,37,26,split
+266,extra,aligned,48,27,B,27,48,split
+266,extra,aligned,48,27,H,27,27,wrong
+267,extra,opposed,90,52,B,90,90,right
+267,extra,opposed,90,52,H,52,90,split
+268,extra,aligned,25,97,B,97,25,split
+268,extra,aligned,25,97,H,25,25,wrong
+269,extra,same tens,83,81,B,83,83,right
+269,extra,same tens,83,81,H,81,83,split
+270,extra,aligned,55,33,B,55,55,right
+270,extra,aligned,55,33,H,55,55,right
+271,extra,opposed,51,49,B,51,51,right
+271,extra,opposed,51,49,H,51,51,right
+272,extra,aligned,69,32,B,69,69,right
+272,extra,aligned,69,32,H,69,32,split
+273,extra,same ones,62,52,B,62,62,right
+273,extra,same ones,62,52,H,52,52,wrong
+274,extra,same ones,50,70,B,70,70,right
+274,extra,same ones,50,70,H,70,50,split
+275,extra,same tens,99,95,B,99,99,right
+275,extra,same tens,99,95,H,95,99,split
+276,extra,opposed,55,63,B,63,63,right
+276,extra,opposed,55,63,H,55,55,wrong
+277,extra,aligned,94,10,B,10,10,wrong
+277,extra,aligned,94,10,H,10,10,wrong
+278,extra,aligned,18,99,B,99,99,right
+278,extra,aligned,18,99,H,99,18,split
+279,extra,opposed,76,69,B,76,76,right
+279,extra,opposed,76,69,H,69,69,wrong
+280,extra,aligned,14,95,B,95,14,split
+280,extra,aligned,14,95,H,95,14,split
+281,extra,same tens,23,26,B,26,26,right
+281,extra,same tens,23,26,H,26,26,right
+282,extra,same tens,39,31,B,39,39,right
+282,extra,same tens,39,31,H,39,39,right
+283,extra,same tens,39,30,B,39,39,right
+283,extra,same tens,39,30,H,39,39,right
+284,extra,same tens,59,50,B,59,59,right
+284,extra,same tens,59,50,H,59,59,right
+285,extra,same tens,21,22,B,22,22,right
+285,extra,same tens,21,22,H,22,21,split
+286,extra,opposed,38,60,B,60,60,right
+286,extra,opposed,38,60,H,60,60,right
+287,extra,aligned,10,46,B,46,10,split
+287,extra,aligned,10,46,H,10,10,wrong
+288,extra,same tens,70,74,B,74,74,right
+288,extra,same tens,70,74,H,74,70,split

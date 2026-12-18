@@ -22,6 +22,8 @@ In [a second small test](eight-turns/FINDING.md), we asked a question in eight t
 
 [Reader checks](reader-checks/) is the fresh test that followed: which checks find a small model's mistakes, two that worked and several that didn't.
 
+[Nine points](nine-points/) is a short silent film of a small model's answers moving on an enneagram and the sefirot. It's a picture, not a finding.
+
 ## Why two places?
 
 The first player stands at your question and answers it as worded. The second strips the question to its bare bones, solves that, and carries the result back into your words.

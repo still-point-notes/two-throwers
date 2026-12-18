@@ -1,0 +1,2679 @@
+{
+ "old-lookup-qwen": {
+  "all": {
+   "order": {
+    "n": 48,
+    "errors": 10,
+    "right": 1,
+    "caught": 8,
+    "flags": 9,
+    "expected": 1.875,
+    "missed": 2,
+    "auc": 0.9513157894736842
+   },
+   "thin": {
+    "n": 48,
+    "errors": 10,
+    "right": 3,
+    "caught": 6,
+    "flags": 9,
+    "expected": 1.875,
+    "missed": 4,
+    "auc": 0.7921052631578948
+   },
+   "weak": {
+    "n": 48,
+    "errors": 10,
+    "right": 6,
+    "caught": 3,
+    "flags": 9,
+    "expected": 1.875,
+    "missed": 7,
+    "auc": 0.7
+   },
+   "remove": {
+    "n": 48,
+    "errors": 10,
+    "right": 1,
+    "caught": 8,
+    "flags": 9,
+    "expected": 1.875,
+    "missed": 2,
+    "auc": 0.8868421052631579
+   },
+   "both": {
+    "n": 48,
+    "errors": 10,
+    "right": 1,
+    "caught": 8,
+    "flags": 9,
+    "expected": 1.875,
+    "missed": 2,
+    "auc": 0.9881578947368421
+   },
+   "overlap": {
+    "a": "order",
+    "b": "thin",
+    "onlyA": {
+     "errors": 3,
+     "right": 1,
+     "missIDs": [
+      1,
+      18,
+      47
+     ]
+    },
+    "onlyB": {
+     "errors": 1,
+     "right": 3,
+     "missIDs": [
+      32
+     ]
+    },
+    "both": {
+     "errors": 5,
+     "right": 0,
+     "missIDs": [
+      2,
+      3,
+      6,
+      33,
+      42
+     ]
+    },
+    "rho": 0.5775731397817774
+   },
+   "cheap": {
+    "four": {
+     "avg": 0.8707434210526316,
+     "interval": [
+      0.781578947368421,
+      0.9460526315789474
+     ]
+    },
+    "six": {
+     "avg": 0.9054736842105263,
+     "interval": [
+      0.8302631578947368,
+      0.9631578947368421
+     ]
+    },
+    "fourHits": {
+     "avg": 6.15,
+     "interval": [
+      4,
+      8
+     ]
+    },
+    "sixHits": {
+     "avg": 6.64,
+     "interval": [
+      5,
+      8
+     ]
+    }
+   },
+   "fixed": 5,
+   "fixedWrong": 0,
+   "replayForward": 0,
+   "replayReverse": 1,
+   "matched": {
+    "order": {
+     "n": 47,
+     "errors": 10,
+     "right": 1,
+     "caught": 8,
+     "flags": 9,
+     "expected": 1.9148936170212767,
+     "missed": 2,
+     "auc": 0.9527027027027027
+    },
+    "thin": {
+     "n": 47,
+     "errors": 10,
+     "right": 3,
+     "caught": 6,
+     "flags": 9,
+     "expected": 1.9148936170212767,
+     "missed": 4,
+     "auc": 0.7891891891891892
+    }
+   },
+   "interval": {}
+  },
+  "steady": {
+   "order": {
+    "n": 32,
+    "errors": 2,
+    "right": 4,
+    "caught": 2,
+    "flags": 6,
+    "expected": 0.375,
+    "missed": 0,
+    "auc": 0.9833333333333333
+   },
+   "thin": {
+    "n": 32,
+    "errors": 2,
+    "right": 4,
+    "caught": 2,
+    "flags": 6,
+    "expected": 0.375,
+    "missed": 0,
+    "auc": 0.9833333333333333
+   },
+   "weak": {
+    "n": 32,
+    "errors": 2,
+    "right": 5,
+    "caught": 1,
+    "flags": 6,
+    "expected": 0.375,
+    "missed": 1,
+    "auc": 0.8666666666666667
+   },
+   "remove": {
+    "n": 32,
+    "errors": 2,
+    "right": 4,
+    "caught": 2,
+    "flags": 6,
+    "expected": 0.375,
+    "missed": 0,
+    "auc": 1.0
+   },
+   "both": {
+    "n": 32,
+    "errors": 2,
+    "right": 4,
+    "caught": 2,
+    "flags": 6,
+    "expected": 0.375,
+    "missed": 0,
+    "auc": 1.0
+   },
+   "overlap": {
+    "a": "order",
+    "b": "thin",
+    "onlyA": {
+     "errors": 0,
+     "right": 3,
+     "missIDs": []
+    },
+    "onlyB": {
+     "errors": 0,
+     "right": 3,
+     "missIDs": []
+    },
+    "both": {
+     "errors": 2,
+     "right": 1,
+     "missIDs": [
+      6,
+      32
+     ]
+    },
+    "rho": 0.4010094809433077
+   },
+   "cheap": {
+    "four": {
+     "avg": 0.861,
+     "interval": [
+      0.5,
+      1.0
+     ]
+    },
+    "six": {
+     "avg": 0.9187916666666667,
+     "interval": [
+      0.7083333333333334,
+      1.0
+     ]
+    },
+    "fourHits": {
+     "avg": 1.485,
+     "interval": [
+      0,
+      2
+     ]
+    },
+    "sixHits": {
+     "avg": 1.65,
+     "interval": [
+      1,
+      2
+     ]
+    }
+   },
+   "fixed": 5,
+   "fixedWrong": 0,
+   "replayForward": 0,
+   "replayReverse": 1,
+   "matched": {
+    "order": {
+     "n": 31,
+     "errors": 2,
+     "right": 4,
+     "caught": 2,
+     "flags": 6,
+     "expected": 0.3870967741935484,
+     "missed": 0,
+     "auc": 0.9827586206896551
+    },
+    "thin": {
+     "n": 31,
+     "errors": 2,
+     "right": 4,
+     "caught": 2,
+     "flags": 6,
+     "expected": 0.3870967741935484,
+     "missed": 0,
+     "auc": 0.9827586206896551
+    }
+   },
+   "interval": {}
+  },
+  "rest": {
+   "n": 48,
+   "errors": 10,
+   "right": 9,
+   "caught": 3,
+   "flags": 12,
+   "expected": 2.5,
+   "missed": 7,
+   "blankFirst": 6,
+   "blankLast": 5,
+   "matchLast": 1,
+   "matchFirst": 2,
+   "beyondLast": {
+    "n": 48,
+    "errors": 10,
+    "right": 8,
+    "caught": 3,
+    "flags": 11,
+    "expected": 2.2916666666666665,
+    "missed": 7
+   },
+   "beyondBothSeats": {
+    "n": 48,
+    "errors": 10,
+    "right": 7,
+    "caught": 2,
+    "flags": 9,
+    "expected": 1.875,
+    "missed": 8
+   },
+   "beyondK": {
+    "n": 48,
+    "errors": 10,
+    "right": 9,
+    "caught": 0,
+    "flags": 9,
+    "expected": 1.875,
+    "missed": 10
+   },
+   "beyondFifth": {
+    "n": 48,
+    "errors": 10,
+    "right": 9,
+    "caught": 1,
+    "flags": 10,
+    "expected": 2.0833333333333335,
+    "missed": 9
+   },
+   "beyondAny": {
+    "n": 48,
+    "errors": 10,
+    "right": 4,
+    "caught": 0,
+    "flags": 4,
+    "expected": 0.8333333333333334,
+    "missed": 10
+   }
+  },
+  "same": {
+   "order": {
+    "n": 48,
+    "errors": 10,
+    "right": 1,
+    "caught": 8,
+    "flags": 9,
+    "expected": 1.875,
+    "missed": 2,
+    "auc": 0.9513157894736842
+   },
+   "thin": {
+    "n": 48,
+    "errors": 10,
+    "right": 3,
+    "caught": 6,
+    "flags": 9,
+    "expected": 1.875,
+    "missed": 4,
+    "auc": 0.7921052631578948
+   }
+  }
+ },
+ "old-lookup-smol": {
+  "all": {
+   "order": {
+    "n": 48,
+    "errors": 26,
+    "right": 1,
+    "caught": 8,
+    "flags": 9,
+    "expected": 4.875,
+    "missed": 18,
+    "auc": 0.7272727272727273
+   },
+   "thin": {
+    "n": 48,
+    "errors": 26,
+    "right": 4,
+    "caught": 5,
+    "flags": 9,
+    "expected": 4.875,
+    "missed": 21,
+    "auc": 0.5122377622377622
+   },
+   "weak": {
+    "n": 48,
+    "errors": 26,
+    "right": 3,
+    "caught": 6,
+    "flags": 9,
+    "expected": 4.875,
+    "missed": 20,
+    "auc": 0.5926573426573427
+   },
+   "remove": {
+    "n": 48,
+    "errors": 26,
+    "right": 0,
+    "caught": 9,
+    "flags": 9,
+    "expected": 4.875,
+    "missed": 17,
+    "auc": 0.7937062937062938
+   },
+   "both": {
+    "n": 48,
+    "errors": 26,
+    "right": 0,
+    "caught": 9,
+    "flags": 9,
+    "expected": 4.875,
+    "missed": 17,
+    "auc": 0.8444055944055944
+   },
+   "overlap": {
+    "a": "order",
+    "b": "thin",
+    "onlyA": {
+     "errors": 5,
+     "right": 0,
+     "missIDs": [
+      5,
+      7,
+      36,
+      41,
+      47
+     ]
+    },
+    "onlyB": {
+     "errors": 2,
+     "right": 3,
+     "missIDs": [
+      12,
+      19
+     ]
+    },
+    "both": {
+     "errors": 3,
+     "right": 1,
+     "missIDs": [
+      1,
+      6,
+      32
+     ]
+    },
+    "rho": 0.3699702543997545
+   },
+   "cheap": {
+    "four": {
+     "avg": 0.6532036713286713,
+     "interval": [
+      0.5262237762237763,
+      0.7692307692307693
+     ]
+    },
+    "six": {
+     "avg": 0.678784965034965,
+     "interval": [
+      0.5821678321678322,
+      0.7744755244755245
+     ]
+    },
+    "fourHits": {
+     "avg": 6.715,
+     "interval": [
+      5,
+      9
+     ]
+    },
+    "sixHits": {
+     "avg": 7.595,
+     "interval": [
+      6,
+      9
+     ]
+    }
+   },
+   "fixed": 0,
+   "fixedWrong": 0,
+   "replayForward": 0,
+   "replayReverse": 2,
+   "matched": {
+    "order": {
+     "n": 46,
+     "errors": 24,
+     "right": 1,
+     "caught": 8,
+     "flags": 9,
+     "expected": 4.695652173913044,
+     "missed": 16,
+     "auc": 0.7054924242424242
+    },
+    "thin": {
+     "n": 46,
+     "errors": 24,
+     "right": 4,
+     "caught": 5,
+     "flags": 9,
+     "expected": 4.695652173913044,
+     "missed": 19,
+     "auc": 0.5151515151515151
+    }
+   },
+   "interval": {}
+  },
+  "steady": {
+   "order": {
+    "n": 26,
+    "errors": 8,
+    "right": 2,
+    "caught": 3,
+    "flags": 5,
+    "expected": 1.5384615384615385,
+    "missed": 5,
+    "auc": 0.59375
+   },
+   "thin": {
+    "n": 26,
+    "errors": 8,
+    "right": 4,
+    "caught": 1,
+    "flags": 5,
+    "expected": 1.5384615384615385,
+    "missed": 7,
+    "auc": 0.5069444444444444
+   },
+   "weak": {
+    "n": 26,
+    "errors": 8,
+    "right": 4,
+    "caught": 1,
+    "flags": 5,
+    "expected": 1.5384615384615385,
+    "missed": 7,
+    "auc": 0.3958333333333333
+   },
+   "remove": {
+    "n": 26,
+    "errors": 8,
+    "right": 1,
+    "caught": 4,
+    "flags": 5,
+    "expected": 1.5384615384615385,
+    "missed": 4,
+    "auc": 0.8541666666666666
+   },
+   "both": {
+    "n": 26,
+    "errors": 8,
+    "right": 2,
+    "caught": 3,
+    "flags": 5,
+    "expected": 1.5384615384615385,
+    "missed": 5,
+    "auc": 0.84375
+   },
+   "overlap": {
+    "a": "order",
+    "b": "thin",
+    "onlyA": {
+     "errors": 2,
+     "right": 0,
+     "missIDs": [
+      7,
+      41
+     ]
+    },
+    "onlyB": {
+     "errors": 0,
+     "right": 2,
+     "missIDs": []
+    },
+    "both": {
+     "errors": 1,
+     "right": 2,
+     "missIDs": [
+      19
+     ]
+    },
+    "rho": 0.3574898261127715
+   },
+   "cheap": {
+    "four": {
+     "avg": 0.6115104166666667,
+     "interval": [
+      0.4375,
+      0.8020833333333334
+     ]
+    },
+    "six": {
+     "avg": 0.6112326388888889,
+     "interval": [
+      0.4652777777777778,
+      0.7847222222222222
+     ]
+    },
+    "fourHits": {
+     "avg": 2.48,
+     "interval": [
+      1,
+      4
+     ]
+    },
+    "sixHits": {
+     "avg": 2.545,
+     "interval": [
+      1,
+      4
+     ]
+    }
+   },
+   "fixed": 0,
+   "fixedWrong": 0,
+   "replayForward": 0,
+   "replayReverse": 1,
+   "matched": {
+    "order": {
+     "n": 25,
+     "errors": 7,
+     "right": 3,
+     "caught": 2,
+     "flags": 5,
+     "expected": 1.4,
+     "missed": 5,
+     "auc": 0.5357142857142857
+    },
+    "thin": {
+     "n": 25,
+     "errors": 7,
+     "right": 4,
+     "caught": 1,
+     "flags": 5,
+     "expected": 1.4,
+     "missed": 6,
+     "auc": 0.5
+    }
+   },
+   "interval": {}
+  },
+  "rest": {
+   "n": 48,
+   "errors": 26,
+   "right": 12,
+   "caught": 17,
+   "flags": 29,
+   "expected": 15.708333333333334,
+   "missed": 9,
+   "blankFirst": 4,
+   "blankLast": 30,
+   "matchLast": 18,
+   "matchFirst": 4,
+   "beyondLast": {
+    "n": 48,
+    "errors": 26,
+    "right": 5,
+    "caught": 6,
+    "flags": 11,
+    "expected": 5.958333333333333,
+    "missed": 20
+   },
+   "beyondBothSeats": {
+    "n": 48,
+    "errors": 26,
+    "right": 4,
+    "caught": 3,
+    "flags": 7,
+    "expected": 3.7916666666666665,
+    "missed": 23
+   },
+   "beyondK": {
+    "n": 48,
+    "errors": 26,
+    "right": 9,
+    "caught": 3,
+    "flags": 12,
+    "expected": 6.5,
+    "missed": 23
+   },
+   "beyondFifth": {
+    "n": 48,
+    "errors": 26,
+    "right": 12,
+    "caught": 12,
+    "flags": 24,
+    "expected": 13.0,
+    "missed": 14
+   },
+   "beyondAny": {
+    "n": 48,
+    "errors": 26,
+    "right": 0,
+    "caught": 0,
+    "flags": 0,
+    "expected": 0.0,
+    "missed": 26
+   }
+  },
+  "same": {
+   "order": {
+    "n": 48,
+    "errors": 26,
+    "right": 1,
+    "caught": 8,
+    "flags": 9,
+    "expected": 4.875,
+    "missed": 18,
+    "auc": 0.7272727272727273
+   },
+   "thin": {
+    "n": 48,
+    "errors": 26,
+    "right": 4,
+    "caught": 5,
+    "flags": 9,
+    "expected": 4.875,
+    "missed": 21,
+    "auc": 0.5122377622377622
+   }
+  }
+ },
+ "old-lookup-large": {
+  "all": {
+   "order": {
+    "n": 48,
+    "errors": 18,
+    "right": 0,
+    "caught": 9,
+    "flags": 9,
+    "expected": 3.375,
+    "missed": 9,
+    "auc": 0.9564814814814815
+   },
+   "thin": {
+    "n": 48,
+    "errors": 18,
+    "right": 4,
+    "caught": 5,
+    "flags": 9,
+    "expected": 3.375,
+    "missed": 13,
+    "auc": 0.7888888888888889
+   },
+   "weak": {
+    "n": 48,
+    "errors": 18,
+    "right": 5,
+    "caught": 4,
+    "flags": 9,
+    "expected": 3.375,
+    "missed": 14,
+    "auc": 0.7129629629629629
+   },
+   "remove": {
+    "n": 48,
+    "errors": 18,
+    "right": 2,
+    "caught": 7,
+    "flags": 9,
+    "expected": 3.375,
+    "missed": 11,
+    "auc": 0.8333333333333334
+   },
+   "both": {
+    "n": 48,
+    "errors": 18,
+    "right": 0,
+    "caught": 9,
+    "flags": 9,
+    "expected": 3.375,
+    "missed": 9,
+    "auc": 0.9583333333333334
+   },
+   "overlap": {
+    "a": "order",
+    "b": "thin",
+    "onlyA": {
+     "errors": 5,
+     "right": 0,
+     "missIDs": [
+      1,
+      8,
+      12,
+      42,
+      43
+     ]
+    },
+    "onlyB": {
+     "errors": 1,
+     "right": 4,
+     "missIDs": [
+      19
+     ]
+    },
+    "both": {
+     "errors": 4,
+     "right": 0,
+     "missIDs": [
+      2,
+      5,
+      7,
+      37
+     ]
+    },
+    "rho": 0.5516345422544855
+   },
+   "cheap": {
+    "four": {
+     "avg": 0.867037037037037,
+     "interval": [
+      0.7777777777777778,
+      0.9444444444444444
+     ]
+    },
+    "six": {
+     "avg": 0.9058564814814815,
+     "interval": [
+      0.8425925925925926,
+      0.9546296296296296
+     ]
+    },
+    "fourHits": {
+     "avg": 7.695,
+     "interval": [
+      6,
+      9
+     ]
+    },
+    "sixHits": {
+     "avg": 8.195,
+     "interval": [
+      7,
+      9
+     ]
+    }
+   },
+   "fixed": 2,
+   "fixedWrong": 0,
+   "replayForward": 0,
+   "replayReverse": 6,
+   "matched": {
+    "order": {
+     "n": 42,
+     "errors": 16,
+     "right": 0,
+     "caught": 8,
+     "flags": 8,
+     "expected": 3.0476190476190474,
+     "missed": 8,
+     "auc": 0.9567307692307693
+    },
+    "thin": {
+     "n": 42,
+     "errors": 16,
+     "right": 3,
+     "caught": 5,
+     "flags": 8,
+     "expected": 3.0476190476190474,
+     "missed": 11,
+     "auc": 0.7908653846153846
+    }
+   },
+   "interval": {}
+  },
+  "steady": {
+   "order": {
+    "n": 24,
+    "errors": 3,
+    "right": 1,
+    "caught": 3,
+    "flags": 4,
+    "expected": 0.5,
+    "missed": 0,
+    "auc": 1.0
+   },
+   "thin": {
+    "n": 24,
+    "errors": 3,
+    "right": 3,
+    "caught": 1,
+    "flags": 4,
+    "expected": 0.5,
+    "missed": 2,
+    "auc": 0.8095238095238095
+   },
+   "weak": {
+    "n": 24,
+    "errors": 3,
+    "right": 2,
+    "caught": 2,
+    "flags": 4,
+    "expected": 0.5,
+    "missed": 1,
+    "auc": 0.873015873015873
+   },
+   "remove": {
+    "n": 24,
+    "errors": 3,
+    "right": 2,
+    "caught": 2,
+    "flags": 4,
+    "expected": 0.5,
+    "missed": 1,
+    "auc": 0.9285714285714286
+   },
+   "both": {
+    "n": 24,
+    "errors": 3,
+    "right": 1,
+    "caught": 3,
+    "flags": 4,
+    "expected": 0.5,
+    "missed": 0,
+    "auc": 1.0
+   },
+   "overlap": {
+    "a": "order",
+    "b": "thin",
+    "onlyA": {
+     "errors": 2,
+     "right": 1,
+     "missIDs": [
+      16,
+      48
+     ]
+    },
+    "onlyB": {
+     "errors": 0,
+     "right": 3,
+     "missIDs": []
+    },
+    "both": {
+     "errors": 1,
+     "right": 0,
+     "missIDs": [
+      7
+     ]
+    },
+    "rho": 0.5169868472775553
+   },
+   "cheap": {
+    "four": {
+     "avg": 0.8986111111111111,
+     "interval": [
+      0.6825396825396826,
+      1.0
+     ]
+    },
+    "six": {
+     "avg": 0.9426984126984127,
+     "interval": [
+      0.7857142857142857,
+      1.0
+     ]
+    },
+    "fourHits": {
+     "avg": 2.04,
+     "interval": [
+      1,
+      3
+     ]
+    },
+    "sixHits": {
+     "avg": 2.325,
+     "interval": [
+      1,
+      3
+     ]
+    }
+   },
+   "fixed": 2,
+   "fixedWrong": 0,
+   "replayForward": 0,
+   "replayReverse": 3,
+   "matched": {
+    "order": {
+     "n": 21,
+     "errors": 1,
+     "right": 3,
+     "caught": 1,
+     "flags": 4,
+     "expected": 0.19047619047619047,
+     "missed": 0,
+     "auc": 1.0
+    },
+    "thin": {
+     "n": 21,
+     "errors": 1,
+     "right": 4,
+     "caught": 0,
+     "flags": 4,
+     "expected": 0.19047619047619047,
+     "missed": 1,
+     "auc": 0.8
+    }
+   },
+   "interval": {}
+  },
+  "rest": {
+   "n": 48,
+   "errors": 18,
+   "right": 0,
+   "caught": 4,
+   "flags": 4,
+   "expected": 1.5,
+   "missed": 14,
+   "blankFirst": 1,
+   "blankLast": 0,
+   "matchLast": 0,
+   "matchFirst": 0,
+   "beyondLast": {
+    "n": 48,
+    "errors": 18,
+    "right": 0,
+    "caught": 4,
+    "flags": 4,
+    "expected": 1.5,
+    "missed": 14
+   },
+   "beyondBothSeats": {
+    "n": 48,
+    "errors": 18,
+    "right": 0,
+    "caught": 4,
+    "flags": 4,
+    "expected": 1.5,
+    "missed": 14
+   },
+   "beyondK": {
+    "n": 48,
+    "errors": 18,
+    "right": 0,
+    "caught": 4,
+    "flags": 4,
+    "expected": 1.5,
+    "missed": 14
+   },
+   "beyondFifth": {
+    "n": 48,
+    "errors": 18,
+    "right": 0,
+    "caught": 3,
+    "flags": 3,
+    "expected": 1.125,
+    "missed": 15
+   },
+   "beyondAny": {
+    "n": 48,
+    "errors": 18,
+    "right": 0,
+    "caught": 0,
+    "flags": 0,
+    "expected": 0.0,
+    "missed": 18
+   }
+  },
+  "same": {
+   "order": {
+    "n": 48,
+    "errors": 18,
+    "right": 0,
+    "caught": 9,
+    "flags": 9,
+    "expected": 3.375,
+    "missed": 9,
+    "auc": 0.9564814814814815
+   },
+   "thin": {
+    "n": 48,
+    "errors": 18,
+    "right": 4,
+    "caught": 5,
+    "flags": 9,
+    "expected": 3.375,
+    "missed": 13,
+    "auc": 0.7888888888888889
+   }
+  }
+ },
+ "new-lookup-qwen": {
+  "all": {
+   "order": {
+    "n": 48,
+    "errors": 18,
+    "right": 0,
+    "caught": 9,
+    "flags": 9,
+    "expected": 3.375,
+    "missed": 9,
+    "auc": 0.9555555555555556
+   },
+   "thin": {
+    "n": 48,
+    "errors": 18,
+    "right": 3,
+    "caught": 6,
+    "flags": 9,
+    "expected": 3.375,
+    "missed": 12,
+    "auc": 0.7333333333333333
+   },
+   "weak": {
+    "n": 48,
+    "errors": 18,
+    "right": 5,
+    "caught": 4,
+    "flags": 9,
+    "expected": 3.375,
+    "missed": 14,
+    "auc": 0.6037037037037037
+   },
+   "remove": {
+    "n": 48,
+    "errors": 18,
+    "right": 1,
+    "caught": 8,
+    "flags": 9,
+    "expected": 3.375,
+    "missed": 10,
+    "auc": 0.8666666666666667
+   },
+   "both": {
+    "n": 48,
+    "errors": 18,
+    "right": 0,
+    "caught": 9,
+    "flags": 9,
+    "expected": 3.375,
+    "missed": 9,
+    "auc": 0.9814814814814815
+   },
+   "overlap": {
+    "a": "order",
+    "b": "thin",
+    "onlyA": {
+     "errors": 5,
+     "right": 0,
+     "missIDs": [
+      3,
+      7,
+      8,
+      28,
+      39
+     ]
+    },
+    "onlyB": {
+     "errors": 2,
+     "right": 3,
+     "missIDs": [
+      9,
+      20
+     ]
+    },
+    "both": {
+     "errors": 4,
+     "right": 0,
+     "missIDs": [
+      12,
+      17,
+      35,
+      43
+     ]
+    },
+    "rho": 0.469575048073902
+   },
+   "cheap": {
+    "four": {
+     "avg": 0.8378564814814815,
+     "interval": [
+      0.7527777777777778,
+      0.912962962962963
+     ]
+    },
+    "six": {
+     "avg": 0.8792361111111111,
+     "interval": [
+      0.7972222222222223,
+      0.9462962962962963
+     ]
+    },
+    "fourHits": {
+     "avg": 7.76,
+     "interval": [
+      6,
+      9
+     ]
+    },
+    "sixHits": {
+     "avg": 8.13,
+     "interval": [
+      7,
+      9
+     ]
+    }
+   },
+   "fixed": 2,
+   "fixedWrong": 0,
+   "replayForward": 0,
+   "replayReverse": 1,
+   "matched": {
+    "order": {
+     "n": 47,
+     "errors": 17,
+     "right": 0,
+     "caught": 9,
+     "flags": 9,
+     "expected": 3.25531914893617,
+     "missed": 8,
+     "auc": 0.9558823529411765
+    },
+    "thin": {
+     "n": 47,
+     "errors": 17,
+     "right": 3,
+     "caught": 6,
+     "flags": 9,
+     "expected": 3.25531914893617,
+     "missed": 11,
+     "auc": 0.7235294117647059
+    }
+   },
+   "interval": {}
+  },
+  "steady": {
+   "order": {
+    "n": 26,
+    "errors": 4,
+    "right": 2,
+    "caught": 3,
+    "flags": 5,
+    "expected": 0.7692307692307693,
+    "missed": 1,
+    "auc": 0.9318181818181818
+   },
+   "thin": {
+    "n": 26,
+    "errors": 4,
+    "right": 3,
+    "caught": 2,
+    "flags": 5,
+    "expected": 0.7692307692307693,
+    "missed": 2,
+    "auc": 0.4659090909090909
+   },
+   "weak": {
+    "n": 26,
+    "errors": 4,
+    "right": 5,
+    "caught": 0,
+    "flags": 5,
+    "expected": 0.7692307692307693,
+    "missed": 4,
+    "auc": 0.48863636363636365
+   },
+   "remove": {
+    "n": 26,
+    "errors": 4,
+    "right": 2,
+    "caught": 3,
+    "flags": 5,
+    "expected": 0.7692307692307693,
+    "missed": 1,
+    "auc": 0.9318181818181818
+   },
+   "both": {
+    "n": 26,
+    "errors": 4,
+    "right": 1,
+    "caught": 4,
+    "flags": 5,
+    "expected": 0.7692307692307693,
+    "missed": 0,
+    "auc": 0.9943181818181818
+   },
+   "overlap": {
+    "a": "order",
+    "b": "thin",
+    "onlyA": {
+     "errors": 1,
+     "right": 2,
+     "missIDs": [
+      21
+     ]
+    },
+    "onlyB": {
+     "errors": 0,
+     "right": 3,
+     "missIDs": []
+    },
+    "both": {
+     "errors": 2,
+     "right": 0,
+     "missIDs": [
+      18,
+      28
+     ]
+    },
+    "rho": 0.2192090423327686
+   },
+   "cheap": {
+    "four": {
+     "avg": 0.7575284090909091,
+     "interval": [
+      0.5454545454545454,
+      0.9375
+     ]
+    },
+    "six": {
+     "avg": 0.79625,
+     "interval": [
+      0.5795454545454546,
+      0.9602272727272727
+     ]
+    },
+    "fourHits": {
+     "avg": 1.92,
+     "interval": [
+      1,
+      3
+     ]
+    },
+    "sixHits": {
+     "avg": 2.025,
+     "interval": [
+      1,
+      3
+     ]
+    }
+   },
+   "fixed": 2,
+   "fixedWrong": 0,
+   "replayForward": 0,
+   "replayReverse": 0,
+   "matched": {
+    "order": {
+     "n": 26,
+     "errors": 4,
+     "right": 2,
+     "caught": 3,
+     "flags": 5,
+     "expected": 0.7692307692307693,
+     "missed": 1,
+     "auc": 0.9318181818181818
+    },
+    "thin": {
+     "n": 26,
+     "errors": 4,
+     "right": 3,
+     "caught": 2,
+     "flags": 5,
+     "expected": 0.7692307692307693,
+     "missed": 2,
+     "auc": 0.4659090909090909
+    }
+   },
+   "interval": {}
+  },
+  "rest": {
+   "n": 48,
+   "errors": 18,
+   "right": 5,
+   "caught": 4,
+   "flags": 9,
+   "expected": 3.375,
+   "missed": 14,
+   "blankFirst": 11,
+   "blankLast": 3,
+   "matchLast": 2,
+   "matchFirst": 5,
+   "beyondLast": {
+    "n": 48,
+    "errors": 18,
+    "right": 4,
+    "caught": 3,
+    "flags": 7,
+    "expected": 2.625,
+    "missed": 15
+   },
+   "beyondBothSeats": {
+    "n": 48,
+    "errors": 18,
+    "right": 0,
+    "caught": 2,
+    "flags": 2,
+    "expected": 0.75,
+    "missed": 16
+   },
+   "beyondK": {
+    "n": 48,
+    "errors": 18,
+    "right": 5,
+    "caught": 3,
+    "flags": 8,
+    "expected": 3.0,
+    "missed": 15
+   },
+   "beyondFifth": {
+    "n": 48,
+    "errors": 18,
+    "right": 5,
+    "caught": 3,
+    "flags": 8,
+    "expected": 3.0,
+    "missed": 15
+   },
+   "beyondAny": {
+    "n": 48,
+    "errors": 18,
+    "right": 0,
+    "caught": 0,
+    "flags": 0,
+    "expected": 0.0,
+    "missed": 18
+   }
+  },
+  "same": {
+   "order": {
+    "n": 33,
+    "errors": 9,
+    "right": 0,
+    "caught": 6,
+    "flags": 6,
+    "expected": 1.6363636363636365,
+    "missed": 3,
+    "auc": 0.9976851851851852
+   },
+   "thin": {
+    "n": 33,
+    "errors": 9,
+    "right": 3,
+    "caught": 3,
+    "flags": 6,
+    "expected": 1.6363636363636365,
+    "missed": 6,
+    "auc": 0.7824074074074074
+   }
+  },
+  "enlarged": {
+   "order": {
+    "n": 269,
+    "errors": 34,
+    "right": 27,
+    "caught": 26,
+    "flags": 53,
+    "expected": 6.698884758364312,
+    "missed": 8,
+    "auc": 0.9153942428035043
+   },
+   "thin": {
+    "n": 269,
+    "errors": 34,
+    "right": 43,
+    "caught": 10,
+    "flags": 53,
+    "expected": 6.698884758364312,
+    "missed": 24,
+    "auc": 0.66270337922403
+   },
+   "weak": {
+    "n": 269,
+    "errors": 34,
+    "right": 38,
+    "caught": 15,
+    "flags": 53,
+    "expected": 6.698884758364312,
+    "missed": 19,
+    "auc": 0.7498122653316646
+   },
+   "remove": {
+    "n": 269,
+    "errors": 34,
+    "right": 23,
+    "caught": 30,
+    "flags": 53,
+    "expected": 6.698884758364312,
+    "missed": 4,
+    "auc": 0.8922403003754693
+   },
+   "both": {
+    "n": 269,
+    "errors": 34,
+    "right": 23,
+    "caught": 30,
+    "flags": 53,
+    "expected": 6.698884758364312,
+    "missed": 4,
+    "auc": 0.965331664580726
+   },
+   "overlap": {
+    "a": "order",
+    "b": "thin",
+    "onlyA": {
+     "errors": 17,
+     "right": 15,
+     "missIDs": [
+      21,
+      47,
+      133,
+      161,
+      171,
+      186,
+      196,
+      199,
+      201,
+      277,
+      285,
+      317,
+      398,
+      426,
+      433,
+      445,
+      460
+     ]
+    },
+    "onlyB": {
+     "errors": 1,
+     "right": 31,
+     "missIDs": [
+      156
+     ]
+    },
+    "both": {
+     "errors": 9,
+     "right": 12,
+     "missIDs": [
+      18,
+      28,
+      61,
+      129,
+      182,
+      240,
+      251,
+      282,
+      364
+     ]
+    },
+    "rho": 0.3158661146156742
+   },
+   "cheap": {
+    "four": {
+     "avg": 0.7918125782227785,
+     "interval": [
+      0.7317271589486859,
+      0.8530663329161452
+     ]
+    },
+    "six": {
+     "avg": 0.8351066958698373,
+     "interval": [
+      0.7792240300375469,
+      0.8908635794743429
+     ]
+    },
+    "fourHits": {
+     "avg": 19.785,
+     "interval": [
+      15,
+      24
+     ]
+    },
+    "sixHits": {
+     "avg": 21.175,
+     "interval": [
+      17,
+      25
+     ]
+    }
+   },
+   "fixed": 32,
+   "fixedWrong": 0,
+   "replayForward": 0,
+   "replayReverse": 3,
+   "matched": {
+    "order": {
+     "n": 266,
+     "errors": 33,
+     "right": 28,
+     "caught": 25,
+     "flags": 53,
+     "expected": 6.575187969924812,
+     "missed": 8,
+     "auc": 0.9161789569514891
+    },
+    "thin": {
+     "n": 266,
+     "errors": 33,
+     "right": 44,
+     "caught": 9,
+     "flags": 53,
+     "expected": 6.575187969924812,
+     "missed": 24,
+     "auc": 0.6560020808947847
+    }
+   },
+   "interval": {
+    "auc": [
+     0.8640801001251565,
+     0.9548185231539424
+    ],
+    "diff": [
+     0.16414267834793494,
+     0.35025031289111386
+    ]
+   }
+  },
+  "after48": {
+   "order": {
+    "n": 243,
+    "errors": 30,
+    "right": 26,
+    "caught": 22,
+    "flags": 48,
+    "expected": 5.925925925925926,
+    "missed": 8,
+    "auc": 0.9151799687010954
+   },
+   "thin": {
+    "n": 243,
+    "errors": 30,
+    "right": 40,
+    "caught": 8,
+    "flags": 48,
+    "expected": 5.925925925925926,
+    "missed": 22,
+    "auc": 0.6892018779342723
+   }
+  }
+ },
+ "new-lookup-smol": {
+  "all": {
+   "order": {
+    "n": 48,
+    "errors": 26,
+    "right": 3,
+    "caught": 6,
+    "flags": 9,
+    "expected": 4.875,
+    "missed": 20,
+    "auc": 0.583041958041958
+   },
+   "thin": {
+    "n": 48,
+    "errors": 26,
+    "right": 5,
+    "caught": 4,
+    "flags": 9,
+    "expected": 4.875,
+    "missed": 22,
+    "auc": 0.5979020979020979
+   },
+   "weak": {
+    "n": 48,
+    "errors": 26,
+    "right": 6,
+    "caught": 3,
+    "flags": 9,
+    "expected": 4.875,
+    "missed": 23,
+    "auc": 0.5297202797202797
+   },
+   "remove": {
+    "n": 48,
+    "errors": 26,
+    "right": 4,
+    "caught": 5,
+    "flags": 9,
+    "expected": 4.875,
+    "missed": 21,
+    "auc": 0.7482517482517482
+   },
+   "both": {
+    "n": 48,
+    "errors": 26,
+    "right": 1,
+    "caught": 8,
+    "flags": 9,
+    "expected": 4.875,
+    "missed": 18,
+    "auc": 0.7613636363636364
+   },
+   "overlap": {
+    "a": "order",
+    "b": "thin",
+    "onlyA": {
+     "errors": 5,
+     "right": 3,
+     "missIDs": [
+      15,
+      18,
+      30,
+      33,
+      43
+     ]
+    },
+    "onlyB": {
+     "errors": 3,
+     "right": 5,
+     "missIDs": [
+      1,
+      12,
+      25
+     ]
+    },
+    "both": {
+     "errors": 1,
+     "right": 0,
+     "missIDs": [
+      7
+     ]
+    },
+    "rho": 0.41744685016146793
+   },
+   "cheap": {
+    "four": {
+     "avg": 0.5649169580419581,
+     "interval": [
+      0.46503496503496505,
+      0.6896853146853147
+     ]
+    },
+    "six": {
+     "avg": 0.5693312937062937,
+     "interval": [
+      0.4755244755244755,
+      0.6765734265734266
+     ]
+    },
+    "fourHits": {
+     "avg": 6.345,
+     "interval": [
+      5,
+      8
+     ]
+    },
+    "sixHits": {
+     "avg": 6.255,
+     "interval": [
+      4,
+      8
+     ]
+    }
+   },
+   "fixed": 1,
+   "fixedWrong": 0,
+   "replayForward": 5,
+   "replayReverse": 5,
+   "matched": {
+    "order": {
+     "n": 39,
+     "errors": 21,
+     "right": 2,
+     "caught": 5,
+     "flags": 7,
+     "expected": 3.769230769230769,
+     "missed": 16,
+     "auc": 0.541005291005291
+    },
+    "thin": {
+     "n": 39,
+     "errors": 21,
+     "right": 3,
+     "caught": 4,
+     "flags": 7,
+     "expected": 3.769230769230769,
+     "missed": 17,
+     "auc": 0.6296296296296297
+    }
+   },
+   "interval": {}
+  },
+  "steady": {
+   "order": {
+    "n": 19,
+    "errors": 8,
+    "right": 1,
+    "caught": 2,
+    "flags": 3,
+    "expected": 1.263157894736842,
+    "missed": 6,
+    "auc": 0.42613636363636365
+   },
+   "thin": {
+    "n": 19,
+    "errors": 8,
+    "right": 3,
+    "caught": 0,
+    "flags": 3,
+    "expected": 1.263157894736842,
+    "missed": 8,
+    "auc": 0.5227272727272727
+   },
+   "weak": {
+    "n": 19,
+    "errors": 8,
+    "right": 3,
+    "caught": 0,
+    "flags": 3,
+    "expected": 1.263157894736842,
+    "missed": 8,
+    "auc": 0.48863636363636365
+   },
+   "remove": {
+    "n": 19,
+    "errors": 8,
+    "right": 2,
+    "caught": 1,
+    "flags": 3,
+    "expected": 1.263157894736842,
+    "missed": 7,
+    "auc": 0.6590909090909091
+   },
+   "both": {
+    "n": 19,
+    "errors": 8,
+    "right": 2,
+    "caught": 1,
+    "flags": 3,
+    "expected": 1.263157894736842,
+    "missed": 7,
+    "auc": 0.6193181818181818
+   },
+   "overlap": {
+    "a": "order",
+    "b": "thin",
+    "onlyA": {
+     "errors": 2,
+     "right": 1,
+     "missIDs": [
+      18,
+      46
+     ]
+    },
+    "onlyB": {
+     "errors": 0,
+     "right": 3,
+     "missIDs": []
+    },
+    "both": {
+     "errors": 0,
+     "right": 0,
+     "missIDs": []
+    },
+    "rho": 0.4706974661186394
+   },
+   "cheap": {
+    "four": {
+     "avg": 0.4588352272727273,
+     "interval": [
+      0.3181818181818182,
+      0.6420454545454546
+     ]
+    },
+    "six": {
+     "avg": 0.4504261363636364,
+     "interval": [
+      0.32386363636363635,
+      0.625
+     ]
+    },
+    "fourHits": {
+     "avg": 1.095,
+     "interval": [
+      0,
+      2
+     ]
+    },
+    "sixHits": {
+     "avg": 1.265,
+     "interval": [
+      0,
+      2
+     ]
+    }
+   },
+   "fixed": 1,
+   "fixedWrong": 0,
+   "replayForward": 2,
+   "replayReverse": 2,
+   "matched": {
+    "order": {
+     "n": 16,
+     "errors": 7,
+     "right": 2,
+     "caught": 1,
+     "flags": 3,
+     "expected": 1.3125,
+     "missed": 6,
+     "auc": 0.3888888888888889
+    },
+    "thin": {
+     "n": 16,
+     "errors": 7,
+     "right": 2,
+     "caught": 1,
+     "flags": 3,
+     "expected": 1.3125,
+     "missed": 6,
+     "auc": 0.6349206349206349
+    }
+   },
+   "interval": {}
+  },
+  "rest": {
+   "n": 48,
+   "errors": 26,
+   "right": 12,
+   "caught": 19,
+   "flags": 31,
+   "expected": 16.791666666666668,
+   "missed": 7,
+   "blankFirst": 4,
+   "blankLast": 29,
+   "matchLast": 19,
+   "matchFirst": 2,
+   "beyondLast": {
+    "n": 48,
+    "errors": 26,
+    "right": 4,
+    "caught": 8,
+    "flags": 12,
+    "expected": 6.5,
+    "missed": 18
+   },
+   "beyondBothSeats": {
+    "n": 48,
+    "errors": 26,
+    "right": 3,
+    "caught": 7,
+    "flags": 10,
+    "expected": 5.416666666666667,
+    "missed": 19
+   },
+   "beyondK": {
+    "n": 48,
+    "errors": 26,
+    "right": 6,
+    "caught": 8,
+    "flags": 14,
+    "expected": 7.583333333333333,
+    "missed": 18
+   },
+   "beyondFifth": {
+    "n": 48,
+    "errors": 26,
+    "right": 11,
+    "caught": 14,
+    "flags": 25,
+    "expected": 13.541666666666666,
+    "missed": 12
+   },
+   "beyondAny": {
+    "n": 48,
+    "errors": 26,
+    "right": 1,
+    "caught": 0,
+    "flags": 1,
+    "expected": 0.5416666666666666,
+    "missed": 26
+   }
+  },
+  "same": {
+   "order": {
+    "n": 33,
+    "errors": 17,
+    "right": 2,
+    "caught": 4,
+    "flags": 6,
+    "expected": 3.090909090909091,
+    "missed": 13,
+    "auc": 0.5441176470588235
+   },
+   "thin": {
+    "n": 33,
+    "errors": 17,
+    "right": 3,
+    "caught": 3,
+    "flags": 6,
+    "expected": 3.090909090909091,
+    "missed": 14,
+    "auc": 0.6507352941176471
+   }
+  }
+ },
+ "new-sum-qwen": {
+  "all": {
+   "order": {
+    "n": 48,
+    "errors": 47,
+    "right": 0,
+    "caught": 9,
+    "flags": 9,
+    "expected": 8.8125,
+    "missed": 38,
+    "auc": 0.43617021276595747
+   },
+   "thin": {
+    "n": 48,
+    "errors": 47,
+    "right": 0,
+    "caught": 9,
+    "flags": 9,
+    "expected": 8.8125,
+    "missed": 38,
+    "auc": 0.2765957446808511
+   },
+   "weak": {
+    "n": 48,
+    "errors": 47,
+    "right": 0,
+    "caught": 9,
+    "flags": 9,
+    "expected": 8.8125,
+    "missed": 38,
+    "auc": 0.3404255319148936
+   },
+   "remove": {
+    "n": 48,
+    "errors": 47,
+    "right": 0,
+    "caught": 9,
+    "flags": 9,
+    "expected": 8.8125,
+    "missed": 38,
+    "auc": 0.7553191489361702
+   },
+   "both": {
+    "n": 48,
+    "errors": 47,
+    "right": 0,
+    "caught": 9,
+    "flags": 9,
+    "expected": 8.8125,
+    "missed": 38,
+    "auc": 0.6276595744680851
+   },
+   "overlap": {
+    "a": "order",
+    "b": "thin",
+    "onlyA": {
+     "errors": 6,
+     "right": 0,
+     "missIDs": [
+      1,
+      11,
+      15,
+      17,
+      25,
+      47
+     ]
+    },
+    "onlyB": {
+     "errors": 6,
+     "right": 0,
+     "missIDs": [
+      9,
+      10,
+      31,
+      34,
+      45,
+      46
+     ]
+    },
+    "both": {
+     "errors": 3,
+     "right": 0,
+     "missIDs": [
+      3,
+      18,
+      41
+     ]
+    },
+    "rho": 0.17054093725424724
+   },
+   "cheap": {
+    "four": {
+     "avg": 0.4646276595744681,
+     "interval": [
+      0.1276595744680851,
+      0.8617021276595744
+     ]
+    },
+    "six": {
+     "avg": 0.45776595744680854,
+     "interval": [
+      0.0851063829787234,
+      0.851063829787234
+     ]
+    },
+    "fourHits": {
+     "avg": 8.955,
+     "interval": [
+      8,
+      9
+     ]
+    },
+    "sixHits": {
+     "avg": 8.9,
+     "interval": [
+      8,
+      9
+     ]
+    }
+   },
+   "fixed": 2,
+   "fixedWrong": 2,
+   "replayForward": 4,
+   "replayReverse": 4,
+   "matched": {
+    "order": {
+     "n": 41,
+     "errors": 40,
+     "right": 0,
+     "caught": 8,
+     "flags": 8,
+     "expected": 7.804878048780488,
+     "missed": 32,
+     "auc": 0.45
+    },
+    "thin": {
+     "n": 41,
+     "errors": 40,
+     "right": 0,
+     "caught": 8,
+     "flags": 8,
+     "expected": 7.804878048780488,
+     "missed": 32,
+     "auc": 0.2
+    }
+   },
+   "interval": {}
+  },
+  "steady": {
+   "order": {
+    "n": 14,
+    "errors": 14,
+    "right": 0,
+    "caught": 2,
+    "flags": 2,
+    "expected": 2.0,
+    "missed": 12,
+    "auc": null
+   },
+   "thin": {
+    "n": 14,
+    "errors": 14,
+    "right": 0,
+    "caught": 2,
+    "flags": 2,
+    "expected": 2.0,
+    "missed": 12,
+    "auc": null
+   },
+   "weak": {
+    "n": 14,
+    "errors": 14,
+    "right": 0,
+    "caught": 2,
+    "flags": 2,
+    "expected": 2.0,
+    "missed": 12,
+    "auc": null
+   },
+   "remove": {
+    "n": 14,
+    "errors": 14,
+    "right": 0,
+    "caught": 2,
+    "flags": 2,
+    "expected": 2.0,
+    "missed": 12,
+    "auc": null
+   },
+   "both": {
+    "n": 14,
+    "errors": 14,
+    "right": 0,
+    "caught": 2,
+    "flags": 2,
+    "expected": 2.0,
+    "missed": 12,
+    "auc": null
+   },
+   "overlap": {
+    "a": "order",
+    "b": "thin",
+    "onlyA": {
+     "errors": 2,
+     "right": 0,
+     "missIDs": [
+      15,
+      47
+     ]
+    },
+    "onlyB": {
+     "errors": 2,
+     "right": 0,
+     "missIDs": [
+      9,
+      46
+     ]
+    },
+    "both": {
+     "errors": 0,
+     "right": 0,
+     "missIDs": []
+    },
+    "rho": 0.5033161637025318
+   },
+   "cheap": {},
+   "fixed": 2,
+   "fixedWrong": 2,
+   "replayForward": 3,
+   "replayReverse": 1,
+   "matched": {
+    "order": {
+     "n": 11,
+     "errors": 11,
+     "right": 0,
+     "caught": 2,
+     "flags": 2,
+     "expected": 2.0,
+     "missed": 9,
+     "auc": null
+    },
+    "thin": {
+     "n": 11,
+     "errors": 11,
+     "right": 0,
+     "caught": 2,
+     "flags": 2,
+     "expected": 2.0,
+     "missed": 9,
+     "auc": null
+    }
+   },
+   "interval": {}
+  },
+  "rest": {
+   "n": 48,
+   "errors": 47,
+   "right": 0,
+   "caught": 16,
+   "flags": 16,
+   "expected": 15.666666666666666,
+   "missed": 31,
+   "blankFirst": 20,
+   "blankLast": 4,
+   "matchLast": 3,
+   "matchFirst": 11,
+   "beyondLast": {
+    "n": 48,
+    "errors": 47,
+    "right": 0,
+    "caught": 13,
+    "flags": 13,
+    "expected": 12.729166666666666,
+    "missed": 34
+   },
+   "beyondBothSeats": {
+    "n": 48,
+    "errors": 47,
+    "right": 0,
+    "caught": 2,
+    "flags": 2,
+    "expected": 1.9583333333333333,
+    "missed": 45
+   },
+   "beyondK": {
+    "n": 48,
+    "errors": 47,
+    "right": 0,
+    "caught": 12,
+    "flags": 12,
+    "expected": 11.75,
+    "missed": 35
+   },
+   "beyondFifth": {
+    "n": 48,
+    "errors": 47,
+    "right": 0,
+    "caught": 15,
+    "flags": 15,
+    "expected": 14.6875,
+    "missed": 32
+   },
+   "beyondAny": {
+    "n": 48,
+    "errors": 47,
+    "right": 0,
+    "caught": 2,
+    "flags": 2,
+    "expected": 1.9583333333333333,
+    "missed": 45
+   }
+  },
+  "same": {
+   "order": {
+    "n": 33,
+    "errors": 32,
+    "right": 0,
+    "caught": 6,
+    "flags": 6,
+    "expected": 5.818181818181818,
+    "missed": 26,
+    "auc": 0.28125
+   },
+   "thin": {
+    "n": 33,
+    "errors": 32,
+    "right": 0,
+    "caught": 6,
+    "flags": 6,
+    "expected": 5.818181818181818,
+    "missed": 26,
+    "auc": 0.25
+   }
+  }
+ },
+ "new-sum-smol": {
+  "all": {
+   "order": {
+    "n": 48,
+    "errors": 46,
+    "right": 0,
+    "caught": 9,
+    "flags": 9,
+    "expected": 8.625,
+    "missed": 37,
+    "auc": 0.7336956521739131
+   },
+   "thin": {
+    "n": 48,
+    "errors": 46,
+    "right": 0,
+    "caught": 9,
+    "flags": 9,
+    "expected": 8.625,
+    "missed": 37,
+    "auc": 0.5
+   },
+   "weak": {
+    "n": 48,
+    "errors": 46,
+    "right": 0,
+    "caught": 9,
+    "flags": 9,
+    "expected": 8.625,
+    "missed": 37,
+    "auc": 0.6956521739130435
+   },
+   "remove": {
+    "n": 48,
+    "errors": 46,
+    "right": 0,
+    "caught": 9,
+    "flags": 9,
+    "expected": 8.625,
+    "missed": 37,
+    "auc": 0.5217391304347826
+   },
+   "both": {
+    "n": 48,
+    "errors": 46,
+    "right": 0,
+    "caught": 9,
+    "flags": 9,
+    "expected": 8.625,
+    "missed": 37,
+    "auc": 0.6521739130434783
+   },
+   "overlap": {
+    "a": "order",
+    "b": "thin",
+    "onlyA": {
+     "errors": 5,
+     "right": 0,
+     "missIDs": [
+      2,
+      7,
+      15,
+      34,
+      46
+     ]
+    },
+    "onlyB": {
+     "errors": 5,
+     "right": 0,
+     "missIDs": [
+      1,
+      8,
+      18,
+      23,
+      27
+     ]
+    },
+    "both": {
+     "errors": 4,
+     "right": 0,
+     "missIDs": [
+      5,
+      12,
+      21,
+      40
+     ]
+    },
+    "rho": 0.3938653057324442
+   },
+   "cheap": {
+    "four": {
+     "avg": 0.6986413043478261,
+     "interval": [
+      0.4673913043478261,
+      0.9347826086956522
+     ]
+    },
+    "six": {
+     "avg": 0.7020652173913043,
+     "interval": [
+      0.4891304347826087,
+      0.8804347826086957
+     ]
+    },
+    "fourHits": {
+     "avg": 8.935,
+     "interval": [
+      8,
+      9
+     ]
+    },
+    "sixHits": {
+     "avg": 8.975,
+     "interval": [
+      8,
+      9
+     ]
+    }
+   },
+   "fixed": 1,
+   "fixedWrong": 1,
+   "replayForward": 3,
+   "replayReverse": 6,
+   "matched": {
+    "order": {
+     "n": 39,
+     "errors": 37,
+     "right": 0,
+     "caught": 7,
+     "flags": 7,
+     "expected": 6.641025641025641,
+     "missed": 30,
+     "auc": 0.7027027027027027
+    },
+    "thin": {
+     "n": 39,
+     "errors": 37,
+     "right": 0,
+     "caught": 7,
+     "flags": 7,
+     "expected": 6.641025641025641,
+     "missed": 30,
+     "auc": 0.47297297297297297
+    }
+   },
+   "interval": {}
+  },
+  "steady": {
+   "order": {
+    "n": 23,
+    "errors": 21,
+    "right": 0,
+    "caught": 4,
+    "flags": 4,
+    "expected": 3.652173913043478,
+    "missed": 17,
+    "auc": 0.6071428571428571
+   },
+   "thin": {
+    "n": 23,
+    "errors": 21,
+    "right": 0,
+    "caught": 4,
+    "flags": 4,
+    "expected": 3.652173913043478,
+    "missed": 17,
+    "auc": 0.5714285714285714
+   },
+   "weak": {
+    "n": 23,
+    "errors": 21,
+    "right": 0,
+    "caught": 4,
+    "flags": 4,
+    "expected": 3.652173913043478,
+    "missed": 17,
+    "auc": 0.6190476190476191
+   },
+   "remove": {
+    "n": 23,
+    "errors": 21,
+    "right": 0,
+    "caught": 4,
+    "flags": 4,
+    "expected": 3.652173913043478,
+    "missed": 17,
+    "auc": 0.44047619047619047
+   },
+   "both": {
+    "n": 23,
+    "errors": 21,
+    "right": 1,
+    "caught": 3,
+    "flags": 4,
+    "expected": 3.652173913043478,
+    "missed": 18,
+    "auc": 0.5357142857142857
+   },
+   "overlap": {
+    "a": "order",
+    "b": "thin",
+    "onlyA": {
+     "errors": 3,
+     "right": 0,
+     "missIDs": [
+      11,
+      21,
+      45
+     ]
+    },
+    "onlyB": {
+     "errors": 3,
+     "right": 0,
+     "missIDs": [
+      8,
+      18,
+      23
+     ]
+    },
+    "both": {
+     "errors": 1,
+     "right": 0,
+     "missIDs": [
+      1
+     ]
+    },
+    "rho": 0.5649846071651501
+   },
+   "cheap": {
+    "four": {
+     "avg": 0.5964880952380952,
+     "interval": [
+      0.32142857142857145,
+      0.8571428571428571
+     ]
+    },
+    "six": {
+     "avg": 0.6048214285714286,
+     "interval": [
+      0.36904761904761907,
+      0.8452380952380952
+     ]
+    },
+    "fourHits": {
+     "avg": 3.83,
+     "interval": [
+      3,
+      4
+     ]
+    },
+    "sixHits": {
+     "avg": 3.81,
+     "interval": [
+      3,
+      4
+     ]
+    }
+   },
+   "fixed": 1,
+   "fixedWrong": 1,
+   "replayForward": 2,
+   "replayReverse": 0,
+   "matched": {
+    "order": {
+     "n": 21,
+     "errors": 19,
+     "right": 0,
+     "caught": 4,
+     "flags": 4,
+     "expected": 3.619047619047619,
+     "missed": 15,
+     "auc": 0.5921052631578947
+    },
+    "thin": {
+     "n": 21,
+     "errors": 19,
+     "right": 0,
+     "caught": 4,
+     "flags": 4,
+     "expected": 3.619047619047619,
+     "missed": 15,
+     "auc": 0.5263157894736842
+    }
+   },
+   "interval": {}
+  },
+  "rest": {
+   "n": 48,
+   "errors": 46,
+   "right": 1,
+   "caught": 34,
+   "flags": 35,
+   "expected": 33.541666666666664,
+   "missed": 12,
+   "blankFirst": 11,
+   "blankLast": 24,
+   "matchLast": 17,
+   "matchFirst": 9,
+   "beyondLast": {
+    "n": 48,
+    "errors": 46,
+    "right": 0,
+    "caught": 18,
+    "flags": 18,
+    "expected": 17.25,
+    "missed": 28
+   },
+   "beyondBothSeats": {
+    "n": 48,
+    "errors": 46,
+    "right": 0,
+    "caught": 9,
+    "flags": 9,
+    "expected": 8.625,
+    "missed": 37
+   },
+   "beyondK": {
+    "n": 48,
+    "errors": 46,
+    "right": 0,
+    "caught": 11,
+    "flags": 11,
+    "expected": 10.541666666666666,
+    "missed": 35
+   },
+   "beyondFifth": {
+    "n": 48,
+    "errors": 46,
+    "right": 1,
+    "caught": 28,
+    "flags": 29,
+    "expected": 27.791666666666668,
+    "missed": 18
+   },
+   "beyondAny": {
+    "n": 48,
+    "errors": 46,
+    "right": 0,
+    "caught": 1,
+    "flags": 1,
+    "expected": 0.9583333333333334,
+    "missed": 45
+   }
+  },
+  "same": {
+   "order": {
+    "n": 33,
+    "errors": 31,
+    "right": 0,
+    "caught": 6,
+    "flags": 6,
+    "expected": 5.636363636363637,
+    "missed": 25,
+    "auc": 0.7580645161290323
+   },
+   "thin": {
+    "n": 33,
+    "errors": 31,
+    "right": 0,
+    "caught": 6,
+    "flags": 6,
+    "expected": 5.636363636363637,
+    "missed": 25,
+    "auc": 0.46774193548387094
+   }
+  }
+ }
+}

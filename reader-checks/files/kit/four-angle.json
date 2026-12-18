@@ -1,0 +1,506 @@
+{
+ "qwen": {
+  "all": {
+   "tied": 0,
+   "unresolved": 0,
+   "small": {
+    "n": 480,
+    "errors": 157,
+    "right": 40,
+    "caught": 56,
+    "flags": 96,
+    "expected": 31.4,
+    "missed": 101,
+    "auc": 0.7531304845102641
+   },
+   "phase": {
+    "n": 480,
+    "errors": 157,
+    "right": 45,
+    "caught": 51,
+    "flags": 96,
+    "expected": 31.4,
+    "missed": 106,
+    "auc": 0.7470765711581314
+   },
+   "flat": {
+    "n": 480,
+    "errors": 157,
+    "right": 37,
+    "caught": 59,
+    "flags": 96,
+    "expected": 31.4,
+    "missed": 98,
+    "auc": 0.7023919859596537
+   },
+   "allAngle": {
+    "n": 480,
+    "errors": 157,
+    "right": 38,
+    "caught": 58,
+    "flags": 96,
+    "expected": 31.4,
+    "missed": 99,
+    "auc": 0.6622429058784091
+   },
+   "thin": {
+    "n": 480,
+    "errors": 157,
+    "right": 41,
+    "caught": 55,
+    "flags": 96,
+    "expected": 31.4,
+    "missed": 102,
+    "auc": 0.7323854784957898
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 13,
+     "right": 16,
+     "missIDs": [
+      8,
+      39,
+      48,
+      63,
+      115,
+      140,
+      202,
+      280,
+      291,
+      298,
+      450,
+      469,
+      471
+     ]
+    },
+    "onlyB": {
+     "errors": 18,
+     "right": 11,
+     "missIDs": [
+      17,
+      18,
+      61,
+      74,
+      123,
+      167,
+      189,
+      216,
+      232,
+      240,
+      252,
+      258,
+      259,
+      271,
+      282,
+      350,
+      476,
+      478
+     ]
+    },
+    "both": {
+     "errors": 38,
+     "right": 29,
+     "missIDs": [
+      12,
+      20,
+      36,
+      59,
+      72,
+      114,
+      120,
+      137,
+      142,
+      147,
+      155,
+      172,
+      173,
+      181,
+      183,
+      188,
+      206,
+      207,
+      218,
+      318,
+      323,
+      331,
+      334,
+      340,
+      357,
+      359,
+      379,
+      391,
+      400,
+      402,
+      411,
+      432,
+      448,
+      453,
+      454,
+      462,
+      465,
+      468
+     ]
+    },
+    "rho": 0.6578432415071246
+   }
+  },
+  "steady": {
+   "tied": 0,
+   "unresolved": 0,
+   "small": {
+    "n": 269,
+    "errors": 34,
+    "right": 33,
+    "caught": 20,
+    "flags": 53,
+    "expected": 6.698884758364312,
+    "missed": 14,
+    "auc": 0.7924906132665832
+   },
+   "phase": {
+    "n": 269,
+    "errors": 34,
+    "right": 46,
+    "caught": 7,
+    "flags": 53,
+    "expected": 6.698884758364312,
+    "missed": 27,
+    "auc": 0.5541927409261577
+   },
+   "flat": {
+    "n": 269,
+    "errors": 34,
+    "right": 42,
+    "caught": 11,
+    "flags": 53,
+    "expected": 6.698884758364312,
+    "missed": 23,
+    "auc": 0.6734668335419274
+   },
+   "allAngle": {
+    "n": 269,
+    "errors": 34,
+    "right": 47,
+    "caught": 6,
+    "flags": 53,
+    "expected": 6.698884758364312,
+    "missed": 28,
+    "auc": 0.4599499374217772
+   },
+   "thin": {
+    "n": 269,
+    "errors": 34,
+    "right": 43,
+    "caught": 10,
+    "flags": 53,
+    "expected": 6.698884758364312,
+    "missed": 24,
+    "auc": 0.66270337922403
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 5,
+     "right": 36,
+     "missIDs": [
+      21,
+      182,
+      186,
+      251,
+      398
+     ]
+    },
+    "onlyB": {
+     "errors": 18,
+     "right": 23,
+     "missIDs": [
+      18,
+      28,
+      61,
+      86,
+      133,
+      156,
+      161,
+      171,
+      196,
+      201,
+      240,
+      277,
+      285,
+      364,
+      367,
+      433,
+      445,
+      460
+     ]
+    },
+    "both": {
+     "errors": 2,
+     "right": 10,
+     "missIDs": [
+      199,
+      282
+     ]
+    },
+    "rho": 0.15729037587773648
+   }
+  },
+  "first48": {
+   "tied": 0,
+   "unresolved": 0,
+   "small": {
+    "n": 48,
+    "errors": 18,
+    "right": 4,
+    "caught": 5,
+    "flags": 9,
+    "expected": 3.375,
+    "missed": 13,
+    "auc": 0.6796296296296296
+   },
+   "phase": {
+    "n": 48,
+    "errors": 18,
+    "right": 3,
+    "caught": 6,
+    "flags": 9,
+    "expected": 3.375,
+    "missed": 12,
+    "auc": 0.762962962962963
+   },
+   "flat": {
+    "n": 48,
+    "errors": 18,
+    "right": 3,
+    "caught": 6,
+    "flags": 9,
+    "expected": 3.375,
+    "missed": 12,
+    "auc": 0.7166666666666667
+   },
+   "allAngle": {
+    "n": 48,
+    "errors": 18,
+    "right": 2,
+    "caught": 7,
+    "flags": 9,
+    "expected": 3.375,
+    "missed": 11,
+    "auc": 0.6944444444444444
+   },
+   "thin": {
+    "n": 48,
+    "errors": 18,
+    "right": 3,
+    "caught": 6,
+    "flags": 9,
+    "expected": 3.375,
+    "missed": 12,
+    "auc": 0.7333333333333333
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 3,
+     "right": 3,
+     "missIDs": [
+      8,
+      39,
+      48
+     ]
+    },
+    "onlyB": {
+     "errors": 2,
+     "right": 4,
+     "missIDs": [
+      17,
+      18
+     ]
+    },
+    "both": {
+     "errors": 3,
+     "right": 0,
+     "missIDs": [
+      12,
+      20,
+      36
+     ]
+    },
+    "rho": 0.5991098567086409
+   }
+  }
+ },
+ "smol": {
+  "first48": {
+   "tied": 0,
+   "unresolved": 0,
+   "small": {
+    "n": 48,
+    "errors": 26,
+    "right": 4,
+    "caught": 5,
+    "flags": 9,
+    "expected": 4.875,
+    "missed": 21,
+    "auc": 0.5262237762237763
+   },
+   "phase": {
+    "n": 48,
+    "errors": 26,
+    "right": 6,
+    "caught": 3,
+    "flags": 9,
+    "expected": 4.875,
+    "missed": 23,
+    "auc": 0.5559440559440559
+   },
+   "flat": {
+    "n": 48,
+    "errors": 26,
+    "right": 5,
+    "caught": 4,
+    "flags": 9,
+    "expected": 4.875,
+    "missed": 22,
+    "auc": 0.49125874125874125
+   },
+   "allAngle": {
+    "n": 48,
+    "errors": 26,
+    "right": 6,
+    "caught": 3,
+    "flags": 9,
+    "expected": 4.875,
+    "missed": 23,
+    "auc": 0.49125874125874125
+   },
+   "thin": {
+    "n": 48,
+    "errors": 26,
+    "right": 5,
+    "caught": 4,
+    "flags": 9,
+    "expected": 4.875,
+    "missed": 22,
+    "auc": 0.5979020979020979
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 0,
+     "right": 2,
+     "missIDs": []
+    },
+    "onlyB": {
+     "errors": 2,
+     "right": 0,
+     "missIDs": [
+      1,
+      14
+     ]
+    },
+    "both": {
+     "errors": 3,
+     "right": 4,
+     "missIDs": [
+      24,
+      25,
+      32
+     ]
+    },
+    "rho": 0.7224272687798524
+   }
+  }
+ },
+ "large": {
+  "first48": {
+   "tied": 0,
+   "unresolved": 0,
+   "small": {
+    "n": 48,
+    "errors": 13,
+    "right": 4,
+    "caught": 5,
+    "flags": 9,
+    "expected": 2.4375,
+    "missed": 8,
+    "auc": 0.7912087912087912
+   },
+   "phase": {
+    "n": 48,
+    "errors": 13,
+    "right": 5,
+    "caught": 4,
+    "flags": 9,
+    "expected": 2.4375,
+    "missed": 9,
+    "auc": 0.7032967032967034
+   },
+   "flat": {
+    "n": 48,
+    "errors": 13,
+    "right": 3,
+    "caught": 6,
+    "flags": 9,
+    "expected": 2.4375,
+    "missed": 7,
+    "auc": 0.7450549450549451
+   },
+   "allAngle": {
+    "n": 48,
+    "errors": 13,
+    "right": 3,
+    "caught": 6,
+    "flags": 9,
+    "expected": 2.4375,
+    "missed": 7,
+    "auc": 0.756043956043956
+   },
+   "thin": {
+    "n": 48,
+    "errors": 13,
+    "right": 3,
+    "caught": 6,
+    "flags": 9,
+    "expected": 2.4375,
+    "missed": 7,
+    "auc": 0.7802197802197802
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 2,
+     "right": 1,
+     "missIDs": [
+      6,
+      20
+     ]
+    },
+    "onlyB": {
+     "errors": 3,
+     "right": 0,
+     "missIDs": [
+      15,
+      22,
+      39
+     ]
+    },
+    "both": {
+     "errors": 2,
+     "right": 4,
+     "missIDs": [
+      8,
+      24
+     ]
+    },
+    "rho": 0.3628962223187147
+   }
+  }
+ }
+}

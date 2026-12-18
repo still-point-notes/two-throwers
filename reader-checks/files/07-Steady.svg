@@ -1,0 +1,888 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="948" viewBox="0 0 1200 948" role="img" aria-labelledby="ti de" stroke-linejoin="round"><title id="ti">After the reversal</title><desc id="de">One dot for each page where the same offered digit survived reversal. All 24 orders were scored. Of 34 errors, 26 were in the 53 lowest survival counts, breaking ties by page ID.</desc>
+<rect x="0" y="0" width="1200" height="948" rx="0" stroke="none" fill="#fbfaf5" stroke-width="1" />
+<text x="57" y="45" fill="#586B78" font-size="17" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">07   /   MEASURED   /   QWEN 0.5B   /   269 STEADY LOOKUPS</text>
+<text x="55" y="105" fill="#102F42" font-size="50" text-anchor="start" font-family="Georgia, Liberation Serif, serif" font-weight="400" >After the reversal</text>
+<circle cx="878" cy="83" r="9" stroke="none" fill="#1766B2" stroke-width="0" />
+<text x="898" y="91" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >Right</text>
+<circle cx="1019" cy="83" r="9" stroke="none" fill="#CF5418" stroke-width="0" />
+<text x="1039" y="91" fill="#102F42" font-size="23" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >Wrong</text>
+<line x1="56" y1="132" x2="1144" y2="132" stroke="#CCD6D7" fill="none" stroke-width="1.5" />
+<text x="55" y="186" fill="#102F42" font-size="25" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >480 pages</text>
+<text x="247" y="186" fill="#102F42" font-size="25" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >269 steady</text>
+<text x="441" y="186" fill="#CF5418" font-size="25" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >34 wrong</text>
+<line x1="74" y1="673" x2="1130" y2="673" stroke="#102F42" fill="none" stroke-width="1.7" />
+<line x1="74" y1="673" x2="74" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="74" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >0</text>
+<line x1="74" y1="238" x2="74" y2="669" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="4 7"/>
+<line x1="118" y1="673" x2="118" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="118" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >1</text>
+<line x1="162" y1="673" x2="162" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="162" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >2</text>
+<line x1="206" y1="673" x2="206" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="206" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >3</text>
+<g class="observation"><title>Page 28 · 3/24</title>
+<circle cx="206" cy="660" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="250" y1="673" x2="250" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="250" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >4</text>
+<line x1="250" y1="238" x2="250" y2="669" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="4 7"/>
+<g class="observation"><title>Page 364 · 4/24</title>
+<circle cx="250" cy="660" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="294" y1="673" x2="294" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="294" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >5</text>
+<g class="observation"><title>Page 61 · 5/24</title>
+<circle cx="294" cy="660" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 133 · 5/24</title>
+<circle cx="294" cy="646.6" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 186 · 5/24</title>
+<circle cx="294" cy="633.2" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 277 · 5/24</title>
+<circle cx="294" cy="619.8" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 460 · 5/24</title>
+<circle cx="294" cy="606.4" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="338" y1="673" x2="338" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="338" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >6</text>
+<g class="observation"><title>Page 251 · 6/24</title>
+<circle cx="338" cy="660" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 445 · 6/24</title>
+<circle cx="338" cy="646.6" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="382" y1="673" x2="382" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="382" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >7</text>
+<g class="observation"><title>Page 129 · 7/24</title>
+<circle cx="382" cy="660" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="426" y1="673" x2="426" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="426" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >8</text>
+<line x1="426" y1="238" x2="426" y2="669" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="4 7"/>
+<g class="observation"><title>Page 171 · 8/24</title>
+<circle cx="426" cy="660" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 199 · 8/24</title>
+<circle cx="426" cy="646.6" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="470" y1="673" x2="470" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="470" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >9</text>
+<g class="observation"><title>Page 76 · 9/24</title>
+<circle cx="470" cy="660" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 398 · 9/24</title>
+<circle cx="470" cy="646.6" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="514" y1="673" x2="514" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="514" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >10</text>
+<g class="observation"><title>Page 435 · 10/24</title>
+<circle cx="514" cy="660" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 196 · 10/24</title>
+<circle cx="514" cy="646.6" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 282 · 10/24</title>
+<circle cx="514" cy="633.2" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 285 · 10/24</title>
+<circle cx="514" cy="619.8" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 433 · 10/24</title>
+<circle cx="514" cy="606.4" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="558" y1="673" x2="558" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="558" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >11</text>
+<g class="observation"><title>Page 161 · 11/24</title>
+<circle cx="558" cy="660" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="602" y1="673" x2="602" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="602" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >12</text>
+<line x1="602" y1="238" x2="602" y2="669" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="4 7"/>
+<g class="observation"><title>Page 24 · 12/24</title>
+<circle cx="602" cy="660" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 53 · 12/24</title>
+<circle cx="602" cy="646.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 255 · 12/24</title>
+<circle cx="602" cy="633.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 264 · 12/24</title>
+<circle cx="602" cy="619.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 317 · 12/24</title>
+<circle cx="602" cy="606.4" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 426 · 12/24</title>
+<circle cx="602" cy="593" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="646" y1="673" x2="646" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="646" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >13</text>
+<g class="observation"><title>Page 106 · 13/24</title>
+<circle cx="646" cy="660" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 162 · 13/24</title>
+<circle cx="646" cy="646.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 205 · 13/24</title>
+<circle cx="646" cy="633.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 221 · 13/24</title>
+<circle cx="646" cy="619.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 333 · 13/24</title>
+<circle cx="646" cy="606.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 363 · 13/24</title>
+<circle cx="646" cy="593" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 182 · 13/24</title>
+<circle cx="646" cy="579.6" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="690" y1="673" x2="690" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="690" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >14</text>
+<g class="observation"><title>Page 14 · 14/24</title>
+<circle cx="690" cy="660" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 107 · 14/24</title>
+<circle cx="690" cy="646.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 160 · 14/24</title>
+<circle cx="690" cy="633.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 219 · 14/24</title>
+<circle cx="690" cy="619.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 225 · 14/24</title>
+<circle cx="690" cy="606.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 403 · 14/24</title>
+<circle cx="690" cy="593" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 428 · 14/24</title>
+<circle cx="690" cy="579.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 18 · 14/24</title>
+<circle cx="690" cy="566.2" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 21 · 14/24</title>
+<circle cx="690" cy="552.8" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="734" y1="673" x2="734" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="734" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >15</text>
+<g class="observation"><title>Page 4 · 15/24</title>
+<circle cx="734" cy="660" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 10 · 15/24</title>
+<circle cx="734" cy="646.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 67 · 15/24</title>
+<circle cx="734" cy="633.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 79 · 15/24</title>
+<circle cx="734" cy="619.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 131 · 15/24</title>
+<circle cx="734" cy="606.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 132 · 15/24</title>
+<circle cx="734" cy="593" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 139 · 15/24</title>
+<circle cx="734" cy="579.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 227 · 15/24</title>
+<circle cx="734" cy="566.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 246 · 15/24</title>
+<circle cx="734" cy="552.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 284 · 15/24</title>
+<circle cx="734" cy="539.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 287 · 15/24</title>
+<circle cx="734" cy="526" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 292 · 15/24</title>
+<circle cx="734" cy="512.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 371 · 15/24</title>
+<circle cx="734" cy="499.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 390 · 15/24</title>
+<circle cx="734" cy="485.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 434 · 15/24</title>
+<circle cx="734" cy="472.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 47 · 15/24</title>
+<circle cx="734" cy="459" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 201 · 15/24</title>
+<circle cx="734" cy="445.6" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 240 · 15/24</title>
+<circle cx="734" cy="432.2" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="778" y1="673" x2="778" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="778" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >16</text>
+<line x1="778" y1="238" x2="778" y2="669" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="4 7"/>
+<g class="observation"><title>Page 31 · 16/24</title>
+<circle cx="778" cy="660" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 41 · 16/24</title>
+<circle cx="778" cy="646.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 42 · 16/24</title>
+<circle cx="778" cy="633.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 45 · 16/24</title>
+<circle cx="778" cy="619.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 50 · 16/24</title>
+<circle cx="778" cy="606.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 54 · 16/24</title>
+<circle cx="778" cy="593" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 69 · 16/24</title>
+<circle cx="778" cy="579.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 101 · 16/24</title>
+<circle cx="778" cy="566.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 108 · 16/24</title>
+<circle cx="778" cy="552.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 117 · 16/24</title>
+<circle cx="778" cy="539.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 125 · 16/24</title>
+<circle cx="778" cy="526" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 191 · 16/24</title>
+<circle cx="778" cy="512.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 228 · 16/24</title>
+<circle cx="778" cy="499.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 234 · 16/24</title>
+<circle cx="778" cy="485.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 247 · 16/24</title>
+<circle cx="778" cy="472.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 310 · 16/24</title>
+<circle cx="778" cy="459" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 355 · 16/24</title>
+<circle cx="778" cy="445.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 375 · 16/24</title>
+<circle cx="778" cy="432.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 382 · 16/24</title>
+<circle cx="778" cy="418.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 463 · 16/24</title>
+<circle cx="778" cy="405.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 156 · 16/24</title>
+<circle cx="778" cy="392" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 332 · 16/24</title>
+<circle cx="778" cy="378.6" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 368 · 16/24</title>
+<circle cx="778" cy="365.2" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="822" y1="673" x2="822" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="822" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >17</text>
+<g class="observation"><title>Page 23 · 17/24</title>
+<circle cx="822" cy="660" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 44 · 17/24</title>
+<circle cx="822" cy="646.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 57 · 17/24</title>
+<circle cx="822" cy="633.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 64 · 17/24</title>
+<circle cx="822" cy="619.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 81 · 17/24</title>
+<circle cx="822" cy="606.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 128 · 17/24</title>
+<circle cx="822" cy="593" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 187 · 17/24</title>
+<circle cx="822" cy="579.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 217 · 17/24</title>
+<circle cx="822" cy="566.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 230 · 17/24</title>
+<circle cx="822" cy="552.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 237 · 17/24</title>
+<circle cx="822" cy="539.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 302 · 17/24</title>
+<circle cx="822" cy="526" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 337 · 17/24</title>
+<circle cx="822" cy="512.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 343 · 17/24</title>
+<circle cx="822" cy="499.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 417 · 17/24</title>
+<circle cx="822" cy="485.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 437 · 17/24</title>
+<circle cx="822" cy="472.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 440 · 17/24</title>
+<circle cx="822" cy="459" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 456 · 17/24</title>
+<circle cx="822" cy="445.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 470 · 17/24</title>
+<circle cx="822" cy="432.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 98 · 17/24</title>
+<circle cx="822" cy="418.8" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 367 · 17/24</title>
+<circle cx="822" cy="405.4" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="866" y1="673" x2="866" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="866" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >18</text>
+<g class="observation"><title>Page 22 · 18/24</title>
+<circle cx="866" cy="660" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 119 · 18/24</title>
+<circle cx="866" cy="646.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 136 · 18/24</title>
+<circle cx="866" cy="633.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 143 · 18/24</title>
+<circle cx="866" cy="619.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 153 · 18/24</title>
+<circle cx="866" cy="606.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 168 · 18/24</title>
+<circle cx="866" cy="593" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 220 · 18/24</title>
+<circle cx="866" cy="579.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 256 · 18/24</title>
+<circle cx="866" cy="566.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 299 · 18/24</title>
+<circle cx="866" cy="552.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 312 · 18/24</title>
+<circle cx="866" cy="539.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 320 · 18/24</title>
+<circle cx="866" cy="526" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 399 · 18/24</title>
+<circle cx="866" cy="512.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 442 · 18/24</title>
+<circle cx="866" cy="499.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 443 · 18/24</title>
+<circle cx="866" cy="485.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 449 · 18/24</title>
+<circle cx="866" cy="472.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 451 · 18/24</title>
+<circle cx="866" cy="459" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 461 · 18/24</title>
+<circle cx="866" cy="445.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 480 · 18/24</title>
+<circle cx="866" cy="432.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 262 · 18/24</title>
+<circle cx="866" cy="418.8" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="910" y1="673" x2="910" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="910" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >19</text>
+<g class="observation"><title>Page 80 · 19/24</title>
+<circle cx="910" cy="660" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 127 · 19/24</title>
+<circle cx="910" cy="646.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 130 · 19/24</title>
+<circle cx="910" cy="633.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 163 · 19/24</title>
+<circle cx="910" cy="619.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 192 · 19/24</title>
+<circle cx="910" cy="606.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 233 · 19/24</title>
+<circle cx="910" cy="593" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 235 · 19/24</title>
+<circle cx="910" cy="579.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 244 · 19/24</title>
+<circle cx="910" cy="566.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 268 · 19/24</title>
+<circle cx="910" cy="552.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 301 · 19/24</title>
+<circle cx="910" cy="539.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 315 · 19/24</title>
+<circle cx="910" cy="526" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 327 · 19/24</title>
+<circle cx="910" cy="512.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 341 · 19/24</title>
+<circle cx="910" cy="499.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 395 · 19/24</title>
+<circle cx="910" cy="485.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 410 · 19/24</title>
+<circle cx="910" cy="472.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 414 · 19/24</title>
+<circle cx="910" cy="459" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 430 · 19/24</title>
+<circle cx="910" cy="445.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 436 · 19/24</title>
+<circle cx="910" cy="432.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 464 · 19/24</title>
+<circle cx="910" cy="418.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 474 · 19/24</title>
+<circle cx="910" cy="405.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 479 · 19/24</title>
+<circle cx="910" cy="392" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 86 · 19/24</title>
+<circle cx="910" cy="378.6" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 261 · 19/24</title>
+<circle cx="910" cy="365.2" r="5.95" stroke="none" fill="#CF5418" stroke-width="0" />
+</g>
+<line x1="954" y1="673" x2="954" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="954" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >20</text>
+<line x1="954" y1="238" x2="954" y2="669" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="4 7"/>
+<g class="observation"><title>Page 5 · 20/24</title>
+<circle cx="954" cy="660" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 33 · 20/24</title>
+<circle cx="954" cy="646.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 83 · 20/24</title>
+<circle cx="954" cy="633.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 91 · 20/24</title>
+<circle cx="954" cy="619.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 109 · 20/24</title>
+<circle cx="954" cy="606.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 110 · 20/24</title>
+<circle cx="954" cy="593" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 134 · 20/24</title>
+<circle cx="954" cy="579.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 169 · 20/24</title>
+<circle cx="954" cy="566.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 174 · 20/24</title>
+<circle cx="954" cy="552.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 184 · 20/24</title>
+<circle cx="954" cy="539.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 209 · 20/24</title>
+<circle cx="954" cy="526" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 223 · 20/24</title>
+<circle cx="954" cy="512.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 236 · 20/24</title>
+<circle cx="954" cy="499.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 253 · 20/24</title>
+<circle cx="954" cy="485.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 266 · 20/24</title>
+<circle cx="954" cy="472.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 269 · 20/24</title>
+<circle cx="954" cy="459" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 283 · 20/24</title>
+<circle cx="954" cy="445.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 290 · 20/24</title>
+<circle cx="954" cy="432.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 311 · 20/24</title>
+<circle cx="954" cy="418.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 324 · 20/24</title>
+<circle cx="954" cy="405.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 330 · 20/24</title>
+<circle cx="954" cy="392" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 349 · 20/24</title>
+<circle cx="954" cy="378.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 373 · 20/24</title>
+<circle cx="954" cy="365.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 380 · 20/24</title>
+<circle cx="954" cy="351.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 409 · 20/24</title>
+<circle cx="954" cy="338.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 418 · 20/24</title>
+<circle cx="954" cy="325" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 457 · 20/24</title>
+<circle cx="954" cy="311.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 472 · 20/24</title>
+<circle cx="954" cy="298.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 477 · 20/24</title>
+<circle cx="954" cy="284.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<line x1="998" y1="673" x2="998" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="998" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >21</text>
+<g class="observation"><title>Page 15 · 21/24</title>
+<circle cx="998" cy="660" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 66 · 21/24</title>
+<circle cx="998" cy="646.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 71 · 21/24</title>
+<circle cx="998" cy="633.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 116 · 21/24</title>
+<circle cx="998" cy="619.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 135 · 21/24</title>
+<circle cx="998" cy="606.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 170 · 21/24</title>
+<circle cx="998" cy="593" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 190 · 21/24</title>
+<circle cx="998" cy="579.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 238 · 21/24</title>
+<circle cx="998" cy="566.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 249 · 21/24</title>
+<circle cx="998" cy="552.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 316 · 21/24</title>
+<circle cx="998" cy="539.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 326 · 21/24</title>
+<circle cx="998" cy="526" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 328 · 21/24</title>
+<circle cx="998" cy="512.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 329 · 21/24</title>
+<circle cx="998" cy="499.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 344 · 21/24</title>
+<circle cx="998" cy="485.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 356 · 21/24</title>
+<circle cx="998" cy="472.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 369 · 21/24</title>
+<circle cx="998" cy="459" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 386 · 21/24</title>
+<circle cx="998" cy="445.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 408 · 21/24</title>
+<circle cx="998" cy="432.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<line x1="1042" y1="673" x2="1042" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="1042" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >22</text>
+<g class="observation"><title>Page 27 · 22/24</title>
+<circle cx="1042" cy="660" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 29 · 22/24</title>
+<circle cx="1042" cy="646.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 34 · 22/24</title>
+<circle cx="1042" cy="633.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 51 · 22/24</title>
+<circle cx="1042" cy="619.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 52 · 22/24</title>
+<circle cx="1042" cy="606.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 68 · 22/24</title>
+<circle cx="1042" cy="593" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 102 · 22/24</title>
+<circle cx="1042" cy="579.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 179 · 22/24</title>
+<circle cx="1042" cy="566.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 198 · 22/24</title>
+<circle cx="1042" cy="552.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 231 · 22/24</title>
+<circle cx="1042" cy="539.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 279 · 22/24</title>
+<circle cx="1042" cy="526" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 289 · 22/24</title>
+<circle cx="1042" cy="512.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 295 · 22/24</title>
+<circle cx="1042" cy="499.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 305 · 22/24</title>
+<circle cx="1042" cy="485.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 362 · 22/24</title>
+<circle cx="1042" cy="472.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 365 · 22/24</title>
+<circle cx="1042" cy="459" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 366 · 22/24</title>
+<circle cx="1042" cy="445.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 384 · 22/24</title>
+<circle cx="1042" cy="432.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 389 · 22/24</title>
+<circle cx="1042" cy="418.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 416 · 22/24</title>
+<circle cx="1042" cy="405.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 419 · 22/24</title>
+<circle cx="1042" cy="392" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 424 · 22/24</title>
+<circle cx="1042" cy="378.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 444 · 22/24</title>
+<circle cx="1042" cy="365.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 452 · 22/24</title>
+<circle cx="1042" cy="351.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<line x1="1086" y1="673" x2="1086" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="1086" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >23</text>
+<g class="observation"><title>Page 26 · 23/24</title>
+<circle cx="1086" cy="660" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 30 · 23/24</title>
+<circle cx="1086" cy="646.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 38 · 23/24</title>
+<circle cx="1086" cy="633.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 84 · 23/24</title>
+<circle cx="1086" cy="619.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 94 · 23/24</title>
+<circle cx="1086" cy="606.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 103 · 23/24</title>
+<circle cx="1086" cy="593" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 105 · 23/24</title>
+<circle cx="1086" cy="579.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 138 · 23/24</title>
+<circle cx="1086" cy="566.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 144 · 23/24</title>
+<circle cx="1086" cy="552.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 154 · 23/24</title>
+<circle cx="1086" cy="539.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 176 · 23/24</title>
+<circle cx="1086" cy="526" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 185 · 23/24</title>
+<circle cx="1086" cy="512.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 197 · 23/24</title>
+<circle cx="1086" cy="499.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 204 · 23/24</title>
+<circle cx="1086" cy="485.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 239 · 23/24</title>
+<circle cx="1086" cy="472.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 297 · 23/24</title>
+<circle cx="1086" cy="459" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 309 · 23/24</title>
+<circle cx="1086" cy="445.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 348 · 23/24</title>
+<circle cx="1086" cy="432.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 383 · 23/24</title>
+<circle cx="1086" cy="418.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 420 · 23/24</title>
+<circle cx="1086" cy="405.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 447 · 23/24</title>
+<circle cx="1086" cy="392" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<line x1="1130" y1="673" x2="1130" y2="679" stroke="#586B78" fill="none" stroke-width="1.4" />
+<text x="1130" y="703" fill="#586B78" font-size="18" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="400" >24</text>
+<line x1="1130" y1="238" x2="1130" y2="669" stroke="#CCD6D7" fill="none" stroke-width="1" stroke-dasharray="4 7"/>
+<g class="observation"><title>Page 1 · 24/24</title>
+<circle cx="1130" cy="660" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 13 · 24/24</title>
+<circle cx="1130" cy="646.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 58 · 24/24</title>
+<circle cx="1130" cy="633.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 62 · 24/24</title>
+<circle cx="1130" cy="619.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 88 · 24/24</title>
+<circle cx="1130" cy="606.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 100 · 24/24</title>
+<circle cx="1130" cy="593" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 121 · 24/24</title>
+<circle cx="1130" cy="579.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 122 · 24/24</title>
+<circle cx="1130" cy="566.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 124 · 24/24</title>
+<circle cx="1130" cy="552.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 126 · 24/24</title>
+<circle cx="1130" cy="539.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 145 · 24/24</title>
+<circle cx="1130" cy="526" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 148 · 24/24</title>
+<circle cx="1130" cy="512.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 152 · 24/24</title>
+<circle cx="1130" cy="499.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 157 · 24/24</title>
+<circle cx="1130" cy="485.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 166 · 24/24</title>
+<circle cx="1130" cy="472.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 195 · 24/24</title>
+<circle cx="1130" cy="459" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 210 · 24/24</title>
+<circle cx="1130" cy="445.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 215 · 24/24</title>
+<circle cx="1130" cy="432.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 267 · 24/24</title>
+<circle cx="1130" cy="418.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 270 · 24/24</title>
+<circle cx="1130" cy="405.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 278 · 24/24</title>
+<circle cx="1130" cy="392" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 286 · 24/24</title>
+<circle cx="1130" cy="378.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 294 · 24/24</title>
+<circle cx="1130" cy="365.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 308 · 24/24</title>
+<circle cx="1130" cy="351.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 339 · 24/24</title>
+<circle cx="1130" cy="338.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 351 · 24/24</title>
+<circle cx="1130" cy="325" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 354 · 24/24</title>
+<circle cx="1130" cy="311.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 372 · 24/24</title>
+<circle cx="1130" cy="298.2" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 392 · 24/24</title>
+<circle cx="1130" cy="284.8" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 422 · 24/24</title>
+<circle cx="1130" cy="271.4" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 425 · 24/24</title>
+<circle cx="1130" cy="258" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<g class="observation"><title>Page 473 · 24/24</title>
+<circle cx="1130" cy="244.6" r="5.95" stroke="none" fill="#1766B2" stroke-width="0" />
+</g>
+<text x="600" y="746" fill="#102F42" font-size="23" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" >Orders that kept the answer  /  24</text>
+<line x1="54" y1="775" x2="1144" y2="775" stroke="#CCD6D7" fill="none" stroke-width="1.5" />
+<text x="56" y="815" fill="#586B78" font-size="17" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">53 REVIEWS</text>
+<text x="56" y="875" fill="#102F42" font-size="30" text-anchor="start" font-family="Georgia, Liberation Serif, serif" font-weight="400" >Mistakes caught</text>
+<text x="468" y="815" fill="#586B78" font-size="17" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">SHUFFLE</text>
+<text x="468" y="885" fill="#102F42" font-size="52" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="600" >26</text>
+<text x="745" y="815" fill="#586B78" font-size="17" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">ONE LEAD</text>
+<text x="745" y="885" fill="#102F42" font-size="52" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="600" >10</text>
+<text x="1012" y="815" fill="#586B78" font-size="17" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="2">RANDOM MEAN</text>
+<text x="1012" y="885" fill="#102F42" font-size="52" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-weight="600" >6.7</text>
+</svg>

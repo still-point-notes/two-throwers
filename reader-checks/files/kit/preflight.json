@@ -1,0 +1,822 @@
+{
+ "maps": [
+  {
+   "task": "lookup",
+   "model": "qwen",
+   "layout": "base",
+   "held": false,
+   "normal": 1.0615577697753906,
+   "cut": 0.24859619140625,
+   "calibrated_right": 17,
+   "base_right": 38,
+   "front_right": 20,
+   "chosen_right": 38,
+   "fixes": 0,
+   "breaks": 0,
+   "quick": {
+    "n": 48,
+    "errors": 10,
+    "right": 5,
+    "caught": 5,
+    "flags": 10,
+    "expected": 2.0833333333333335,
+    "missed": 5
+   },
+   "with_hold": {
+    "n": 48,
+    "errors": 10,
+    "right": 5,
+    "caught": 5,
+    "flags": 10,
+    "expected": 2.0833333333333335,
+    "missed": 5
+   }
+  },
+  {
+   "task": "lookup",
+   "model": "smol",
+   "layout": "front",
+   "held": true,
+   "normal": 0.4519062042236328,
+   "cut": 0.2499532699584961,
+   "calibrated_right": 15,
+   "base_right": 13,
+   "front_right": 29,
+   "chosen_right": 29,
+   "fixes": 19,
+   "breaks": 3,
+   "quick": {
+    "n": 48,
+    "errors": 19,
+    "right": 9,
+    "caught": 6,
+    "flags": 15,
+    "expected": 5.9375,
+    "missed": 13
+   },
+   "with_hold": {
+    "n": 48,
+    "errors": 19,
+    "right": 29,
+    "caught": 19,
+    "flags": 48,
+    "expected": 19.0,
+    "missed": 0
+   }
+  },
+  {
+   "task": "lookup",
+   "model": "large",
+   "layout": "base",
+   "held": false,
+   "normal": 0.8108386993408203,
+   "cut": 0.2627296447753906,
+   "calibrated_right": 21,
+   "base_right": 37,
+   "front_right": 32,
+   "chosen_right": 37,
+   "fixes": 0,
+   "breaks": 0,
+   "quick": {
+    "n": 48,
+    "errors": 11,
+    "right": 4,
+    "caught": 6,
+    "flags": 10,
+    "expected": 2.2916666666666665,
+    "missed": 5
+   },
+   "with_hold": {
+    "n": 48,
+    "errors": 11,
+    "right": 4,
+    "caught": 6,
+    "flags": 10,
+    "expected": 2.2916666666666665,
+    "missed": 5
+   }
+  },
+  {
+   "task": "sum",
+   "model": "qwen",
+   "layout": "base",
+   "held": true,
+   "normal": 0.17426061630249023,
+   "cut": 0.025638580322265625,
+   "calibrated_right": 0,
+   "base_right": 1,
+   "front_right": 0,
+   "chosen_right": 1,
+   "fixes": 0,
+   "breaks": 0,
+   "quick": {
+    "n": 48,
+    "errors": 47,
+    "right": 0,
+    "caught": 10,
+    "flags": 10,
+    "expected": 9.791666666666666,
+    "missed": 37
+   },
+   "with_hold": {
+    "n": 48,
+    "errors": 47,
+    "right": 1,
+    "caught": 47,
+    "flags": 48,
+    "expected": 47.0,
+    "missed": 0
+   }
+  },
+  {
+   "task": "sum",
+   "model": "smol",
+   "layout": "base",
+   "held": true,
+   "normal": 0.23886680603027344,
+   "cut": 0.1261453628540039,
+   "calibrated_right": 1,
+   "base_right": 4,
+   "front_right": 2,
+   "chosen_right": 4,
+   "fixes": 0,
+   "breaks": 0,
+   "quick": {
+    "n": 48,
+    "errors": 44,
+    "right": 0,
+    "caught": 27,
+    "flags": 27,
+    "expected": 24.75,
+    "missed": 17
+   },
+   "with_hold": {
+    "n": 48,
+    "errors": 44,
+    "right": 4,
+    "caught": 44,
+    "flags": 48,
+    "expected": 44.0,
+    "missed": 0
+   }
+  },
+  {
+   "task": "sum",
+   "model": "large",
+   "layout": "base",
+   "held": true,
+   "normal": 0.35013580322265625,
+   "cut": 0.1299152374267578,
+   "calibrated_right": 2,
+   "base_right": 2,
+   "front_right": 2,
+   "chosen_right": 2,
+   "fixes": 0,
+   "breaks": 0,
+   "quick": {
+    "n": 48,
+    "errors": 46,
+    "right": 1,
+    "caught": 17,
+    "flags": 18,
+    "expected": 17.25,
+    "missed": 29
+   },
+   "with_hold": {
+    "n": 48,
+    "errors": 46,
+    "right": 2,
+    "caught": 46,
+    "flags": 48,
+    "expected": 46.0,
+    "missed": 0
+   }
+  }
+ ],
+ "lookup": {
+  "28": {
+   "gap": {
+    "k": 28,
+    "caught": 12,
+    "right": 16,
+    "expected": 7.777777777777778,
+    "errors": 40,
+    "byReader": {
+     "qwen": [
+      5,
+      3
+     ],
+     "smol": [
+      7,
+      6
+     ],
+     "large": [
+      4,
+      3
+     ]
+    }
+   },
+   "personal": {
+    "k": 28,
+    "caught": 13,
+    "right": 15,
+    "expected": 7.777777777777778,
+    "errors": 40,
+    "byReader": {
+     "qwen": [
+      5,
+      3
+     ],
+     "smol": [
+      6,
+      6
+     ],
+     "large": [
+      4,
+      4
+     ]
+    }
+   },
+   "baseGap": {
+    "k": 28,
+    "caught": 17,
+    "right": 11,
+    "expected": 10.88888888888889,
+    "errors": 56,
+    "byReader": {
+     "qwen": [
+      5,
+      3
+     ],
+     "smol": [
+      2,
+      11
+     ],
+     "large": [
+      4,
+      3
+     ]
+    }
+   },
+   "basePersonal": {
+    "k": 28,
+    "caught": 17,
+    "right": 11,
+    "expected": 10.88888888888889,
+    "errors": 56,
+    "byReader": {
+     "qwen": [
+      5,
+      3
+     ],
+     "smol": [
+      2,
+      8
+     ],
+     "large": [
+      4,
+      6
+     ]
+    }
+   },
+   "travel": {
+    "k": 28,
+    "caught": 17,
+    "right": 11,
+    "expected": 10.88888888888889,
+    "errors": 56,
+    "byReader": {
+     "qwen": [
+      5,
+      3
+     ],
+     "smol": [
+      2,
+      8
+     ],
+     "large": [
+      4,
+      6
+     ]
+    }
+   },
+   "pair": {
+    "onlyPersonal": [
+     0,
+     1
+    ],
+    "onlyShared": [
+     1,
+     0
+    ],
+    "both": [
+     15,
+     12
+    ]
+   },
+   "plainPair": {
+    "onlyPersonal": [
+     0,
+     3
+    ],
+    "onlyShared": [
+     0,
+     3
+    ],
+    "both": [
+     11,
+     14
+    ]
+   }
+  },
+  "20": {
+   "gap": {
+    "k": 20,
+    "caught": 9,
+    "right": 11,
+    "expected": 5.555555555555555,
+    "errors": 40,
+    "byReader": {
+     "qwen": [
+      3,
+      1
+     ],
+     "smol": [
+      6,
+      5
+     ],
+     "large": [
+      2,
+      3
+     ]
+    }
+   },
+   "personal": {
+    "k": 20,
+    "caught": 9,
+    "right": 11,
+    "expected": 5.555555555555555,
+    "errors": 40,
+    "byReader": {
+     "qwen": [
+      3,
+      1
+     ],
+     "smol": [
+      4,
+      5
+     ],
+     "large": [
+      4,
+      3
+     ]
+    }
+   },
+   "baseGap": {
+    "k": 20,
+    "caught": 12,
+    "right": 8,
+    "expected": 7.777777777777778,
+    "errors": 56,
+    "byReader": {
+     "qwen": [
+      3,
+      1
+     ],
+     "smol": [
+      2,
+      8
+     ],
+     "large": [
+      3,
+      3
+     ]
+    }
+   },
+   "basePersonal": {
+    "k": 20,
+    "caught": 11,
+    "right": 9,
+    "expected": 7.777777777777778,
+    "errors": 56,
+    "byReader": {
+     "qwen": [
+      5,
+      3
+     ],
+     "smol": [
+      0,
+      3
+     ],
+     "large": [
+      4,
+      5
+     ]
+    }
+   },
+   "travel": {
+    "k": 20,
+    "caught": 11,
+    "right": 9,
+    "expected": 7.777777777777778,
+    "errors": 56,
+    "byReader": {
+     "qwen": [
+      5,
+      3
+     ],
+     "smol": [
+      0,
+      3
+     ],
+     "large": [
+      4,
+      5
+     ]
+    }
+   },
+   "pair": {
+    "onlyPersonal": [
+     2,
+     1
+    ],
+    "onlyShared": [
+     2,
+     1
+    ],
+    "both": [
+     9,
+     8
+    ]
+   },
+   "plainPair": {
+    "onlyPersonal": [
+     3,
+     4
+    ],
+    "onlyShared": [
+     2,
+     5
+    ],
+    "both": [
+     6,
+     7
+    ]
+   }
+  }
+ },
+ "sum": {
+  "28": {
+   "gap": {
+    "k": 28,
+    "caught": 28,
+    "right": 0,
+    "expected": 26.63888888888889,
+    "errors": 137,
+    "byReader": {
+     "qwen": [
+      0,
+      6
+     ],
+     "smol": [
+      0,
+      13
+     ],
+     "large": [
+      0,
+      9
+     ]
+    }
+   },
+   "personal": {
+    "k": 28,
+    "caught": 28,
+    "right": 0,
+    "expected": 26.63888888888889,
+    "errors": 137,
+    "byReader": {
+     "qwen": [
+      0,
+      3
+     ],
+     "smol": [
+      0,
+      16
+     ],
+     "large": [
+      0,
+      9
+     ]
+    }
+   },
+   "baseGap": {
+    "k": 28,
+    "caught": 28,
+    "right": 0,
+    "expected": 26.63888888888889,
+    "errors": 137,
+    "byReader": {
+     "qwen": [
+      0,
+      6
+     ],
+     "smol": [
+      0,
+      13
+     ],
+     "large": [
+      0,
+      9
+     ]
+    }
+   },
+   "basePersonal": {
+    "k": 28,
+    "caught": 28,
+    "right": 0,
+    "expected": 26.63888888888889,
+    "errors": 137,
+    "byReader": {
+     "qwen": [
+      0,
+      3
+     ],
+     "smol": [
+      0,
+      16
+     ],
+     "large": [
+      0,
+      9
+     ]
+    }
+   },
+   "travel": {
+    "k": 28,
+    "caught": 26,
+    "right": 2,
+    "expected": 26.63888888888889,
+    "errors": 137,
+    "byReader": {
+     "qwen": [
+      0,
+      8
+     ],
+     "smol": [
+      0,
+      2
+     ],
+     "large": [
+      2,
+      16
+     ]
+    }
+   },
+   "pair": {
+    "onlyPersonal": [
+     0,
+     3
+    ],
+    "onlyShared": [
+     0,
+     3
+    ],
+    "both": [
+     0,
+     25
+    ]
+   },
+   "plainPair": {
+    "onlyPersonal": [
+     0,
+     3
+    ],
+    "onlyShared": [
+     0,
+     3
+    ],
+    "both": [
+     0,
+     25
+    ]
+   }
+  },
+  "20": {
+   "gap": {
+    "k": 20,
+    "caught": 20,
+    "right": 0,
+    "expected": 19.02777777777778,
+    "errors": 137,
+    "byReader": {
+     "qwen": [
+      0,
+      4
+     ],
+     "smol": [
+      0,
+      10
+     ],
+     "large": [
+      0,
+      6
+     ]
+    }
+   },
+   "personal": {
+    "k": 20,
+    "caught": 20,
+    "right": 0,
+    "expected": 19.02777777777778,
+    "errors": 137,
+    "byReader": {
+     "qwen": [
+      0,
+      0
+     ],
+     "smol": [
+      0,
+      13
+     ],
+     "large": [
+      0,
+      7
+     ]
+    }
+   },
+   "baseGap": {
+    "k": 20,
+    "caught": 20,
+    "right": 0,
+    "expected": 19.02777777777778,
+    "errors": 137,
+    "byReader": {
+     "qwen": [
+      0,
+      4
+     ],
+     "smol": [
+      0,
+      10
+     ],
+     "large": [
+      0,
+      6
+     ]
+    }
+   },
+   "basePersonal": {
+    "k": 20,
+    "caught": 20,
+    "right": 0,
+    "expected": 19.02777777777778,
+    "errors": 137,
+    "byReader": {
+     "qwen": [
+      0,
+      0
+     ],
+     "smol": [
+      0,
+      13
+     ],
+     "large": [
+      0,
+      7
+     ]
+    }
+   },
+   "travel": {
+    "k": 20,
+    "caught": 19,
+    "right": 1,
+    "expected": 19.02777777777778,
+    "errors": 137,
+    "byReader": {
+     "qwen": [
+      0,
+      6
+     ],
+     "smol": [
+      0,
+      1
+     ],
+     "large": [
+      1,
+      12
+     ]
+    }
+   },
+   "pair": {
+    "onlyPersonal": [
+     0,
+     6
+    ],
+    "onlyShared": [
+     0,
+     6
+    ],
+    "both": [
+     0,
+     14
+    ]
+   },
+   "plainPair": {
+    "onlyPersonal": [
+     0,
+     6
+    ],
+    "onlyShared": [
+     0,
+     6
+    ],
+    "both": [
+     0,
+     14
+    ]
+   }
+  }
+ },
+ "cutoffs": {
+  "shared_lookup": {
+   "cuts": {
+    "qwen": 0.2508716583251953,
+    "smol": 0.2508716583251953,
+    "large": 0.2508716583251953
+   },
+   "n": 144,
+   "errors": 137,
+   "right": 3,
+   "caught": 63,
+   "flags": 66,
+   "expected": 62.791666666666664,
+   "missed": 74
+  },
+  "personal_lookup": {
+   "cuts": {
+    "qwen": 0.24859619140625,
+    "smol": 0.12556076049804688,
+    "large": 0.2627296447753906
+   },
+   "n": 144,
+   "errors": 137,
+   "right": 3,
+   "caught": 56,
+   "flags": 59,
+   "expected": 56.13194444444444,
+   "missed": 81
+  },
+  "shared_sum": {
+   "cuts": {
+    "qwen": 0.09673786163330078,
+    "smol": 0.09673786163330078,
+    "large": 0.09673786163330078
+   },
+   "n": 144,
+   "errors": 137,
+   "right": 1,
+   "caught": 30,
+   "flags": 31,
+   "expected": 29.493055555555557,
+   "missed": 107
+  },
+  "personal_sum": {
+   "cuts": {
+    "qwen": 0.025638580322265625,
+    "smol": 0.1261453628540039,
+    "large": 0.1299152374267578
+   },
+   "n": 144,
+   "errors": 137,
+   "right": 1,
+   "caught": 33,
+   "flags": 34,
+   "expected": 32.34722222222222,
+   "missed": 104
+  }
+ },
+ "quick": {
+  "n": 288,
+  "errors": 177,
+  "right": 19,
+  "caught": 71,
+  "flags": 90,
+  "expected": 55.3125,
+  "missed": 106,
+  "matchedRandom": 62.104166666666664
+ },
+ "with_holds": {
+  "n": 288,
+  "errors": 177,
+  "right": 45,
+  "caught": 167,
+  "flags": 212,
+  "expected": 130.29166666666666,
+  "missed": 10,
+  "matchedRandom": 160.375
+ },
+ "interval": [
+  -2,
+  3
+ ]
+}

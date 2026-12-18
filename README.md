@@ -20,6 +20,8 @@ In [a second small test](eight-turns/FINDING.md), we asked a question in eight t
 
 [Six pictures](six-pictures/) is a first look at two small models on a lookup task, beside three pieces of old geometry.
 
+[Reader checks](reader-checks/) is the fresh test that followed: which checks find a small model's mistakes, two that worked and several that didn't.
+
 ## Why two places?
 
 The first player stands at your question and answers it as worded. The second strips the question to its bare bones, solves that, and carries the result back into your words.

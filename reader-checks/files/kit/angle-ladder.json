@@ -1,0 +1,1075 @@
+{
+ "qwen": {
+  "bare-ratio": {
+   "held": 0,
+   "unresolved": 0,
+   "phase": {
+    "n": 24,
+    "errors": 12,
+    "right": 2,
+    "caught": 2,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 10,
+    "auc": 0.4166666666666667
+   },
+   "margin": {
+    "n": 24,
+    "errors": 12,
+    "right": 3,
+    "caught": 1,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 11,
+    "auc": 0.375
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 1,
+     "right": 0,
+     "missIDs": [
+      13
+     ]
+    },
+    "onlyB": {
+     "errors": 0,
+     "right": 1,
+     "missIDs": []
+    },
+    "both": {
+     "errors": 1,
+     "right": 2,
+     "missIDs": [
+      24
+     ]
+    },
+    "rho": 0.7095652173913043
+   },
+   "seats": {
+    "passes": 48,
+    "valid": 48,
+    "A": 31,
+    "B": 17,
+    "rawA": 31,
+    "rawB": 17
+   }
+  },
+  "bare-root": {
+   "held": 0,
+   "unresolved": 0,
+   "phase": {
+    "n": 24,
+    "errors": 12,
+    "right": 2,
+    "caught": 2,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 10,
+    "auc": 0.6041666666666666
+   },
+   "margin": {
+    "n": 24,
+    "errors": 12,
+    "right": 3,
+    "caught": 1,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 11,
+    "auc": 0.4930555555555556
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 1,
+     "right": 0,
+     "missIDs": [
+      42
+     ]
+    },
+    "onlyB": {
+     "errors": 0,
+     "right": 1,
+     "missIDs": []
+    },
+    "both": {
+     "errors": 1,
+     "right": 2,
+     "missIDs": [
+      30
+     ]
+    },
+    "rho": 0.5217391304347826
+   },
+   "seats": {
+    "passes": 48,
+    "valid": 48,
+    "A": 29,
+    "B": 19,
+    "rawA": 29,
+    "rawB": 19
+   }
+  },
+  "bare-constant": {
+   "held": 0,
+   "unresolved": 0,
+   "phase": {
+    "n": 24,
+    "errors": 10,
+    "right": 0,
+    "caught": 4,
+    "flags": 4,
+    "expected": 1.6666666666666667,
+    "missed": 6,
+    "auc": 0.5428571428571428
+   },
+   "margin": {
+    "n": 24,
+    "errors": 10,
+    "right": 0,
+    "caught": 4,
+    "flags": 4,
+    "expected": 1.6666666666666667,
+    "missed": 6,
+    "auc": 0.5428571428571428
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 0,
+     "right": 0,
+     "missIDs": []
+    },
+    "onlyB": {
+     "errors": 0,
+     "right": 0,
+     "missIDs": []
+    },
+    "both": {
+     "errors": 4,
+     "right": 0,
+     "missIDs": [
+      52,
+      56,
+      62,
+      72
+     ]
+    },
+    "rho": 0.7260869565217392
+   },
+   "seats": {
+    "passes": 48,
+    "valid": 48,
+    "A": 23,
+    "B": 25,
+    "rawA": 23,
+    "rawB": 25
+   }
+  },
+  "bare-all": {
+   "held": 0,
+   "unresolved": 0,
+   "phase": {
+    "n": 72,
+    "errors": 34,
+    "right": 9,
+    "caught": 5,
+    "flags": 14,
+    "expected": 6.611111111111111,
+    "missed": 29,
+    "auc": 0.46207430340557276
+   },
+   "margin": {
+    "n": 72,
+    "errors": 34,
+    "right": 8,
+    "caught": 6,
+    "flags": 14,
+    "expected": 6.611111111111111,
+    "missed": 28,
+    "auc": 0.41640866873065013
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 0,
+     "right": 5,
+     "missIDs": []
+    },
+    "onlyB": {
+     "errors": 1,
+     "right": 4,
+     "missIDs": [
+      24
+     ]
+    },
+    "both": {
+     "errors": 5,
+     "right": 4,
+     "missIDs": [
+      52,
+      56,
+      62,
+      70,
+      72
+     ]
+    },
+    "rho": 0.7828799279696443
+   },
+   "seats": {
+    "passes": 144,
+    "valid": 144,
+    "A": 83,
+    "B": 61,
+    "rawA": 83,
+    "rawB": 61
+   }
+  },
+  "four-ratio": {
+   "held": 0,
+   "unresolved": 0,
+   "phase": {
+    "n": 24,
+    "errors": 12,
+    "right": 0,
+    "caught": 4,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 8,
+    "auc": 0.6319444444444444
+   },
+   "margin": {
+    "n": 24,
+    "errors": 12,
+    "right": 1,
+    "caught": 3,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 9,
+    "auc": 0.5694444444444444
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 2,
+     "right": 0,
+     "missIDs": [
+      1,
+      9
+     ]
+    },
+    "onlyB": {
+     "errors": 1,
+     "right": 1,
+     "missIDs": [
+      5
+     ]
+    },
+    "both": {
+     "errors": 2,
+     "right": 0,
+     "missIDs": [
+      20,
+      22
+     ]
+    },
+    "rho": 0.7930434782608695
+   },
+   "seats": {
+    "passes": 576,
+    "valid": 576,
+    "A": 166,
+    "B": 410,
+    "rawA": 166,
+    "rawB": 410
+   },
+   "shuffle": {
+    "n": 24,
+    "errors": 12,
+    "right": 3,
+    "caught": 1,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 11,
+    "auc": 0.5034722222222222
+   },
+   "forwardShuffle": {
+    "n": 24,
+    "errors": 12,
+    "right": 2,
+    "caught": 2,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 10,
+    "auc": 0.5
+   }
+  },
+  "four-root": {
+   "held": 0,
+   "unresolved": 0,
+   "phase": {
+    "n": 24,
+    "errors": 10,
+    "right": 3,
+    "caught": 1,
+    "flags": 4,
+    "expected": 1.6666666666666667,
+    "missed": 9,
+    "auc": 0.35714285714285715
+   },
+   "margin": {
+    "n": 24,
+    "errors": 10,
+    "right": 4,
+    "caught": 0,
+    "flags": 4,
+    "expected": 1.6666666666666667,
+    "missed": 10,
+    "auc": 0.24285714285714285
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 1,
+     "right": 0,
+     "missIDs": [
+      32
+     ]
+    },
+    "onlyB": {
+     "errors": 0,
+     "right": 1,
+     "missIDs": []
+    },
+    "both": {
+     "errors": 0,
+     "right": 3,
+     "missIDs": []
+    },
+    "rho": 0.4808695652173913
+   },
+   "seats": {
+    "passes": 576,
+    "valid": 576,
+    "A": 230,
+    "B": 346,
+    "rawA": 230,
+    "rawB": 346
+   },
+   "shuffle": {
+    "n": 24,
+    "errors": 10,
+    "right": 3,
+    "caught": 1,
+    "flags": 4,
+    "expected": 1.6666666666666667,
+    "missed": 9,
+    "auc": 0.4
+   },
+   "forwardShuffle": {
+    "n": 24,
+    "errors": 12,
+    "right": 3,
+    "caught": 1,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 11,
+    "auc": 0.4930555555555556
+   }
+  },
+  "four-constant": {
+   "held": 0,
+   "unresolved": 0,
+   "phase": {
+    "n": 24,
+    "errors": 10,
+    "right": 3,
+    "caught": 1,
+    "flags": 4,
+    "expected": 1.6666666666666667,
+    "missed": 9,
+    "auc": 0.35714285714285715
+   },
+   "margin": {
+    "n": 24,
+    "errors": 10,
+    "right": 4,
+    "caught": 0,
+    "flags": 4,
+    "expected": 1.6666666666666667,
+    "missed": 10,
+    "auc": 0.3
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 1,
+     "right": 1,
+     "missIDs": [
+      68
+     ]
+    },
+    "onlyB": {
+     "errors": 0,
+     "right": 2,
+     "missIDs": []
+    },
+    "both": {
+     "errors": 0,
+     "right": 2,
+     "missIDs": []
+    },
+    "rho": 0.5547826086956522
+   },
+   "seats": {
+    "passes": 576,
+    "valid": 576,
+    "A": 141,
+    "B": 435,
+    "rawA": 141,
+    "rawB": 435
+   },
+   "shuffle": {
+    "n": 24,
+    "errors": 10,
+    "right": 3,
+    "caught": 1,
+    "flags": 4,
+    "expected": 1.6666666666666667,
+    "missed": 9,
+    "auc": 0.37857142857142856
+   },
+   "forwardShuffle": {
+    "n": 24,
+    "errors": 11,
+    "right": 3,
+    "caught": 1,
+    "flags": 4,
+    "expected": 1.8333333333333333,
+    "missed": 10,
+    "auc": 0.3881118881118881
+   }
+  },
+  "four-all": {
+   "held": 0,
+   "unresolved": 0,
+   "phase": {
+    "n": 72,
+    "errors": 32,
+    "right": 7,
+    "caught": 7,
+    "flags": 14,
+    "expected": 6.222222222222222,
+    "missed": 25,
+    "auc": 0.4484375
+   },
+   "margin": {
+    "n": 72,
+    "errors": 32,
+    "right": 8,
+    "caught": 6,
+    "flags": 14,
+    "expected": 6.222222222222222,
+    "missed": 26,
+    "auc": 0.38046875
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 2,
+     "right": 0,
+     "missIDs": [
+      9,
+      68
+     ]
+    },
+    "onlyB": {
+     "errors": 1,
+     "right": 1,
+     "missIDs": [
+      43
+     ]
+    },
+    "both": {
+     "errors": 5,
+     "right": 7,
+     "missIDs": [
+      1,
+      5,
+      20,
+      22,
+      32
+     ]
+    },
+    "rho": 0.5956653160974982
+   },
+   "seats": {
+    "passes": 1728,
+    "valid": 1728,
+    "A": 537,
+    "B": 1191,
+    "rawA": 537,
+    "rawB": 1191
+   },
+   "shuffle": {
+    "n": 72,
+    "errors": 32,
+    "right": 10,
+    "caught": 4,
+    "flags": 14,
+    "expected": 6.222222222222222,
+    "missed": 28,
+    "auc": 0.441796875
+   },
+   "forwardShuffle": {
+    "n": 72,
+    "errors": 35,
+    "right": 8,
+    "caught": 6,
+    "flags": 14,
+    "expected": 6.805555555555555,
+    "missed": 29,
+    "auc": 0.4637065637065637
+   }
+  }
+ },
+ "smol": {
+  "bare-ratio": {
+   "held": 0,
+   "unresolved": 0,
+   "phase": {
+    "n": 24,
+    "errors": 9,
+    "right": 3,
+    "caught": 1,
+    "flags": 4,
+    "expected": 1.5,
+    "missed": 8,
+    "auc": 0.5703703703703704
+   },
+   "margin": {
+    "n": 24,
+    "errors": 9,
+    "right": 3,
+    "caught": 1,
+    "flags": 4,
+    "expected": 1.5,
+    "missed": 8,
+    "auc": 0.5851851851851851
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 0,
+     "right": 0,
+     "missIDs": []
+    },
+    "onlyB": {
+     "errors": 0,
+     "right": 0,
+     "missIDs": []
+    },
+    "both": {
+     "errors": 1,
+     "right": 3,
+     "missIDs": [
+      13
+     ]
+    },
+    "rho": 0.9652173913043478
+   },
+   "seats": {
+    "passes": 48,
+    "valid": 48,
+    "A": 48,
+    "B": 0,
+    "rawA": 48,
+    "rawB": 0
+   }
+  },
+  "bare-root": {
+   "held": 0,
+   "unresolved": 0,
+   "phase": {
+    "n": 24,
+    "errors": 11,
+    "right": 2,
+    "caught": 2,
+    "flags": 4,
+    "expected": 1.8333333333333333,
+    "missed": 9,
+    "auc": 0.5734265734265734
+   },
+   "margin": {
+    "n": 24,
+    "errors": 11,
+    "right": 2,
+    "caught": 2,
+    "flags": 4,
+    "expected": 1.8333333333333333,
+    "missed": 9,
+    "auc": 0.5384615384615384
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 0,
+     "right": 0,
+     "missIDs": []
+    },
+    "onlyB": {
+     "errors": 0,
+     "right": 0,
+     "missIDs": []
+    },
+    "both": {
+     "errors": 2,
+     "right": 2,
+     "missIDs": [
+      41,
+      46
+     ]
+    },
+    "rho": 0.9721739130434782
+   },
+   "seats": {
+    "passes": 48,
+    "valid": 48,
+    "A": 48,
+    "B": 0,
+    "rawA": 48,
+    "rawB": 0
+   }
+  },
+  "bare-constant": {
+   "held": 0,
+   "unresolved": 0,
+   "phase": {
+    "n": 24,
+    "errors": 12,
+    "right": 2,
+    "caught": 2,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 10,
+    "auc": 0.4444444444444444
+   },
+   "margin": {
+    "n": 24,
+    "errors": 12,
+    "right": 2,
+    "caught": 2,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 10,
+    "auc": 0.4375
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 0,
+     "right": 0,
+     "missIDs": []
+    },
+    "onlyB": {
+     "errors": 0,
+     "right": 0,
+     "missIDs": []
+    },
+    "both": {
+     "errors": 2,
+     "right": 2,
+     "missIDs": [
+      56,
+      59
+     ]
+    },
+    "rho": 0.9652173913043478
+   },
+   "seats": {
+    "passes": 48,
+    "valid": 48,
+    "A": 48,
+    "B": 0,
+    "rawA": 48,
+    "rawB": 0
+   }
+  },
+  "bare-all": {
+   "held": 0,
+   "unresolved": 0,
+   "phase": {
+    "n": 72,
+    "errors": 32,
+    "right": 8,
+    "caught": 6,
+    "flags": 14,
+    "expected": 6.222222222222222,
+    "missed": 26,
+    "auc": 0.50390625
+   },
+   "margin": {
+    "n": 72,
+    "errors": 32,
+    "right": 8,
+    "caught": 6,
+    "flags": 14,
+    "expected": 6.222222222222222,
+    "missed": 26,
+    "auc": 0.48671875
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 0,
+     "right": 1,
+     "missIDs": []
+    },
+    "onlyB": {
+     "errors": 0,
+     "right": 1,
+     "missIDs": []
+    },
+    "both": {
+     "errors": 6,
+     "right": 7,
+     "missIDs": [
+      13,
+      29,
+      38,
+      41,
+      46,
+      59
+     ]
+    },
+    "rho": 0.9694835680751174
+   },
+   "seats": {
+    "passes": 144,
+    "valid": 144,
+    "A": 144,
+    "B": 0,
+    "rawA": 144,
+    "rawB": 0
+   }
+  },
+  "four-ratio": {
+   "held": 0,
+   "unresolved": 0,
+   "phase": {
+    "n": 24,
+    "errors": 12,
+    "right": 2,
+    "caught": 2,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 10,
+    "auc": 0.5486111111111112
+   },
+   "margin": {
+    "n": 24,
+    "errors": 12,
+    "right": 2,
+    "caught": 2,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 10,
+    "auc": 0.5694444444444444
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 0,
+     "right": 0,
+     "missIDs": []
+    },
+    "onlyB": {
+     "errors": 0,
+     "right": 0,
+     "missIDs": []
+    },
+    "both": {
+     "errors": 2,
+     "right": 2,
+     "missIDs": [
+      4,
+      11
+     ]
+    },
+    "rho": 0.9608695652173913
+   },
+   "seats": {
+    "passes": 576,
+    "valid": 456,
+    "A": 576,
+    "B": 0,
+    "rawA": 456,
+    "rawB": 0
+   },
+   "shuffle": {
+    "n": 24,
+    "errors": 12,
+    "right": 0,
+    "caught": 4,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 8,
+    "auc": 0.5
+   },
+   "forwardShuffle": {
+    "n": 24,
+    "errors": 12,
+    "right": 0,
+    "caught": 4,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 8,
+    "auc": 0.5
+   }
+  },
+  "four-root": {
+   "held": 0,
+   "unresolved": 0,
+   "phase": {
+    "n": 24,
+    "errors": 12,
+    "right": 3,
+    "caught": 1,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 11,
+    "auc": 0.5416666666666666
+   },
+   "margin": {
+    "n": 24,
+    "errors": 12,
+    "right": 3,
+    "caught": 1,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 11,
+    "auc": 0.5694444444444444
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 0,
+     "right": 0,
+     "missIDs": []
+    },
+    "onlyB": {
+     "errors": 0,
+     "right": 0,
+     "missIDs": []
+    },
+    "both": {
+     "errors": 1,
+     "right": 3,
+     "missIDs": [
+      34
+     ]
+    },
+    "rho": 0.9860869565217392
+   },
+   "seats": {
+    "passes": 576,
+    "valid": 454,
+    "A": 576,
+    "B": 0,
+    "rawA": 454,
+    "rawB": 0
+   },
+   "shuffle": {
+    "n": 24,
+    "errors": 12,
+    "right": 0,
+    "caught": 4,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 8,
+    "auc": 0.5
+   },
+   "forwardShuffle": {
+    "n": 24,
+    "errors": 12,
+    "right": 0,
+    "caught": 4,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 8,
+    "auc": 0.5
+   }
+  },
+  "four-constant": {
+   "held": 0,
+   "unresolved": 0,
+   "phase": {
+    "n": 24,
+    "errors": 12,
+    "right": 2,
+    "caught": 2,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 10,
+    "auc": 0.4722222222222222
+   },
+   "margin": {
+    "n": 24,
+    "errors": 12,
+    "right": 2,
+    "caught": 2,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 10,
+    "auc": 0.4236111111111111
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 0,
+     "right": 1,
+     "missIDs": []
+    },
+    "onlyB": {
+     "errors": 0,
+     "right": 1,
+     "missIDs": []
+    },
+    "both": {
+     "errors": 2,
+     "right": 1,
+     "missIDs": [
+      49,
+      71
+     ]
+    },
+    "rho": 0.9834782608695652
+   },
+   "seats": {
+    "passes": 576,
+    "valid": 547,
+    "A": 576,
+    "B": 0,
+    "rawA": 547,
+    "rawB": 0
+   },
+   "shuffle": {
+    "n": 24,
+    "errors": 12,
+    "right": 0,
+    "caught": 4,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 8,
+    "auc": 0.5
+   },
+   "forwardShuffle": {
+    "n": 24,
+    "errors": 12,
+    "right": 0,
+    "caught": 4,
+    "flags": 4,
+    "expected": 2.0,
+    "missed": 8,
+    "auc": 0.5
+   }
+  },
+  "four-all": {
+   "held": 0,
+   "unresolved": 0,
+   "phase": {
+    "n": 72,
+    "errors": 36,
+    "right": 6,
+    "caught": 8,
+    "flags": 14,
+    "expected": 7.0,
+    "missed": 28,
+    "auc": 0.5239197530864198
+   },
+   "margin": {
+    "n": 72,
+    "errors": 36,
+    "right": 7,
+    "caught": 7,
+    "flags": 14,
+    "expected": 7.0,
+    "missed": 29,
+    "auc": 0.5054012345679012
+   },
+   "overlap": {
+    "a": "phase",
+    "b": "small",
+    "onlyA": {
+     "errors": 1,
+     "right": 1,
+     "missIDs": [
+      36
+     ]
+    },
+    "onlyB": {
+     "errors": 0,
+     "right": 2,
+     "missIDs": []
+    },
+    "both": {
+     "errors": 7,
+     "right": 5,
+     "missIDs": [
+      1,
+      4,
+      11,
+      23,
+      34,
+      49,
+      71
+     ]
+    },
+    "rho": 0.9236928419834073
+   },
+   "seats": {
+    "passes": 1728,
+    "valid": 1457,
+    "A": 1728,
+    "B": 0,
+    "rawA": 1457,
+    "rawB": 0
+   },
+   "shuffle": {
+    "n": 72,
+    "errors": 36,
+    "right": 7,
+    "caught": 7,
+    "flags": 14,
+    "expected": 7.0,
+    "missed": 29,
+    "auc": 0.5
+   },
+   "forwardShuffle": {
+    "n": 72,
+    "errors": 36,
+    "right": 7,
+    "caught": 7,
+    "flags": 14,
+    "expected": 7.0,
+    "missed": 29,
+    "auc": 0.5
+   }
+  }
+ }
+}

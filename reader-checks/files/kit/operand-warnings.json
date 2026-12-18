@@ -1,0 +1,299 @@
+{
+ "n": 48,
+ "firstOnly": {
+  "n": 48,
+  "errors": 30,
+  "right": 0,
+  "caught": 9,
+  "flags": 9,
+  "expected": 5.625,
+  "missed": 21,
+  "auc": 0.9851851851851852,
+  "fixed": 6,
+  "broke": 0,
+  "net": 6,
+  "IDs": [
+   4,
+   6,
+   9,
+   11,
+   12,
+   16,
+   18,
+   22,
+   25
+  ],
+  "tied": 19,
+  "fixedOutside": 6
+ },
+ "allTied": {
+  "n": 48,
+  "errors": 30,
+  "right": 0,
+  "caught": 19,
+  "flags": 19,
+  "expected": 11.875,
+  "missed": 11,
+  "auc": 0.9851851851851852,
+  "fixed": 9,
+  "broke": 0,
+  "net": 9,
+  "IDs": [
+   4,
+   6,
+   9,
+   11,
+   12,
+   16,
+   18,
+   22,
+   25,
+   26,
+   31,
+   33,
+   35,
+   36,
+   38,
+   39,
+   42,
+   45,
+   47
+  ],
+  "tied": 19,
+  "fixedOutside": 3
+ },
+ "allAlternate": {
+  "n": 48,
+  "errors": 30,
+  "right": 18,
+  "caught": 30,
+  "flags": 48,
+  "expected": 30.0,
+  "missed": 0,
+  "auc": 0.9851851851851852,
+  "fixed": 12,
+  "broke": 10,
+  "net": 2,
+  "IDs": [
+   4,
+   6,
+   9,
+   11,
+   12,
+   16,
+   18,
+   22,
+   25,
+   26,
+   31,
+   33,
+   35,
+   36,
+   38,
+   39,
+   42,
+   45,
+   47,
+   20,
+   21,
+   40,
+   15,
+   14,
+   1,
+   19,
+   27,
+   41,
+   34,
+   3,
+   43,
+   29,
+   23,
+   7,
+   30,
+   28,
+   44,
+   17,
+   48,
+   8,
+   13,
+   24,
+   37,
+   32,
+   2,
+   5,
+   10,
+   46
+  ],
+  "tied": 1,
+  "fixedOutside": 0
+ },
+ "samples": {
+  "four": {
+   "auc": 0.5059375,
+   "hits": 6.98,
+   "range": [
+    5,
+    8
+   ],
+   "rmse": 0.21572310570111244
+  },
+  "six": {
+   "auc": 0.53,
+   "hits": 7.04,
+   "range": [
+    5,
+    8
+   ],
+   "rmse": 0.16056991237233476
+  },
+  "dozen": {
+   "auc": 0.5689988425925926,
+   "hits": 7.52,
+   "range": [
+    6,
+    9
+   ],
+   "rmse": 0.08897158696481161
+  },
+  "full": {
+   "auc": 0.5844907407407407,
+   "hits": 8,
+   "range": [
+    8,
+    8
+   ],
+   "rmse": 0.0
+  }
+ },
+ "replay": {
+  "a": 3,
+  "b": 2,
+  "direct": 0
+ },
+ "rebuilt": {
+  "partsRisk": {
+   "n": 48,
+   "errors": 36,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 6.75,
+   "missed": 27,
+   "auc": 0.9976851851851852
+  },
+  "directRisk": {
+   "n": 48,
+   "errors": 36,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 6.75,
+   "missed": 27,
+   "auc": 0.6377314814814815
+  },
+  "partsMoves": {
+   "n": 48,
+   "errors": 36,
+   "right": 1,
+   "caught": 8,
+   "flags": 9,
+   "expected": 6.75,
+   "missed": 28,
+   "auc": 0.5844907407407407
+  },
+  "directMoves": {
+   "n": 48,
+   "errors": 36,
+   "right": 3,
+   "caught": 6,
+   "flags": 9,
+   "expected": 6.75,
+   "missed": 30,
+   "auc": 0.34953703703703703
+  }
+ },
+ "directSame": {
+  "partsRisk": {
+   "n": 48,
+   "errors": 44,
+   "right": 2,
+   "caught": 7,
+   "flags": 9,
+   "expected": 8.25,
+   "missed": 37,
+   "auc": 0.35511363636363635
+  },
+  "directRisk": {
+   "n": 48,
+   "errors": 44,
+   "right": 3,
+   "caught": 6,
+   "flags": 9,
+   "expected": 8.25,
+   "missed": 38,
+   "auc": 0.2755681818181818
+  },
+  "partsMoves": {
+   "n": 48,
+   "errors": 44,
+   "right": 2,
+   "caught": 7,
+   "flags": 9,
+   "expected": 8.25,
+   "missed": 37,
+   "auc": 0.36079545454545453
+  },
+  "directMoves": {
+   "n": 48,
+   "errors": 44,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 8.25,
+   "missed": 35,
+   "auc": 0.5426136363636364
+  }
+ },
+ "directAll": {
+  "partsRisk": {
+   "n": 48,
+   "errors": 44,
+   "right": 2,
+   "caught": 7,
+   "flags": 9,
+   "expected": 8.25,
+   "missed": 37,
+   "auc": 0.35511363636363635
+  },
+  "directRisk": {
+   "n": 48,
+   "errors": 44,
+   "right": 3,
+   "caught": 6,
+   "flags": 9,
+   "expected": 8.25,
+   "missed": 38,
+   "auc": 0.2755681818181818
+  },
+  "partsMoves": {
+   "n": 48,
+   "errors": 44,
+   "right": 2,
+   "caught": 7,
+   "flags": 9,
+   "expected": 8.25,
+   "missed": 37,
+   "auc": 0.36079545454545453
+  },
+  "directMoves": {
+   "n": 48,
+   "errors": 44,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 8.25,
+   "missed": 35,
+   "auc": 0.5426136363636364
+  }
+ }
+}

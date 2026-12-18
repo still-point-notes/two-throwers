@@ -1,0 +1,317 @@
+{
+ "old-lookup-qwen": {
+  "route": "order",
+  "last": 5,
+  "same": 17,
+  "matched": {
+   "n": 48,
+   "errors": 10,
+   "right": 1,
+   "caught": 8,
+   "flags": 9,
+   "expected": 1.875,
+   "missed": 2,
+   "auc": 0.9513157894736842
+  },
+  "both": {
+   "n": 48,
+   "errors": 10,
+   "right": 1,
+   "caught": 8,
+   "flags": 9,
+   "expected": 1.875,
+   "missed": 2,
+   "auc": 0.9881578947368421
+  },
+  "order": {
+   "n": 48,
+   "errors": 10,
+   "right": 1,
+   "caught": 8,
+   "flags": 9,
+   "expected": 1.875,
+   "missed": 2,
+   "auc": 0.9513157894736842
+  },
+  "remove": {
+   "n": 48,
+   "errors": 10,
+   "right": 1,
+   "caught": 8,
+   "flags": 9,
+   "expected": 1.875,
+   "missed": 2,
+   "auc": 0.8868421052631579
+  }
+ },
+ "old-lookup-smol": {
+  "route": "order",
+  "last": 13,
+  "same": 9,
+  "matched": {
+   "n": 48,
+   "errors": 26,
+   "right": 1,
+   "caught": 8,
+   "flags": 9,
+   "expected": 4.875,
+   "missed": 18,
+   "auc": 0.7272727272727273
+  },
+  "both": {
+   "n": 48,
+   "errors": 26,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 4.875,
+   "missed": 17,
+   "auc": 0.8444055944055944
+  },
+  "order": {
+   "n": 48,
+   "errors": 26,
+   "right": 1,
+   "caught": 8,
+   "flags": 9,
+   "expected": 4.875,
+   "missed": 18,
+   "auc": 0.7272727272727273
+  },
+  "remove": {
+   "n": 48,
+   "errors": 26,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 4.875,
+   "missed": 17,
+   "auc": 0.7937062937062938
+  }
+ },
+ "old-lookup-large": {
+  "route": "remove",
+  "last": 6,
+  "same": 18,
+  "matched": {
+   "n": 48,
+   "errors": 18,
+   "right": 2,
+   "caught": 7,
+   "flags": 9,
+   "expected": 3.375,
+   "missed": 11,
+   "auc": 0.8333333333333334
+  },
+  "both": {
+   "n": 48,
+   "errors": 18,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 3.375,
+   "missed": 9,
+   "auc": 0.9583333333333334
+  },
+  "order": {
+   "n": 48,
+   "errors": 18,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 3.375,
+   "missed": 9,
+   "auc": 0.9564814814814815
+  },
+  "remove": {
+   "n": 48,
+   "errors": 18,
+   "right": 2,
+   "caught": 7,
+   "flags": 9,
+   "expected": 3.375,
+   "missed": 11,
+   "auc": 0.8333333333333334
+  }
+ },
+ "new-lookup-qwen": {
+  "route": "order",
+  "last": 5,
+  "same": 17,
+  "matched": {
+   "n": 48,
+   "errors": 18,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 3.375,
+   "missed": 9,
+   "auc": 0.9555555555555556
+  },
+  "both": {
+   "n": 48,
+   "errors": 18,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 3.375,
+   "missed": 9,
+   "auc": 0.9814814814814815
+  },
+  "order": {
+   "n": 48,
+   "errors": 18,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 3.375,
+   "missed": 9,
+   "auc": 0.9555555555555556
+  },
+  "remove": {
+   "n": 48,
+   "errors": 18,
+   "right": 1,
+   "caught": 8,
+   "flags": 9,
+   "expected": 3.375,
+   "missed": 10,
+   "auc": 0.8666666666666667
+  }
+ },
+ "new-lookup-smol": {
+  "route": "order",
+  "last": 13,
+  "same": 9,
+  "matched": {
+   "n": 48,
+   "errors": 26,
+   "right": 3,
+   "caught": 6,
+   "flags": 9,
+   "expected": 4.875,
+   "missed": 20,
+   "auc": 0.583041958041958
+  },
+  "both": {
+   "n": 48,
+   "errors": 26,
+   "right": 1,
+   "caught": 8,
+   "flags": 9,
+   "expected": 4.875,
+   "missed": 18,
+   "auc": 0.7613636363636364
+  },
+  "order": {
+   "n": 48,
+   "errors": 26,
+   "right": 3,
+   "caught": 6,
+   "flags": 9,
+   "expected": 4.875,
+   "missed": 20,
+   "auc": 0.583041958041958
+  },
+  "remove": {
+   "n": 48,
+   "errors": 26,
+   "right": 4,
+   "caught": 5,
+   "flags": 9,
+   "expected": 4.875,
+   "missed": 21,
+   "auc": 0.7482517482517482
+  }
+ },
+ "new-sum-qwen": {
+  "route": "order",
+  "last": 5,
+  "same": 15,
+  "matched": {
+   "n": 48,
+   "errors": 47,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 8.8125,
+   "missed": 38,
+   "auc": 0.43617021276595747
+  },
+  "both": {
+   "n": 48,
+   "errors": 47,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 8.8125,
+   "missed": 38,
+   "auc": 0.6276595744680851
+  },
+  "order": {
+   "n": 48,
+   "errors": 47,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 8.8125,
+   "missed": 38,
+   "auc": 0.43617021276595747
+  },
+  "remove": {
+   "n": 48,
+   "errors": 47,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 8.8125,
+   "missed": 38,
+   "auc": 0.7553191489361702
+  }
+ },
+ "new-sum-smol": {
+  "route": "order",
+  "last": 9,
+  "same": 8,
+  "matched": {
+   "n": 48,
+   "errors": 46,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 8.625,
+   "missed": 37,
+   "auc": 0.7336956521739131
+  },
+  "both": {
+   "n": 48,
+   "errors": 46,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 8.625,
+   "missed": 37,
+   "auc": 0.6521739130434783
+  },
+  "order": {
+   "n": 48,
+   "errors": 46,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 8.625,
+   "missed": 37,
+   "auc": 0.7336956521739131
+  },
+  "remove": {
+   "n": 48,
+   "errors": 46,
+   "right": 0,
+   "caught": 9,
+   "flags": 9,
+   "expected": 8.625,
+   "missed": 37,
+   "auc": 0.5217391304347826
+  }
+ }
+}

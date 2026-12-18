@@ -1,0 +1,176 @@
+{
+ "qwen": {
+  "ans": {
+   "n": 48,
+   "R": 27,
+   "W": 21,
+   "H": 0
+  },
+  "direct": {
+   "n": 48,
+   "R": 0,
+   "W": 47,
+   "H": 1
+  },
+  "bare": {
+   "n": 48,
+   "R": 0,
+   "W": 23,
+   "H": 25
+  },
+  "parser": {
+   "n": 48,
+   "R": 48,
+   "W": 0,
+   "H": 0
+  },
+  "orig": {
+   "n": 48,
+   "R": 27,
+   "W": 21,
+   "H": 0
+  },
+  "kinds": {
+   "secondOff": 7,
+   "bothRight": 27,
+   "firstOff": 13,
+   "bothOff": 1
+  },
+  "changed": {
+   "missed": 21,
+   "fixed": 27
+  },
+  "accidental": 0,
+  "swapped": 0,
+  "invalidA": 0,
+  "invalidB": 0,
+  "lookup": {
+   "a": 34,
+   "last": 34,
+   "front": 24
+  }
+ },
+ "smol": {
+  "ans": {
+   "n": 48,
+   "R": 12,
+   "W": 36,
+   "H": 0
+  },
+  "direct": {
+   "n": 48,
+   "R": 4,
+   "W": 36,
+   "H": 8
+  },
+  "bare": {
+   "n": 48,
+   "R": 0,
+   "W": 48,
+   "H": 0
+  },
+  "parser": {
+   "n": 48,
+   "R": 48,
+   "W": 0,
+   "H": 0
+  },
+  "orig": {
+   "n": 48,
+   "R": 4,
+   "W": 33,
+   "H": 11
+  },
+  "kinds": {
+   "firstOff": 17,
+   "bothOff": 11,
+   "secondOff": 8,
+   "bothRight": 12
+  },
+  "changed": {
+   "missed": 32,
+   "fixed": 12,
+   "broke": 4
+  },
+  "accidental": 0,
+  "swapped": 0,
+  "invalidA": 0,
+  "invalidB": 0,
+  "lookup": {
+   "a": 20,
+   "last": 18,
+   "front": 20
+  }
+ },
+ "large": {
+  "ans": {
+   "n": 48,
+   "R": 20,
+   "W": 28,
+   "H": 0
+  },
+  "direct": {
+   "n": 48,
+   "R": 0,
+   "W": 46,
+   "H": 2
+  },
+  "bare": {
+   "n": 48,
+   "R": 32,
+   "W": 16,
+   "H": 0
+  },
+  "parser": {
+   "n": 48,
+   "R": 48,
+   "W": 0,
+   "H": 0
+  },
+  "orig": {
+   "n": 48,
+   "R": 20,
+   "W": 28,
+   "H": 0
+  },
+  "kinds": {
+   "bothRight": 20,
+   "firstOff": 12,
+   "secondOff": 8,
+   "bothOff": 8
+  },
+  "changed": {
+   "fixed": 20,
+   "missed": 28
+  },
+  "accidental": 0,
+  "swapped": 0,
+  "invalidA": 0,
+  "invalidB": 0,
+  "lookup": {
+   "a": 28,
+   "last": 28,
+   "front": 34
+  }
+ },
+ "panel": {
+  "parts": {
+   "n": 48,
+   "R": 20,
+   "W": 9,
+   "H": 19
+  },
+  "totals": {
+   "n": 48,
+   "R": 16,
+   "W": 5,
+   "H": 27
+  },
+  "direct": {
+   "n": 48,
+   "R": 0,
+   "W": 20,
+   "H": 28
+  }
+ }
+}

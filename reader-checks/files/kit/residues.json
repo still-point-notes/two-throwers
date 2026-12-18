@@ -1,0 +1,90 @@
+{
+ "paired-qwen": {
+  "invalid": 0,
+  "multiple": [],
+  "n": 48,
+  "errors": 47,
+  "right": 0,
+  "caught": 47,
+  "flags": 47,
+  "expected": 46.020833333333336,
+  "missed": 0
+ },
+ "paired-smol": {
+  "invalid": 4,
+  "multiple": [],
+  "n": 44,
+  "errors": 42,
+  "right": 0,
+  "caught": 42,
+  "flags": 42,
+  "expected": 40.09090909090909,
+  "missed": 0
+ },
+ "paired-large": {
+  "invalid": 1,
+  "multiple": [],
+  "n": 47,
+  "errors": 42,
+  "right": 0,
+  "caught": 42,
+  "flags": 42,
+  "expected": 37.53191489361702,
+  "missed": 0
+ },
+ "paired-all": {
+  "invalid": 5,
+  "multiple": [],
+  "n": 139,
+  "errors": 131,
+  "right": 0,
+  "caught": 131,
+  "flags": 131,
+  "expected": 123.46043165467626,
+  "missed": 0
+ },
+ "field-qwen": {
+  "invalid": 8,
+  "multiple": [],
+  "n": 40,
+  "errors": 39,
+  "right": 0,
+  "caught": 39,
+  "flags": 39,
+  "expected": 38.025,
+  "missed": 0
+ },
+ "field-smol": {
+  "invalid": 17,
+  "multiple": [],
+  "n": 31,
+  "errors": 27,
+  "right": 0,
+  "caught": 27,
+  "flags": 27,
+  "expected": 23.516129032258064,
+  "missed": 0
+ },
+ "field-large": {
+  "invalid": 7,
+  "multiple": [],
+  "n": 41,
+  "errors": 39,
+  "right": 0,
+  "caught": 39,
+  "flags": 39,
+  "expected": 37.09756097560975,
+  "missed": 0
+ },
+ "field-all": {
+  "invalid": 32,
+  "multiple": [],
+  "n": 112,
+  "errors": 105,
+  "right": 0,
+  "caught": 105,
+  "flags": 105,
+  "expected": 98.4375,
+  "missed": 0
+ }
+}

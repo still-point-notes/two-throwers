@@ -1,0 +1,54 @@
+{
+ "all": {
+  "fixes": 96,
+  "breaks": 30,
+  "net": 66,
+  "changed": 154,
+  "n": 480,
+  "errors": 157,
+  "right": 30,
+  "caught": 124,
+  "flags": 154,
+  "expected": 50.37083333333333,
+  "missed": 33
+ },
+ "steady": {
+  "fixes": 23,
+  "breaks": 23,
+  "net": 0,
+  "changed": 53,
+  "n": 269,
+  "errors": 34,
+  "right": 23,
+  "caught": 30,
+  "flags": 53,
+  "expected": 6.698884758364312,
+  "missed": 4
+ },
+ "lookMistake": {
+  "fixes": 83,
+  "breaks": 0,
+  "net": 83,
+  "changed": 106,
+  "n": 106,
+  "errors": 106,
+  "right": 0,
+  "caught": 106,
+  "flags": 106,
+  "expected": 106.0,
+  "missed": 0
+ },
+ "otherMistake": {
+  "fixes": 13,
+  "breaks": 0,
+  "net": 13,
+  "changed": 18,
+  "n": 51,
+  "errors": 51,
+  "right": 0,
+  "caught": 18,
+  "flags": 18,
+  "expected": 18.0,
+  "missed": 33
+ }
+}

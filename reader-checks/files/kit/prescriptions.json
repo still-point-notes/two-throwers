@@ -1,0 +1,170 @@
+{
+ "qwen-lookup": {
+  "form": "base",
+  "hold": false,
+  "base": {
+   "plus": 17,
+   "same": 17,
+   "joint": 15,
+   "last": 5,
+   "mode": [
+    "4",
+    6
+   ],
+   "median": 1.0615577697753906,
+   "cut": 0.24859619140625
+  },
+  "front": {
+   "plus": 13,
+   "same": 12,
+   "joint": 9,
+   "last": 5,
+   "mode": [
+    "4",
+    6
+   ],
+   "median": 0.39096641540527344,
+   "cut": 0.09781455993652344
+  }
+ },
+ "qwen-sum": {
+  "form": "base",
+  "hold": true,
+  "base": {
+   "plus": 10,
+   "same": 15,
+   "joint": 8,
+   "last": 5,
+   "mode": [
+    "1",
+    7
+   ],
+   "median": 0.17426061630249023,
+   "cut": 0.025638580322265625
+  },
+  "front": {
+   "plus": 3,
+   "same": 2,
+   "joint": 1,
+   "last": 1,
+   "mode": [
+    "The",
+    5
+   ],
+   "median": 0.34157371520996094,
+   "cut": 0.15643692016601562
+  }
+ },
+ "smol-lookup": {
+  "form": "front",
+  "hold": true,
+  "base": {
+   "plus": 7,
+   "same": 9,
+   "joint": 3,
+   "last": 13,
+   "mode": [
+    "1",
+    6
+   ],
+   "median": 0.42411375045776367,
+   "cut": 0.12556076049804688
+  },
+  "front": {
+   "plus": 9,
+   "same": 12,
+   "joint": 5,
+   "last": 7,
+   "mode": [
+    "1",
+    10
+   ],
+   "median": 0.4519062042236328,
+   "cut": 0.2499532699584961
+  }
+ },
+ "smol-sum": {
+  "form": "base",
+  "hold": true,
+  "base": {
+   "plus": 4,
+   "same": 8,
+   "joint": 3,
+   "last": 9,
+   "mode": [
+    "1",
+    8
+   ],
+   "median": 0.23886680603027344,
+   "cut": 0.1261453628540039
+  },
+  "front": {
+   "plus": 6,
+   "same": 6,
+   "joint": 2,
+   "last": 3,
+   "mode": [
+    "1",
+    10
+   ],
+   "median": 0.47237062454223633,
+   "cut": 0.23886585235595703
+  }
+ },
+ "large-lookup": {
+  "form": "base",
+  "hold": false,
+  "base": {
+   "plus": 19,
+   "same": 18,
+   "joint": 16,
+   "last": 6,
+   "mode": [
+    "1",
+    6
+   ],
+   "median": 0.8108386993408203,
+   "cut": 0.2627296447753906
+  },
+  "front": {
+   "plus": 13,
+   "same": 10,
+   "joint": 8,
+   "last": 8,
+   "mode": [
+    "6",
+    5
+   ],
+   "median": 0.745213508605957,
+   "cut": 0.3010978698730469
+  }
+ },
+ "large-sum": {
+  "form": "base",
+  "hold": true,
+  "base": {
+   "plus": 0,
+   "same": 15,
+   "joint": 0,
+   "last": 6,
+   "mode": [
+    "1",
+    20
+   ],
+   "median": 0.35013580322265625,
+   "cut": 0.1299152374267578
+  },
+  "front": {
+   "plus": 4,
+   "same": 2,
+   "joint": 0,
+   "last": 2,
+   "mode": [
+    "1",
+    6
+   ],
+   "median": 0.6729364395141602,
+   "cut": 0.32445716857910156
+  }
+ }
+}
